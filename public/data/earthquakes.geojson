@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1795854432000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-10-29&endtime=2026-11-28&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1795939155000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-10-30&endtime=2026-11-29&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
@@ -10,6 +10,92 @@
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "53 km E of Khorugh, Tajikistan",
+        "time": 1795906900538,
+        "updated": 1795920621040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7s",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue7s&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000ue7s",
+        "ids": ",us6000ue7s,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 26,
+        "dmin": 0.882,
+        "rms": 0.82,
+        "gap": 135,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 53 km E of Khorugh, Tajikistan",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.1539,
+          37.4692,
+          199.577
+        ]
+      },
+      "id": "us6000ue7s"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "13 km E of Zangguy, China",
+        "time": 1795889947378,
+        "updated": 1795907150040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue5j",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue5j&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000ue5j",
+        "ids": ",us6000ue5j,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 4.863,
+        "rms": 0.76,
+        "gap": 101,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 13 km E of Zangguy, China",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9142,
+          37.2798,
+          10
+        ]
+      },
+      "id": "us6000ue5j"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -95,6 +181,49 @@
         ]
       },
       "id": "us6000uckx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "3 km WSW of P\u012bpalkoti, India",
+        "time": 1794977470275,
+        "updated": 1795923576040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udgb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000udgb&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "6000udgb",
+        "ids": ",us6000udgb,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 6.126,
+        "rms": 1.14,
+        "gap": 88,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 3 km WSW of P\u012bpalkoti, India",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.3994,
+          30.4106,
+          10
+        ]
+      },
+      "id": "us6000udgb"
     },
     {
       "type": "Feature",
@@ -783,56 +912,13 @@
         ]
       },
       "id": "us7000tupb"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "55 km NNE of Muzaffar\u0101b\u0101d, Pakistan",
-        "time": 1793275317746,
-        "updated": 1795520520040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttym",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ttym&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000ttym",
-        "ids": ",us7000ttym,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 33,
-        "dmin": 1.233,
-        "rms": 0.84,
-        "gap": 77,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 55 km NNE of Muzaffar\u0101b\u0101d, Pakistan",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.7119,
-          34.8306,
-          45.24
-        ]
-      },
-      "id": "us7000ttym"
     }
   ],
   "bbox": [
     60.3716,
     28.2447,
     10,
-    78.0343,
+    79.3994,
     37.72,
     202.737
   ]
