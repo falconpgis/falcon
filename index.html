@@ -1510,7 +1510,7 @@
       }
     };
 
-    // Auto-init: open dashboard + live map with all layers on load
+    // Auto-init: open dashboard — map opens only when user clicks Live Map
     document.addEventListener('DOMContentLoaded', () => {
       setTimeout(() => {
         initEngine2Panel();
@@ -1519,17 +1519,7 @@
         if (newsFeedEl && window._renderMiniNews) {
           window._renderMiniNews(newsFeedEl, 6);
         }
-        // Open live map panel and load all layers
-        toggleMapPanel();
-        // Wait for Cesium to be ready, then load layers
-        const tryLoadLayers = (attempts) => {
-          if (window._cesiumViewer) {
-            loadAllLiveLayers();
-          } else if (attempts > 0) {
-            setTimeout(() => tryLoadLayers(attempts - 1), 800);
-          }
-        };
-        tryLoadLayers(10);
+        // Map panel stays closed; layers load on first open (see toggleMapPanel)
       }, 1800);
     });
 
@@ -1563,6 +1553,7 @@
   // The globe (z-index:1) renders full-screen always.
   // Opening the map panel shrinks the dashboard left (via .map-open on #app-shell)
   // so the globe becomes visible on the right — no DOM move needed.
+  let _mapLayersLoaded = false;
   function toggleMapPanel(layerId) {
     const panel = document.getElementById('map-panel');
     const shell = document.getElementById('app-shell');
@@ -1581,6 +1572,18 @@
       setTimeout(() => {
         if (window._cesiumViewer) window._cesiumViewer.resize();
       }, 350);
+      // Lazy-load all layers on first open
+      if (!_mapLayersLoaded) {
+        _mapLayersLoaded = true;
+        const tryLoad = (attempts) => {
+          if (window._cesiumViewer) {
+            loadAllLiveLayers();
+          } else if (attempts > 0) {
+            setTimeout(() => tryLoad(attempts - 1), 800);
+          }
+        };
+        tryLoad(10);
+      }
     }
   }
 
