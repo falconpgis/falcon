@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T10:41:19.927144Z",
+  "generated_at": "2026-11-30T11:29:14.396705Z",
   "source": "World Bank Open Data API",
   "countries": {
     "India": {
@@ -539,6 +539,10 @@
           "year": "2023",
           "value": 32.771
         },
+        "Poverty headcount (%)": {
+          "year": "2025",
+          "value": 5.8
+        },
         "Personal remittances received (USD)": {
           "year": "2025",
           "value": 21100902510.685
@@ -546,6 +550,10 @@
         "Military expenditure (% of GDP)": {
           "year": "2018",
           "value": 2.49
+        },
+        "Foreign aid received (% of GNI)": {
+          "year": "2023",
+          "value": 1.106
         }
       }
     }

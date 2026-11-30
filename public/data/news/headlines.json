@@ -1,11 +1,83 @@
 {
-  "generated": "2026-11-30T08:46:48Z",
+  "generated": "2026-11-30T11:18:35Z",
   "date": "2026-11-30",
   "source": "GDELT 2.0 + RSS aggregation",
   "articles": [
     {
       "topic": "rss",
-      "title": "Delimitation Bill LIVE Updates: Amit Shah Defends Delimitation Bill In Lok Sabha As Opposition Flags Threat To Federalism",
+      "title": "Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Actor Breaks Down After IndiGo Denies Boarding Over 1-Minute Delay,  Airline Responds",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/actor-priya-hegde-breaks-down-after-indigo-denies-boarding-over-1-minute-delay-airline-responds-12396231#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Andhra Pradesh SSC Board Exams 2027 To Begin On March 15, Check Full Schedule",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/education/andhra-pradesh-ssc-board-exams-2027-to-begin-on-march-15-check-full-schedule-12396302#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Gerrymandering: Why J&K Is Cited As An Example To Oppose Delimitation Bill",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/gerrymandering-why-j-k-is-cited-as-an-example-to-oppose-delimitation-bill-12396307#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "\"They Don't Know Friendship\": Akhilesh Yadav Jabs Congress Amid Talks Jam",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-debate-sp-congress-seats-sharing-talks-they-dont-know-friendship-akhilesh-yadav-jabs-congress-amid-talks-jam-12396235#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Allahabad High Court Cancels Uttar Pradesh Services 2024 Recruitment Exam",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/education/allahabad-high-court-cancels-uttar-pradesh-services-2024-recruitment-exam-12396194#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "\"It Is Parliament, Not Your Party Office\": Amit Shah vs Congress MP KC Venugopal",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/amit-shah-vs-congress-kc-venugopal-over-delimitation-bill-in-parliament-12395565#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "IndiGo Plane Suffers Damage As It Touches Down Before Designated Point At Srinagar Airport",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/indigo-flight-from-delhi-hits-lights-on-runway-strip-while-landing-at-srinagar-airport-12396124#publisher=newsstand]]>",
+      "date": "<![CDATA[M",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Delimitation Bill LIVE Updates: \"Delimitation Will Be BJP's Biggest Blunder\": Akhilesh Yadav In Lok Sabha",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
       "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand]]>",
@@ -14,28 +86,19 @@
     },
     {
       "topic": "rss",
-      "title": "UP Boy \"Accidentally\" Opens Fire From Father's Pistol, Injures 4-Year-Old",
+      "title": "As India's Population Growth Slows, Rajnath Singh Bats For Machine Power",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/up-boy-accidentally-opens-fire-from-fathers-pistol-injures-4-year-old-12395276#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/indias-declining-fertility-rate-calls-for-shift-from-manpower-to-machine-power-rajnath-singh-12396046#publisher=newsstand]]>",
       "date": "<![CDATA[M",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Amit Shah vs Congress' KC Venugopal Over Delimitation Bill In Parliament",
+      "title": "Tunnelling For Sikkim's Historic Sivok-Rangpo Railway Project Completed",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/amit-shah-vs-congress-kc-venugopal-over-delimitation-bill-in-parliament-12395565#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Fence-Sitter Hemant Soren's Party Gets Reason To Jump On Delimitation Side",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/fence-sitter-hemant-soren-jmm-gets-reason-to-jump-on-delimitation-side-12395190#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/tunnelling-for-sikkims-historic-sivok-rangpo-railway-project-completed-12395750#publisher=newsstand]]>",
       "date": "<![CDATA[M",
       "tone": null
     },
@@ -45,69 +108,6 @@
       "source": "NDTV India",
       "domain": "www.ndtv.com",
       "url": "<![CDATA[https://www.ndtv.com/india-news/sanskari-thief-caught-on-camera-offers-prayers-before-stealing-cash-valuables-12395510#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "'Delimitation Won't Harm SC/ST': Amit Shah Defends Bill Amid Loud Protest",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-wont-harm-sc-st-amit-shah-defends-bill-amid-loud-protest-in-lok-sabha-12395529#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Indian Air Force Apprenticeship 2026: Registration Closes Today For 446 Posts",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/indian-air-force-apprenticeship-2026-registration-closes-today-for-446-posts-12395518#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "russia_ukraine",
-      "title": "59 vs 31: DMK's 'Tug Of War' Jab At Congress, TVK Over Delimitation Bill",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-bill-tamil-nadu-mk-stalin-59-vs-31-dmks-tug-of-war-jab-at-congress-tvk-over-delimitation-bill-12395428#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "How Chandrababu Naidu Stepped Up As PM Modi's Key NDA Ally In Delimitation Push",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/how-chandrababu-naidu-stepped-up-as-pm-modis-key-nda-ally-in-delimitation-push-12395334#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "scl_brics",
-      "title": "Jharkhand Chief Minister Honours Student Who Wrote Class 10 Exam With His Mouth, Scored 93.8%",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/jharkhand-chief-minister-honours-student-who-wrote-class-10-exam-with-his-mouth-scored-93-8-12395290#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Video: UP Groom Demands Thar In Dowry, Bride's Family Gifts Toy Car",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/video-up-groom-demands-thar-in-dowry-brides-family-gifts-toy-car-12395270#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/uttar-pradesh-super-tet-admit-card-2026-out-check-exam-shift-timings-12395240#publisher=newsstand]]>",
       "date": "<![CDATA[M",
       "tone": null
     },
@@ -220,110 +220,110 @@
       "tone": null
     },
     {
+      "topic": "rss",
+      "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Will AI make us stupid? Some studies already point to declining cognition",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition?traffic_source=rss",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Bus carrying students and school staff crashes in Myanmar, killing 24",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
       "topic": "pakistan_economy",
-      "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
+      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Duterte victims who run Philippine cafe hope for justice",
+      "title": "How likely are Manchester United to be relegated from the Premier League?",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "pakistan_economy",
-      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+      "url": "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+      "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
+      "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+      "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+      "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Bangladesh must not let political violence take over",
+      "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Spain election exposes deep divisions over Sanchez’s legacy",
+      "title": "Spain’s far right is triumphant, but the left is not defeated",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Yemen president to continue military operations ‘until Houthis defeated’",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Spain swings to the right, handing Vox kingmaker role",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss",
       "date": "Mon, 30 No",
       "tone": null
     },
@@ -418,20 +418,20 @@
       "tone": null
     },
     {
-      "topic": "china_military",
-      "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+      "topic": "punjab_drugs",
+      "title": "Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "topic": "china_military",
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
       "date": "Mon, 30 No",
       "tone": null
     },
@@ -491,7 +491,7 @@
     },
     {
       "topic": "rss",
-      "title": "US stocks set to rise at open as tech rebound continues",
+      "title": "US tech stocks set to rise at end of bruising month",
       "source": "Financial Times",
       "domain": "www.ft.com",
       "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
@@ -499,29 +499,38 @@
       "tone": null
     },
     {
-      "topic": "russia_ukraine",
-      "title": "European petrol prices near Iran war lows as refineries crank up production",
+      "topic": "rss",
+      "title": "Markets threaten to force hand of policymakers and companies",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption",
+      "title": "Nvidia’s Huang heads to Washington facing tough questions",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "China widens lead in clinical trials as west falls behind",
+      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8?syn-25a6b1a6=1",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "pakistan_economy",
+      "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
       "date": "Mon, 30 No",
       "tone": null
     },
@@ -536,109 +545,109 @@
     },
     {
       "topic": "rss",
-      "title": "How Hong Kong can add business value in the age of agentic AI",
+      "title": "Australia pauses Anthropic AI data centre application, firm’s first in country",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375935/how-hong-kong-can-add-business-value-age-agentic-ai",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3376312/australia-pauses-anthropic-ai-data-centre-application-firms-first-country",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Hong Kong cultural venues must look beyond ticket sales to survive, industry leaders say",
+      "title": "Seven wonders seen in global landmarks made in Hong Kong Science Park",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376284/hong-kong-cultural-venues-must-look-beyond-ticket-sales-survive-industry-leaders-say",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "russia_ukraine",
-      "title": "Indonesia’s Papua spaceport plan faces clan revolt as Russia and India circle",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/people/article/3376279/indonesias-papua-spaceport-plan-faces-clan-revolt-russia-and-india-circle",
+      "url": "https://www.scmp.com/presented/news/hong-kong/topics/7-wonders-made-hong-kong-tech/article/3376060/seven-wonders-seen-global-landmarks-made-hong-kong-science-park",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Over 8 in 10 Singapore residents back death penalty for serious crimes, survey shows",
+      "title": "Why monetisation remains the missing piece in AI growth story",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376283/over-8-10-singapore-residents-back-death-penalty-serious-crimes-survey-shows",
+      "url": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Kick-off for kindness: Hong Kong Football Club holds charity cup for 28th year",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3376308/kick-kindness-hong-kong-football-club-holds-charity-cup-28th-year",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Chinese woman helps elderly villagers make US$1.2m a year through online sales",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376278/chinese-woman-helps-elderly-villagers-make-us12m-year-through-online-sales",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show",
+      "title": "As gold’s strategic appeal grows, China’s SOEs look deeper into Africa",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/military/article/3376268/china-looks-set-unveil-j-10cse-twin-seat-export-fighter-zhuhai-air-show",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "russia_ukraine",
-      "title": "India’s Gandhi warns of ‘death of democracy’ over Modi’s parliament expansion",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376267/indias-gandhi-warns-death-democracy-over-modis-parliament-expansion",
+      "url": "https://www.scmp.com/economy/policy/article/3376269/golds-strategic-appeal-grows-chinas-soes-look-deeper-africa",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Hong Kong to revisit fines for data breaches, offer free cybersecurity scans",
+      "title": "Congo Ebola deaths pass 6,000, attacks on health workers disrupt response",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376264/hong-kong-revisit-fines-data-breaches-offer-free-cybersecurity-scans",
+      "url": "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Viral clip of Malaysia kids’ walking event fuels ethnic row, official review",
+      "title": "Hong Kong unveils merger incentives for well-established schools",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/people/article/3376261/viral-clip-malaysia-kids-walking-event-fuels-ethnic-row-official-review",
-      "date": "Mon, 30 No",
-      "tone": null
-    },
-    {
-      "topic": "pakistan_economy",
-      "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Chinese diplomats step up peace efforts in Middle East and Horn of Africa",
+      "title": "Mother arrested after son allegedly made to beg over HK$2,160 broken crystals",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376240/chinese-diplomats-step-peace-efforts-middle-east-and-horn-africa",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376299/mother-arrested-after-son-allegedly-made-beg-over-hk2160-broken-crystals",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "As Hong Kong’s Central rents rise, firms eye Kowloon business districts for space",
+      "title": "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space",
+      "url": "https://www.scmp.com/business/article/3376249/chinese-language-brain-computer-interface-helps-als-patient-speak-real-time",
       "date": "Mon, 30 No",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Dozens of HSBC cards suspended as police hunt 2 suspects over ATM skimming device",
+      "title": "Hong Kong sets guidelines on how to assess and treat cardiovascular disease",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376252/hong-kong-police-hunt-2-suspects-who-planted-card-reading-chip-hsbc-atm",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376281/hong-kong-healthcare-body-issues-clinical-guidelines-cardiovascular-disease",
+      "date": "Mon, 30 No",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "How Hong Kong can add business value in the age of agentic AI",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375935/how-hong-kong-can-add-business-value-age-agentic-ai",
       "date": "Mon, 30 No",
       "tone": null
     },

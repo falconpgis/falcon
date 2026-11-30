@@ -1,20 +1,15 @@
 {
-  "generated":"2026-11-23T10:30:06.739349Z",
+  "generated":"2026-11-30T11:18:30.442625Z",
   "source":"Google Trends (pytrends)",
   "geo":"IN-PB",
   "note":"Relative interest 0-100 within Punjab, India; 7-day window",
   "keywords":{
     "Punjab kisan":{
-      "avg_7d":2.5,
+      "avg_7d":2.7,
       "peak_7d":100,
       "last":0
     },
-    "Punjab suicide":{
-      "avg_7d":0.6,
-      "peak_7d":100,
-      "last":0
-    },
-    "paddy stubble burning":{
+    "karz mafi Punjab":{
       "avg_7d":0.6,
       "peak_7d":100,
       "last":0
