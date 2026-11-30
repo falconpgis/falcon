@@ -155,26 +155,46 @@
     }
     @media (max-width: 800px) { #brand .sub { display: none; } }
 
-    /* Engine nav tabs */
-    #engines {
-      display: flex; align-items: stretch;
-      flex: 1; height: 100%; overflow-x: auto;
-      scrollbar-width: none;
+    /* Section nav pills */
+    #section-nav {
+      display: flex; align-items: center;
+      flex: 1; height: 100%; padding: 0 10px; gap: 4px;
     }
-    #engines::-webkit-scrollbar { display: none; }
+    .sec-btn {
+      background: none; border: none;
+      color: #888; cursor: pointer; height: 32px;
+      transition: all 0.15s; display: flex;
+      align-items: center; justify-content: center;
+      white-space: nowrap; padding: 0 18px;
+      font-size: 13px; letter-spacing: 0.5px;
+      border-radius: 6px; flex-shrink: 0;
+    }
+    .sec-btn:hover  { color: var(--gold); background: rgba(200,150,42,0.10); }
+    .sec-btn.active { color: var(--gold); background: rgba(200,150,42,0.16); font-weight: 600; }
 
-    .eng-btn {
-      background: none; border: none; border-right: 1px solid var(--topbar-border);
-      color: #999; cursor: pointer; height: 100%;
-      transition: all 0.16s; display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: 3px;
-      white-space: nowrap; padding: 0 18px; min-width: 70px; flex-shrink: 0;
+    /* Status strip */
+    #status-strip {
+      display: flex; align-items: center; gap: 20px;
+      height: 30px; flex-shrink: 0;
+      background: #111;
+      border-bottom: 1px solid rgba(200,150,42,0.12);
+      padding: 0 18px;
+      font-size: 11px;
     }
-    .eng-btn:hover  { color: var(--gold); background: rgba(200,150,42,0.10); }
-    .eng-btn.active { color: var(--gold); background: rgba(200,150,42,0.14);
-                      border-bottom: 2px solid var(--gold); }
-    .eng-btn .eng-num { font-size: 11px; font-weight: 700; line-height: 1; letter-spacing: 1px; color: inherit; }
-    .eng-btn .eng-lbl { font-size: 10px; line-height: 1; letter-spacing: 0.5px; }
+    .strip-item { display: flex; align-items: center; gap: 5px; cursor: default; }
+    .strip-dot  { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+    .strip-val  { color: #ccc; font-variant-numeric: tabular-nums; font-family: 'Consolas', monospace; font-size: 11px; }
+    .strip-lbl  { color: #555; font-size: 10px; }
+    .strip-alerts {
+      margin-left: auto; font-size: 10px; color: var(--gold);
+      cursor: pointer; padding: 2px 8px; border-radius: 3px;
+      transition: background 0.15s;
+    }
+    .strip-alerts:hover { background: rgba(200,150,42,0.12); }
+    @media (max-width: 640px) {
+      #status-strip { gap: 12px; padding: 0 10px; overflow-x: auto; scrollbar-width: none; }
+      #status-strip::-webkit-scrollbar { display: none; }
+    }
 
     /* Live Map button */
     #live-map-btn {
@@ -217,7 +237,7 @@
       line-height: 1; letter-spacing: -1px;
     }
     @media (max-width: 640px) {
-      #engines { display: none; }
+      #section-nav { display: none; }
       #live-map-btn .map-lbl { display: none; }
       #mob-menu-btn { display: flex; align-items: center; }
     }
@@ -595,7 +615,7 @@
 
       /* Hamburger always visible on mobile */
       #mob-menu-btn { display: flex !important; align-items: center; }
-      #engines { display: none !important; }
+      #section-nav { display: none !important; }
     }
 
     /* ── Command bar ───────────────────────────────── */
@@ -833,27 +853,9 @@
       <span class="sub">Punjab Geospatial Intelligence</span>
     </div>
 
-    <div id="engines">
-      <button class="eng-btn" data-engine="1" title="Historical Record">
-        <span class="eng-num">I</span>
-        <span class="eng-lbl">History</span>
-      </button>
-      <button class="eng-btn active" data-engine="2" title="Present Monitoring">
-        <span class="eng-num">II</span>
-        <span class="eng-lbl">Live</span>
-      </button>
-      <button class="eng-btn" data-engine="3" title="Geopolitical Intelligence">
-        <span class="eng-num">III</span>
-        <span class="eng-lbl">Geo</span>
-      </button>
-      <button class="eng-btn" data-engine="4" title="Prediction & Foresight">
-        <span class="eng-num">IV</span>
-        <span class="eng-lbl">Future</span>
-      </button>
-      <button class="eng-btn" data-engine="5" title="Civilisational Intelligence">
-        <span class="eng-num">V</span>
-        <span class="eng-lbl">Diaspora</span>
-      </button>
+    <div id="section-nav">
+      <button class="sec-btn active" data-section="trends"       onclick="switchSection('trends')">Trends</button>
+      <button class="sec-btn"        data-section="intelligence" onclick="switchSection('intelligence')">Intelligence</button>
     </div>
 
     <!-- Live Map button -->
@@ -877,23 +879,10 @@
       style="background:none;border:none;color:#888;font-size:22px;cursor:pointer;padding:0 14px;height:100%;flex-shrink:0;">☰</button>
   </div>
 
-  <!-- Mobile engines drawer -->
+  <!-- Mobile section drawer -->
   <div id="mob-menu" style="display:none;position:fixed;top:var(--topbar-h);left:0;right:0;background:var(--topbar-bg);border-bottom:1px solid var(--topbar-border);z-index:200;flex-direction:column;box-shadow:0 4px 12px rgba(0,0,0,0.3);">
-    <button class="eng-btn" data-engine="1" style="width:100%;height:52px;border-right:none;border-bottom:1px solid var(--topbar-border);">
-      <span class="eng-num">I</span><span class="eng-lbl">History</span>
-    </button>
-    <button class="eng-btn active" data-engine="2" style="width:100%;height:52px;border-right:none;border-bottom:1px solid var(--topbar-border);">
-      <span class="eng-num">II</span><span class="eng-lbl">Live Monitoring</span>
-    </button>
-    <button class="eng-btn" data-engine="3" style="width:100%;height:52px;border-right:none;border-bottom:1px solid var(--topbar-border);">
-      <span class="eng-num">III</span><span class="eng-lbl">Geopolitical</span>
-    </button>
-    <button class="eng-btn" data-engine="4" style="width:100%;height:52px;border-right:none;border-bottom:1px solid var(--topbar-border);">
-      <span class="eng-num">IV</span><span class="eng-lbl">Predictions</span>
-    </button>
-    <button class="eng-btn" data-engine="5" style="width:100%;height:52px;border-right:none;">
-      <span class="eng-num">V</span><span class="eng-lbl">Diaspora</span>
-    </button>
+    <button class="sec-btn active" data-section="trends" onclick="switchSection('trends');document.getElementById('mob-menu').style.display='none';" style="width:100%;height:52px;border-radius:0;justify-content:flex-start;padding:0 20px;border-bottom:1px solid var(--topbar-border);">Trends</button>
+    <button class="sec-btn" data-section="intelligence" onclick="switchSection('intelligence');document.getElementById('mob-menu').style.display='none';" style="width:100%;height:52px;border-radius:0;justify-content:flex-start;padding:0 20px;">Intelligence</button>
   </div>
 
   <!-- ── INTELLIGENCE PANEL ──────────────────────────── -->
@@ -1235,17 +1224,34 @@
   </script>
   <!-- ── DASHBOARD — primary permanent view ──────────────── -->
   <div id="dash-overlay">
+
+    <!-- Status strip — always visible -->
+    <div id="status-strip">
+      <div class="strip-item" id="strip-fires"><span class="strip-dot" style="background:#ff7043"></span><span class="strip-val" id="strip-fires-val">—</span><span class="strip-lbl">fires</span></div>
+      <div class="strip-item" id="strip-aqi"><span class="strip-dot" style="background:#e53935"></span><span class="strip-val" id="strip-aqi-val">—</span><span class="strip-lbl">AQI</span></div>
+      <div class="strip-item" id="strip-wheat"><span class="strip-dot" style="background:#c8962a"></span><span class="strip-val" id="strip-wheat-val">—</span><span class="strip-lbl">wheat</span></div>
+      <div class="strip-item" id="strip-water"><span class="strip-dot" style="background:#2196f3"></span><span class="strip-val" id="strip-water-val">—</span><span class="strip-lbl">water</span></div>
+      <div class="strip-item" id="strip-fx"><span class="strip-dot" style="background:#888"></span><span class="strip-val" id="strip-fx-val">—</span><span class="strip-lbl">INR/USD</span></div>
+      <div class="strip-alerts" id="strip-alerts-btn" onclick="switchSection('intelligence');dashSwitchTab('alerts');" title="Go to alerts"></div>
+    </div>
+
     <div id="dash-topbar">
-      <div id="dash-tabs">
-        <button class="dash-tab-btn" data-tab="history" onclick="dashSwitchTab('history')">I · History</button>
-        <button class="dash-tab-btn active" data-tab="fires" onclick="dashSwitchTab('fires')">II · Fires</button>
-        <button class="dash-tab-btn" data-tab="aqi"   onclick="dashSwitchTab('aqi')">II · Air</button>
-        <button class="dash-tab-btn" data-tab="mandi" onclick="dashSwitchTab('mandi')">II · Mandi</button>
-        <button class="dash-tab-btn" data-tab="economy" onclick="dashSwitchTab('economy')">II · Economy</button>
-        <button class="dash-tab-btn" data-tab="geopolitics" onclick="dashSwitchTab('geopolitics')">III · Geo</button>
-        <button class="dash-tab-btn" data-tab="intel" onclick="dashSwitchTab('intel')">III · Intel</button>
-        <button class="dash-tab-btn" data-tab="predictions" onclick="dashSwitchTab('predictions')">IV · Predict</button>
-        <button class="dash-tab-btn" data-tab="diaspora" onclick="dashSwitchTab('diaspora')">V · Diaspora</button>
+      <!-- Trends sub-tabs -->
+      <div id="dash-tabs" class="section-tabs trends-tabs">
+        <button class="dash-tab-btn active" data-tab="fires"   onclick="dashSwitchTab('fires')">Fires</button>
+        <button class="dash-tab-btn" data-tab="aqi"            onclick="dashSwitchTab('aqi')">Air quality</button>
+        <button class="dash-tab-btn" data-tab="mandi"          onclick="dashSwitchTab('mandi')">Mandi</button>
+        <button class="dash-tab-btn" data-tab="groundwater"    onclick="dashSwitchTab('groundwater')">Water</button>
+        <button class="dash-tab-btn" data-tab="weather"        onclick="dashSwitchTab('weather')">Weather</button>
+        <button class="dash-tab-btn" data-tab="economy"        onclick="dashSwitchTab('economy')">Economy</button>
+      </div>
+      <!-- Intelligence sub-tabs -->
+      <div id="intel-tabs" class="section-tabs intel-tabs" style="display:none">
+        <button class="dash-tab-btn" data-tab="alerts"         onclick="dashSwitchTab('alerts')">Alerts</button>
+        <button class="dash-tab-btn" data-tab="intel"          onclick="dashSwitchTab('intel')">News</button>
+        <button class="dash-tab-btn" data-tab="predictions"    onclick="dashSwitchTab('predictions')">Predictions</button>
+        <button class="dash-tab-btn" data-tab="history"        onclick="dashSwitchTab('history')">History</button>
+        <button class="dash-tab-btn" data-tab="diaspora"       onclick="dashSwitchTab('diaspora')">Diaspora</button>
       </div>
     </div>
 
@@ -1384,6 +1390,42 @@
       </div>
 
 
+      <!-- GROUNDWATER TAB -->
+      <div class="dash-tab-pane" data-tab="groundwater">
+        <div class="dash-row">
+          <div class="dash-card full">
+            <div class="dash-card-title" style="display:flex;justify-content:space-between;align-items:center;">
+              Groundwater Levels — Punjab Districts
+              <button onclick="toggleMapPanel('gw')" style="font-size:10px;padding:3px 10px;background:rgba(33,150,243,0.15);border:1px solid rgba(33,150,243,0.4);border-radius:4px;color:#42a5f5;cursor:pointer;">🗺 Show on Map</button>
+            </div>
+            <div class="dash-gw-kpi"></div>
+            <div class="gw-grid" id="dash-gw-grid"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEATHER TAB -->
+      <div class="dash-tab-pane" data-tab="weather">
+        <div class="dash-row">
+          <div class="dash-card full">
+            <div class="dash-card-title">Weather — Punjab Stations · Open-Meteo</div>
+            <div id="weather-strip-full" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALERTS TAB -->
+      <div class="dash-tab-pane" data-tab="alerts">
+        <div class="dash-row">
+          <div class="dash-card full">
+            <div class="dash-card-title">Active Alerts — derived from trends data</div>
+            <div id="alerts-tab-content">
+              <div class="pred-empty" style="padding:20px 0">Loading alerts…</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- GEOPOLITICS TAB -->
       <div class="dash-tab-pane" data-tab="geopolitics">
         <div id="geopolitics-tab-content">
@@ -1489,8 +1531,36 @@
     };
     window.closeDashboard = closeDashboard;
 
+    // Which tabs belong to each section
+    const SECTION_TABS = {
+      trends:       ['fires','aqi','mandi','groundwater','weather','economy'],
+      intelligence: ['alerts','intel','predictions','history','diaspora','geopolitics']
+    };
+    const SECTION_DEFAULT = { trends: 'fires', intelligence: 'alerts' };
+
+    // Switch top-level section (Trends / Intelligence)
+    window.switchSection = function(section) {
+      document.querySelectorAll('.sec-btn').forEach(b =>
+        b.classList.toggle('active', b.dataset.section === section));
+      const trendsEl = document.getElementById('dash-tabs');
+      const intelEl  = document.getElementById('intel-tabs');
+      if (trendsEl) trendsEl.style.display = section === 'trends' ? 'flex' : 'none';
+      if (intelEl)  intelEl.style.display  = section === 'intelligence' ? 'flex' : 'none';
+      window._activeSection = section;
+      // Switch to default tab for section if current tab not in section
+      const currentTab = window._activeTab;
+      const inSection  = SECTION_TABS[section] || [];
+      if (!inSection.includes(currentTab)) {
+        window.dashSwitchTab(SECTION_DEFAULT[section] || inSection[0]);
+      }
+    };
+
     // Tab switching wired in HTML via onclick; also wire renderTab
     window.dashSwitchTab = function(tab) {
+      window._activeTab = tab;
+      // Auto-switch section if tab belongs to other section
+      const section = Object.keys(SECTION_TABS).find(s => SECTION_TABS[s].includes(tab));
+      if (section && section !== window._activeSection) window.switchSection(section);
       document.querySelectorAll('.dash-tab-btn').forEach(b =>
         b.classList.toggle('active', b.dataset.tab === tab));
       document.querySelectorAll('.dash-tab-pane').forEach(p =>
@@ -1505,6 +1575,8 @@
       } else if (tab === 'predictions') {
         const el = document.getElementById('predictions-tab-content');
         if (el && window._renderPredTab) window._renderPredTab(el);
+      } else if (tab === 'alerts') {
+        _renderAlertsTab();
       } else if (window._dashModule && window._dashModule._renderTab) {
         window._dashModule._renderTab(tab);
       }
@@ -1512,6 +1584,8 @@
 
     // Auto-init: open dashboard — map opens only when user clicks Live Map
     document.addEventListener('DOMContentLoaded', () => {
+      window._activeSection = 'trends';
+      window._activeTab = 'fires';
       setTimeout(() => {
         initEngine2Panel();
         window.openDashboard('fires');
@@ -1519,22 +1593,9 @@
         if (newsFeedEl && window._renderMiniNews) {
           window._renderMiniNews(newsFeedEl, 6);
         }
+        _populateStatusStrip();
         // Map panel stays closed; layers load on first open (see toggleMapPanel)
       }, 1800);
-    });
-
-    // Engine button routing — each engine opens dashboard to its primary tab
-    const ENGINE_TAB = { '1': 'history', '2': 'fires', '3': 'geopolitics', '4': 'predictions', '5': 'diaspora' };
-    document.querySelectorAll('.eng-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const eng = btn.dataset.engine;
-        const tab = ENGINE_TAB[eng] || 'fires';
-        window.openDashboard(tab);
-        if (eng === '2') setTimeout(() => initEngine2Panel(), 400);
-        // Close mobile menu on selection
-        const mm = document.getElementById('mob-menu');
-        if (mm) mm.style.display = 'none';
-      });
     });
   </script>
 
@@ -2006,20 +2067,98 @@
     const open = m.style.display === 'flex';
     m.style.display = open ? 'none' : 'flex';
   }
-  // Wire mobile engine buttons too
-  document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('#mob-menu .eng-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const eng = btn.dataset.engine;
-        const ENGINE_TAB_MOB = { '1':'history','2':'fires','3':'geopolitics','4':'predictions','5':'diaspora' };
-        const tab = ENGINE_TAB_MOB[eng] || 'fires';
-        if (window.openDashboard) window.openDashboard(tab);
-        document.getElementById('mob-menu').style.display = 'none';
-        document.querySelectorAll('.eng-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-      });
+  // Mobile section buttons are wired inline in HTML via onclick
+
+  // ── Status strip — populate from live data files ─────────────────────────
+  function _populateStatusStrip() {
+    // Fires
+    fetch('./public/data/punjab_fires.geojson').then(r=>r.json()).then(d=>{
+      const today = new Date().toISOString().slice(0,10);
+      const count = (d.features||[]).filter(f=>f.properties&&f.properties.date&&f.properties.date.startsWith(today)).length;
+      const el = document.getElementById('strip-fires-val');
+      if (el) el.textContent = count || (d.features||[]).length;
+    }).catch(()=>{});
+
+    // AQI
+    fetch('./public/data/punjab_aqi.json').then(r=>r.json()).then(d=>{
+      const stations = d.stations || d;
+      const vals = Array.isArray(stations) ? stations.map(s=>s.aqi||s.AQI||0).filter(Boolean) : [];
+      const worst = vals.length ? Math.max(...vals) : null;
+      const el = document.getElementById('strip-aqi-val');
+      if (el && worst) {
+        const lbl = worst>300?'Severe':worst>200?'Very Poor':worst>150?'Poor':worst>100?'Moderate':'Good';
+        el.textContent = lbl;
+        el.style.color = worst>200?'#e53935':worst>100?'#ff9800':'#4caf6e';
+      }
+    }).catch(()=>{});
+
+    // Wheat price
+    fetch('./public/data/punjab_mandi.json').then(r=>r.json()).then(d=>{
+      const items = d.records||d.data||d;
+      const wheat = Array.isArray(items) ? items.find(i=>/wheat/i.test(i.commodity||i.crop||'')) : null;
+      const price = wheat ? (wheat.modal_price||wheat.price||wheat.avg_price) : null;
+      const el = document.getElementById('strip-wheat-val');
+      if (el && price) el.textContent = '₹'+Math.round(price).toLocaleString();
+    }).catch(()=>{});
+
+    // Groundwater
+    fetch('./public/data/punjab_groundwater.geojson').then(r=>r.json()).then(d=>{
+      const features = d.features||[];
+      const depths = features.map(f=>f.properties&&f.properties.depth_m).filter(Boolean);
+      const avg = depths.length ? (depths.reduce((a,b)=>a+b,0)/depths.length).toFixed(1) : null;
+      const el = document.getElementById('strip-water-val');
+      if (el && avg) { el.textContent = avg+'m'; el.style.color = '#42a5f5'; }
+    }).catch(()=>{});
+
+    // Currency INR/USD
+    fetch('./public/data/currencies.json').then(r=>r.json()).then(d=>{
+      const rate = d.INR||d.inr||(d.rates&&d.rates.INR);
+      const el = document.getElementById('strip-fx-val');
+      if (el && rate) el.textContent = parseFloat(rate).toFixed(1);
+    }).catch(()=>{});
+  }
+
+  // ── Alerts tab renderer — derives alerts from live data ───────────────────
+  function _renderAlertsTab() {
+    const el = document.getElementById('alerts-tab-content');
+    if (!el || el._loaded) return;
+    el._loaded = true;
+    el.innerHTML = '<div class="pred-empty">Checking data…</div>';
+    const alerts = [];
+    const promises = [
+      fetch('./public/data/punjab_fires.geojson').then(r=>r.json()).then(d=>{
+        const count = (d.features||[]).length;
+        if (count > 50) alerts.push({ color:'#ff7043', text:`${count} fire hotspots detected across Punjab`, src:'NASA FIRMS · today' });
+      }).catch(()=>{}),
+      fetch('./public/data/punjab_aqi.json').then(r=>r.json()).then(d=>{
+        const stations = d.stations||d;
+        const bad = Array.isArray(stations)?stations.filter(s=>(s.aqi||s.AQI||0)>200):[];
+        if (bad.length) alerts.push({ color:'#e53935', text:`AQI above 200 in ${bad.length} station${bad.length>1?'s':''}`, src:'CPCB · today' });
+      }).catch(()=>{}),
+      fetch('./public/data/punjab_groundwater.geojson').then(r=>r.json()).then(d=>{
+        const features = d.features||[];
+        const deep = features.filter(f=>f.properties&&(f.properties.depth_m||0)>8);
+        if (deep.length > features.length/2) alerts.push({ color:'#42a5f5', text:`Groundwater below 8m in ${deep.length} districts`, src:'CGWB · latest' });
+      }).catch(()=>{}),
+    ];
+    Promise.all(promises).then(()=>{
+      if (!alerts.length) {
+        el.innerHTML = '<div style="padding:20px 0;text-align:center;font-size:12px;color:var(--muted)">No active alerts — all indicators within normal range</div>';
+        return;
+      }
+      el.innerHTML = alerts.map(a=>`
+        <div style="display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid var(--panel-border)">
+          <span style="width:8px;height:8px;border-radius:50%;background:${a.color};flex-shrink:0;margin-top:4px;display:inline-block"></span>
+          <div style="flex:1">
+            <div style="font-size:13px;color:var(--text);line-height:1.4">${a.text}</div>
+            <div style="font-size:10px;color:var(--muted);margin-top:2px">${a.src}</div>
+          </div>
+        </div>`).join('');
+      // Update strip alert count
+      const stripBtn = document.getElementById('strip-alerts-btn');
+      if (stripBtn) stripBtn.textContent = alerts.length + ' alert' + (alerts.length>1?'s':'') + ' →';
     });
-  });
+  }
 
   // ── ACLED conflict layer on globe ─────────────────────────────────────────
   const ACLED_COLORS = {
@@ -2336,13 +2475,18 @@
 
     // ── Tab switches ──
     const TAB_ALIASES = {
-      fires:     ['fire','fires','hotspot'],
-      aqi:       ['aqi','air quality','air','pollution'],
-      mandi:     ['mandi','market','wheat','rice','price','prices','crop','crops','weather'],
-      geo:       ['geo','geopolitical','geopolitics','border','acled','conflict','cpec'],
-      economy:   ['economy','economic','trade','currency','currencies','gdp','comtrade'],
-      history:   ['history','historical','sikh','heritage','battle','misl','wars'],
-      diaspora:  ['diaspora','diaspora','canada','uk','nri','migrant'],
+      fires:       ['fire','fires','hotspot'],
+      aqi:         ['aqi','air quality','air','pollution'],
+      mandi:       ['mandi','market','wheat','rice','price','prices','crop','crops'],
+      groundwater: ['water','groundwater','ground water','gw','aquifer'],
+      weather:     ['weather','rain','rainfall','temperature','meteo'],
+      economy:     ['economy','economic','trade','currency','currencies','gdp','comtrade'],
+      alerts:      ['alerts','alert','warning','warnings'],
+      intel:       ['news','intelligence','feed'],
+      geopolitics: ['geo','geopolitical','geopolitics','border','acled','conflict','cpec'],
+      predictions: ['predict','predictions','forecast','index','distress'],
+      history:     ['history','historical','sikh','heritage','battle','misl','wars'],
+      diaspora:    ['diaspora','canada','uk','nri','migrant'],
     };
     for (const [tab, aliases] of Object.entries(TAB_ALIASES)) {
       if (aliases.some(a => cmd.includes(a))) {
