@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FALCON — Data Explorer</title>
+<style>
+:root {
+  --bg:       #0d0d0d;
+  --bg2:      #141414;
+  --bg3:      #1a1a1a;
+  --border:   rgba(200,150,42,0.15);
+  --gold:     #c8962a;
+  --gold2:    #e6b84a;
+  --text:     #ccc;
+  --text2:    #888;
+  --text3:    #555;
+  --green:    #4caf50;
+  --amber:    #ff9800;
+  --red:      #e53935;
+  --blue:     #2196f3;
+  --teal:     #26c6da;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; min-height: 100vh; }
+
+/* ── TOPBAR ── */
+#topbar {
+  display: flex; align-items: center; gap: 12px;
+  background: #111; border-bottom: 1px solid var(--border);
+  padding: 0 20px; height: 48px; position: sticky; top: 0; z-index: 100;
+}
+#topbar .logo { color: var(--gold); font-size: 15px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
+#topbar .sep { color: var(--text3); font-size: 11px; }
+#topbar .title { color: var(--text2); font-size: 12px; letter-spacing: 0.5px; }
+#topbar a.back { margin-left: auto; color: var(--text2); font-size: 11px; text-decoration: none; padding: 5px 12px; border: 1px solid var(--border); border-radius: 4px; transition: color 0.15s; }
+#topbar a.back:hover { color: var(--gold); border-color: var(--gold); }
+#search-wrap { display: flex; align-items: center; margin-left: 20px; }
+#search-input {
+  background: var(--bg3); border: 1px solid var(--border); color: var(--text);
+  padding: 5px 10px; border-radius: 4px; font-size: 12px; width: 180px; outline: none;
+}
+#search-input:focus { border-color: var(--gold); }
+
+/* ── LAYOUT ── */
+#layout { display: flex; height: calc(100vh - 48px); overflow: hidden; }
+
+/* ── SIDEBAR ── */
+#sidebar {
+  width: 220px; flex-shrink: 0; overflow-y: auto; background: var(--bg2);
+  border-right: 1px solid var(--border); padding: 12px 0;
+}
+.grp-label {
+  color: var(--text3); font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; padding: 10px 16px 4px;
+}
+.src-btn {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  background: none; border: none; color: var(--text2); cursor: pointer;
+  padding: 7px 16px; font-size: 12px; text-align: left; transition: all 0.12s;
+  border-left: 2px solid transparent;
+}
+.src-btn:hover  { color: var(--text); background: rgba(255,255,255,0.03); }
+.src-btn.active { color: var(--gold); background: rgba(200,150,42,0.08); border-left-color: var(--gold); }
+.src-btn .dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.src-btn .cnt { margin-left: auto; font-size: 10px; color: var(--text3); font-variant-numeric: tabular-nums; }
+
+/* ── MAIN CONTENT ── */
+#main { flex: 1; overflow-y: auto; padding: 20px 24px; }
+
+/* ── PANEL ── */
+.panel { display: none; }
+.panel.active { display: block; }
+
+.panel-header { margin-bottom: 16px; }
+.panel-title { font-size: 16px; font-weight: 600; color: #eee; margin-bottom: 4px; }
+.panel-meta { font-size: 11px; color: var(--text3); display: flex; align-items: center; gap: 16px; }
+.panel-meta .freshness { display: flex; align-items: center; gap: 5px; }
+.freshness-dot { width: 7px; height: 7px; border-radius: 50%; }
+.panel-meta .source-tag { background: var(--bg3); border: 1px solid var(--border); border-radius: 3px; padding: 1px 6px; font-size: 10px; color: var(--text2); }
+
+/* ── TABLE ── */
+.tbl-wrap { overflow-x: auto; border-radius: 6px; border: 1px solid var(--border); }
+table { width: 100%; border-collapse: collapse; min-width: 400px; }
+thead th {
+  background: var(--bg3); color: var(--text2); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.5px; text-transform: uppercase; padding: 8px 12px;
+  text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap;
+  cursor: pointer; user-select: none; position: sticky; top: 0;
+}
+thead th:hover { color: var(--gold); }
+thead th .sort-arrow { margin-left: 4px; opacity: 0.4; }
+thead th.sorted .sort-arrow { opacity: 1; color: var(--gold); }
+tbody tr { border-bottom: 1px solid rgba(255,255,255,0.03); transition: background 0.1s; }
+tbody tr:last-child { border-bottom: none; }
+tbody tr:hover { background: rgba(255,255,255,0.025); }
+tbody td { padding: 7px 12px; color: var(--text); font-size: 12px; vertical-align: middle; }
+tbody td.num { font-family: 'Consolas', 'Courier New', monospace; color: #aaa; }
+tbody td.good  { color: var(--green); }
+tbody td.warn  { color: var(--amber); }
+tbody td.bad   { color: var(--red); }
+tbody td.muted { color: var(--text3); }
+tbody td .badge {
+  display: inline-block; padding: 1px 7px; border-radius: 3px;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.3px;
+}
+.empty-state { text-align: center; padding: 40px 20px; color: var(--text3); font-size: 12px; }
+.empty-state .icon { font-size: 28px; margin-bottom: 8px; }
+
+/* ── RAW JSON TOGGLE ── */
+.raw-toggle { margin-top: 16px; }
+.raw-toggle button {
+  background: none; border: 1px solid var(--border); color: var(--text2); cursor: pointer;
+  padding: 5px 12px; font-size: 11px; border-radius: 4px; transition: all 0.12s;
+}
+.raw-toggle button:hover { border-color: var(--gold); color: var(--gold); }
+.raw-json { display: none; margin-top: 10px; background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: 14px; overflow-x: auto; max-height: 300px; }
+.raw-json pre { font-family: 'Consolas', monospace; font-size: 11px; color: #999; white-space: pre-wrap; word-break: break-all; }
+
+/* ── FILTER ROW ── */
+.filter-row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.filter-row input {
+  background: var(--bg3); border: 1px solid var(--border); color: var(--text);
+  padding: 5px 10px; border-radius: 4px; font-size: 12px; width: 220px; outline: none;
+}
+.filter-row input:focus { border-color: var(--gold); }
+.filter-row .rec-count { font-size: 11px; color: var(--text3); margin-left: auto; }
+
+/* ── STAT TILES ── */
+.stat-row { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+.stat-tile {
+  background: var(--bg3); border: 1px solid var(--border); border-radius: 6px;
+  padding: 10px 16px; min-width: 120px;
+}
+.stat-tile .s-label { font-size: 10px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+.stat-tile .s-val { font-size: 18px; font-weight: 700; color: #eee; font-variant-numeric: tabular-nums; }
+.stat-tile .s-sub { font-size: 10px; color: var(--text3); margin-top: 2px; }
+
+/* ── OVERVIEW ── */
+#overview { display: block; }
+.ov-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; margin-top: 12px; }
+.ov-card {
+  background: var(--bg2); border: 1px solid var(--border); border-radius: 7px;
+  padding: 14px 16px; cursor: pointer; transition: all 0.15s;
+}
+.ov-card:hover { border-color: var(--gold); background: rgba(200,150,42,0.05); }
+.ov-card .ov-name { font-size: 13px; font-weight: 600; color: #ddd; margin-bottom: 4px; }
+.ov-card .ov-src  { font-size: 10px; color: var(--text3); margin-bottom: 8px; }
+.ov-card .ov-row  { display: flex; align-items: center; justify-content: space-between; }
+.ov-card .ov-cnt  { font-size: 20px; font-weight: 700; color: #eee; }
+.ov-card .ov-unit { font-size: 10px; color: var(--text3); }
+.ov-card .ov-fresh{ font-size: 10px; }
+
+/* scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
+</style>
+</head>
+<body>
+
+<div id="topbar">
+  <span class="logo">FALCON</span>
+  <span class="sep">›</span>
+  <span class="title">Data Explorer</span>
+  <div id="search-wrap">
+    <input id="search-input" type="text" placeholder="Jump to source…" oninput="filterSidebar(this.value)">
+  </div>
+  <a class="back" href="index.html">← Back to FALCON</a>
+</div>
+
+<div id="layout">
+  <div id="sidebar">
+    <!-- filled by JS -->
+  </div>
+  <div id="main">
+    <div id="overview" class="panel active">
+      <div class="panel-header">
+        <div class="panel-title">All Data Sources</div>
+        <div class="panel-meta"><span id="ov-summary">Loading…</span></div>
+      </div>
+      <div class="ov-grid" id="ov-grid"><!-- cards --></div>
+    </div>
+    <!-- panels inserted by JS -->
+  </div>
+</div>
+
+<script>
+// ── DATA SOURCE MANIFEST ──────────────────────────────────────────────────
+const SOURCES = [
+  // ── Environment ──
+  { id:'fires',      group:'Environment', label:'Fire Hotspots',     file:'public/data/punjab_fires.geojson',       src:'NASA FIRMS VIIRS',      type:'geojson-props', cols:['date','latitude','longitude','bright_ti4','confidence','frp'] },
+  { id:'aqi',        group:'Environment', label:'Air Quality (AQI)', file:'public/data/punjab_aqi.json',            src:'CPCB SAMEER',           type:'geojson-props', cols:['station','city','aqi','category','date'] },
+  { id:'groundwater',group:'Environment', label:'Groundwater',       file:'public/data/punjab_groundwater.geojson', src:'CGWB',                  type:'geojson-props', cols:['district','depth_mbgl','risk','date','source'] },
+  { id:'reservoirs', group:'Environment', label:'Reservoirs',        file:'public/data/punjab_reservoirs.json',     src:'Punjab Govt / CWC',     type:'geojson-props', cols:['name','river','state','frl_mcm','storage_mcm','percent_full','alert','date'] },
+  { id:'weather',    group:'Environment', label:'Weather',           file:'public/data/weather.json',               src:'Open-Meteo',            type:'custom-weather' },
+  { id:'earthquakes',group:'Environment', label:'Earthquakes',       file:'public/data/earthquakes.geojson',        src:'USGS',                  type:'geojson-props', cols:['mag','place','time','felt','tsunami'] },
+
+  // ── Agriculture ──
+  { id:'mandi',      group:'Agriculture', label:'Mandi Prices',      file:'public/data/punjab_mandi.json',          src:'AGMARKNET / data.gov.in',type:'geojson-props', cols:['mandi','city','main_crop','main_price','msp'] },
+  { id:'commodities',group:'Agriculture', label:'Global Commodities', file:'public/data/commodities.json',          src:'World Bank Pink Sheet',  type:'custom-commodities' },
+  { id:'fao',        group:'Agriculture', label:'FAO Prices',         file:'public/data/fao_prices.json',           src:'FAO',                    type:'custom-fao' },
+  { id:'trends',     group:'Agriculture', label:'Google Trends',      file:'public/data/punjab_trends.json',        src:'Google Trends / pytrends',type:'custom-trends' },
+
+  // ── Economy ──
+  { id:'currencies', group:'Economy',     label:'Currencies',         file:'public/data/currencies.json',           src:'ExchangeRate-API',       type:'custom-currencies' },
+  { id:'comtrade',   group:'Economy',     label:'Trade (Comtrade)',    file:'public/data/comtrade.json',             src:'UN Comtrade',            type:'custom-comtrade' },
+  { id:'bonds',      group:'Economy',     label:'SDL Bonds',           file:'public/data/punjab_sdl_bonds.json',    src:'RBI / NSE',              type:'custom-bonds' },
+  { id:'worldbank',  group:'Economy',     label:'World Bank Indicators',file:'public/data/worldbank_indicators.json',src:'World Bank',            type:'custom-worldbank' },
+
+  // ── Intelligence ──
+  { id:'news',       group:'Intelligence',label:'Regional News',      file:'public/data/regional_news.json',        src:'RSS Feeds',              type:'custom-news' },
+  { id:'geopolitics',group:'Intelligence',label:'Geopolitics',        file:'public/data/geopolitics.json',          src:'FALCON Analyst',         type:'custom-geopolitics' },
+  { id:'predictions',group:'Intelligence',label:'Predictions',        file:'public/data/predictions.json',          src:'FALCON Engine 4',        type:'custom-predictions' },
+  { id:'eurasian',   group:'Intelligence',label:'Eurasian Signals',   file:'public/data/eurasian_signals.json',     src:'World Bank / BDI',       type:'custom-eurasian' },
+  { id:'events',     group:'Intelligence',label:'ACLED Events',       file:'public/data/punjab_events.geojson',     src:'ACLED',                  type:'geojson-props', cols:['date','type','sub_type','country','admin1','location'] },
+  { id:'geopolmap',  group:'Intelligence',label:'Geopolitical Sites', file:'public/data/geopolitical.geojson',      src:'FALCON Engine 3',        type:'geojson-props', cols:['name','category','description','source'] },
+  { id:'prediction_map',group:'Intelligence',label:'Prediction Map',  file:'public/data/punjab_prediction.geojson',src:'FALCON Engine 4',        type:'geojson-props', cols:['district','region','ddi_score','category','gw_depth_mbgl'] },
+
+  // ── Civilisation ──
+  { id:'diaspora',   group:'Civilisation',label:'Sikh Diaspora',      file:'public/data/sikh_diaspora.geojson',     src:'Various / FALCON',       type:'geojson-props', cols:['city','country','region','sikh_population','description'] },
+  { id:'mps',        group:'Civilisation',label:'Sikh Politicians',    file:'public/data/sikh_mps.json',            src:'Wikipedia / FALCON',     type:'custom-mps' },
+  { id:'gurdwaras',  group:'Civilisation',label:'Gurdwaras',           file:'public/data/gurdwaras.geojson',        src:'SGPC / FALCON',          type:'geojson-props', cols:['name','location','type','source'] },
+  { id:'histsites',  group:'Civilisation',label:'Historical Sites',    file:'public/data/sikh_historical_sites.geojson',src:'FALCON Engine 1',   type:'geojson-props', cols:['name','location','category','guru','description'] },
+  { id:'vessels',    group:'Civilisation',label:'Vessels',             file:'public/data/vessels.geojson',          src:'MarineTraffic / AIS',    type:'geojson-props', cols:['name','country','type','port_type','date'] },
+  { id:'airtraffic', group:'Civilisation',label:'Air Traffic',         file:'public/data/air_traffic.geojson',      src:'OpenSky Network',        type:'geojson-props', cols:['callsign','country','altitude_ft','speed_kts','heading'] },
+  { id:'diaspora_summary',group:'Civilisation',label:'Diaspora Summary',file:'public/data/diaspora_summary.json',  src:'Various',                type:'custom-diaspora-summary' },
+];
+
+const GROUP_COLORS = {
+  Environment: '#4caf50',
+  Agriculture:  '#ff9800',
+  Economy:      '#2196f3',
+  Intelligence: '#e53935',
+  Civilisation: '#c8962a',
+};
+
+// ── STATE ──────────────────────────────────────────────────────────────────
+const _cache = {};
+let _activeId = null;
+let _sortCol = null, _sortDir = 1;
+
+// ── BOOT ──────────────────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  buildSidebar();
+  loadAllForOverview();
+});
+
+// ── SIDEBAR ──────────────────────────────────────────────────────────────
+function buildSidebar() {
+  const groups = [...new Set(SOURCES.map(s => s.group))];
+  let html = `<div class="src-btn active" data-id="overview" onclick="showPanel('overview')" style="font-weight:600;color:var(--gold)">
+    <span style="font-size:14px">⊞</span> Overview
+  </div>`;
+  for (const g of groups) {
+    html += `<div class="grp-label" style="color:${GROUP_COLORS[g]}88">${g}</div>`;
+    for (const s of SOURCES.filter(x => x.group === g)) {
+      html += `<button class="src-btn" data-id="${s.id}" onclick="showPanel('${s.id}')">
+        <span class="dot" style="background:${GROUP_COLORS[s.group]}"></span>
+        ${s.label}
+        <span class="cnt" id="cnt-${s.id}">…</span>
+      </button>`;
+    }
+  }
+  document.getElementById('sidebar').innerHTML = html;
+}
+
+function filterSidebar(q) {
+  q = q.toLowerCase();
+  document.querySelectorAll('.src-btn[data-id]').forEach(btn => {
+    if (btn.dataset.id === 'overview') return;
+    btn.style.display = (!q || btn.textContent.toLowerCase().includes(q)) ? '' : 'none';
+  });
+}
+
+// ── OVERVIEW ──────────────────────────────────────────────────────────────
+async function loadAllForOverview() {
+  let total = 0, loaded = 0;
+  const grid = document.getElementById('ov-grid');
+  grid.innerHTML = SOURCES.map(s =>
+    `<div class="ov-card" onclick="showPanel('${s.id}')" id="ovc-${s.id}">
+      <div class="ov-name">${s.label}</div>
+      <div class="ov-src">${s.src}</div>
+      <div class="ov-row">
+        <div><span class="ov-cnt" id="ovc-cnt-${s.id}">…</span> <span class="ov-unit">records</span></div>
+        <span class="ov-fresh" id="ovc-fresh-${s.id}"></span>
+      </div>
+    </div>`
+  ).join('');
+
+  for (const s of SOURCES) {
+    fetchSource(s).then(({rows, generated}) => {
+      const n = rows.length;
+      total += n;
+      loaded++;
+      const el = document.getElementById(`ovc-cnt-${s.id}`);
+      if (el) el.textContent = n;
+      const fel = document.getElementById(`ovc-fresh-${s.id}`);
+      if (fel) {
+        const {label, color} = freshness(generated);
+        fel.innerHTML = `<span style="color:${color}">${label}</span>`;
+      }
+      const cntEl = document.getElementById(`cnt-${s.id}`);
+      if (cntEl) cntEl.textContent = n;
+      if (loaded === SOURCES.length) {
+        document.getElementById('ov-summary').textContent =
+          `${SOURCES.length} sources · ${total.toLocaleString()} total records`;
+      }
+    }).catch(() => {
+      const el = document.getElementById(`ovc-cnt-${s.id}`);
+      if (el) el.textContent = 'err';
+      const cntEl = document.getElementById(`cnt-${s.id}`);
+      if (cntEl) cntEl.textContent = '—';
+    });
+  }
+}
+
+// ── FRESHNESS ──────────────────────────────────────────────────────────────
+function freshness(isoStr) {
+  if (!isoStr) return { label: 'unknown', color: 'var(--text3)' };
+  // handle ms timestamps
+  const d = typeof isoStr === 'number' ? new Date(isoStr) : new Date(isoStr);
+  if (isNaN(d.getTime())) return { label: 'unknown', color: 'var(--text3)' };
+  const diff = (Date.now() - d) / 86400000;
+  const label = d.toISOString().slice(0, 10);
+  if (diff < 2)  return { label, color: 'var(--green)' };
+  if (diff < 8)  return { label, color: 'var(--amber)' };
+  return          { label, color: 'var(--red)' };
+}
+
+function formatDate(isoStr) {
+  if (!isoStr) return '—';
+  if (typeof isoStr === 'number') return new Date(isoStr).toISOString().slice(0, 10);
+  return isoStr.slice(0, 10);
+}
+
+// ── FETCH & PARSE ──────────────────────────────────────────────────────────
+async function fetchSource(src) {
+  if (_cache[src.id]) return _cache[src.id];
+  const res = await fetch(src.file);
+  const raw = await res.json();
+  const result = parseSource(src, raw);
+  _cache[src.id] = { ...result, raw };
+  return _cache[src.id];
+}
+
+function parseSource(src, raw) {
+  const type = src.type;
+
+  if (type === 'geojson-props') {
+    const feats = raw.features || [];
+    const rows = feats.map(f => {
+      const r = { ...f.properties };
+      if (f.geometry && f.geometry.coordinates) {
+        r._lat = f.geometry.coordinates[1];
+        r._lon = f.geometry.coordinates[0];
+      }
+      // flatten nested prices object (mandi)
+      if (r.prices && typeof r.prices === 'object') {
+        for (const [k,v] of Object.entries(r.prices)) r[`price_${k}`] = v;
+        delete r.prices;
+      }
+      // convert ms timestamps to ISO date strings
+      if (typeof r.time === 'number') r.time = new Date(r.time).toISOString().slice(0,10);
+      if (typeof r.updated === 'number') r.updated = new Date(r.updated).toISOString().slice(0,10);
+      return r;
+    });
+    const generated = raw.metadata?.generated || raw.generated || raw.metadata?.fetched_utc || '';
+    return { rows, generated };
+  }
+
+  if (type === 'custom-weather') {
+    const rows = (raw.forecast || []).map(d => ({
+      date: d.date, temp_max_C: d.temp_max, temp_min_C: d.temp_min,
+      rain_mm: d.rain_mm, rain_prob_pct: d.rain_prob, wind_kmh: d.wind_kmh
+    }));
+    if (raw.current) {
+      rows.unshift({ date: raw.current.time?.slice(0,10) + ' (now)',
+        temp_max_C: raw.current.temperature, temp_min_C: '—',
+        rain_mm: '—', rain_prob_pct: '—', wind_kmh: raw.current.windspeed });
+    }
+    return { rows, generated: raw.fetched_utc || '' };
+  }
+
+  if (type === 'custom-currencies') {
+    const rows = Object.entries(raw.rates || {}).map(([code, v]) => ({
+      currency: v.label, code, inr_per_unit: v.inr_per_unit, per_inr: v.per_inr
+    }));
+    return { rows, generated: raw.generated || '' };
+  }
+
+  if (type === 'custom-commodities') {
+    const prices = raw.prices || {};
+    const msp = raw.msp_inr_quintal || {};
+    const keys = [...new Set([...Object.keys(prices), ...Object.keys(msp)])];
+    const rows = keys.map(k => ({
+      commodity: k,
+      price_usd_mt: prices[k]?.value ?? '—',
+      date: prices[k]?.date ?? '—',
+      msp_inr_quintal: msp[k] ?? '—',
+    }));
+    return { rows, generated: raw.generated || '' };
+  }
+
+  if (type === 'custom-fao') {
+    const comms = raw.commodities || {};
+    const rows = Object.entries(comms).map(([k,v]) => ({
+      commodity: k, price: v?.value ?? '—', unit: v?.unit ?? '—',
+      date: v?.date ?? '—', source: v?.source ?? '—'
+    }));
+    if (raw.fao_ffpi) {
+      (raw.fao_ffpi).forEach(r => rows.push({ commodity:'FAO FFPI', price: r.value, unit:'index', date: r.date }));
+    }
+    return { rows, generated: raw.generated_at || '' };
+  }
+
+  if (type === 'custom-trends') {
+    const rows = Object.entries(raw.keywords || {}).map(([kw, v]) => ({
+      keyword: kw, avg_7d: v.avg_7d, peak_7d: v.peak_7d, last: v.last
+    }));
+    return { rows, generated: raw.generated || '' };
+  }
+
+  if (type === 'custom-comtrade') {
+    const rows = [];
+    const year = raw.data_year || '—';
+    for (const [section, obj] of Object.entries(raw)) {
+      if (typeof obj !== 'object' || section === 'falcon_signals') continue;
+      if (section === 'fetched_utc' || section === 'data_year') continue;
+      if (Array.isArray(obj)) continue;
+      for (const [k, v] of Object.entries(obj)) {
+        if (typeof v === 'number') {
+          rows.push({ section, indicator: k, value: v.toLocaleString(), year });
+        }
+      }
+    }
+    // falcon signals
+    if (Array.isArray(raw.falcon_signals)) {
+      raw.falcon_signals.forEach(s => rows.push({ section:'signals', indicator: s.signal||s, value:'—', year }));
+    } else if (raw.falcon_signals) {
+      for (const [k,v] of Object.entries(raw.falcon_signals)) {
+        rows.push({ section:'signals', indicator: k, value: typeof v==='object' ? JSON.stringify(v) : v, year });
+      }
+    }
+    return { rows, generated: raw.fetched_utc || '' };
+  }
+
+  if (type === 'custom-bonds') {
+    const rows = [];
+    if (raw.latest) {
+      rows.push({ type:'latest', ...raw.latest });
+    }
+    (raw.history || []).forEach(h => rows.push({ type:'history', ...h }));
+    return { rows, generated: raw.generated || '' };
+  }
+
+  if (type === 'custom-worldbank') {
+    const rows = [];
+    for (const [country, v] of Object.entries(raw.countries || {})) {
+      for (const [ind, val] of Object.entries(v.indicators || {})) {
+        rows.push({ country, indicator: ind, value: val?.value ?? '—',
+          year: val?.year ?? '—', unit: val?.unit ?? '' });
+      }
+    }
+    return { rows, generated: raw.generated_at || '' };
+  }
+
+  if (type === 'custom-news') {
+    const rows = (raw.relevant_articles || []).map(a => ({
+      date: a.pub_date?.slice(0,10) || '—',
+      outlet: a.outlet, country: a.country,
+      title: a.title, summary: a.summary?.slice(0,120) || '—'
+    }));
+    return { rows, generated: raw.generated_at || '' };
+  }
+
+  if (type === 'custom-geopolitics') {
+    const rows = [];
+    const flat = (section, obj, depth=0) => {
+      if (!obj || typeof obj !== 'object') return;
+      if (Array.isArray(obj)) {
+        obj.forEach((item, i) => {
+          if (typeof item === 'string') rows.push({ section, key:`[${i}]`, value: item });
+          else flat(`${section}[${i}]`, item, depth+1);
+        });
+      } else {
+        for (const [k,v] of Object.entries(obj)) {
+          if (typeof v === 'string' || typeof v === 'number')
+            rows.push({ section, key: k, value: String(v).slice(0,160) });
+          else if (depth < 2) flat(section + '.' + k, v, depth+1);
+        }
+      }
+    };
+    for (const [k,v] of Object.entries(raw)) {
+      if (k === 'generated' || k === 'date') continue;
+      flat(k, v);
+    }
+    return { rows, generated: raw.generated || '' };
+  }
+
+  if (type === 'custom-predictions') {
+    const rows = [];
+    for (const [k,v] of Object.entries(raw)) {
+      if (k === 'generated' || k === 'date') continue;
+      if (typeof v === 'object' && v !== null) {
+        const score = v.score ?? v.level ?? v.current_debt_lc ?? v.estimated_crisis_year ?? '—';
+        const level = v.level ?? '—';
+        const note  = v.note ?? '';
+        rows.push({ indicator: k, score, level, note: String(note).slice(0,120) });
+      }
+    }
+    return { rows, generated: raw.generated || '' };
+  }
+
+  if (type === 'custom-eurasian') {
+    const rows = [];
+    for (const [k,v] of Object.entries(raw.commodities || {})) {
+      rows.push({ type:'commodity', indicator: v.label, value: v.value ?? '—', unit: v.unit, date: v.wb_date ?? '—' });
+    }
+    if (raw.baltic_dry_index) {
+      const b = raw.baltic_dry_index;
+      rows.push({ type:'BDI', indicator:'Baltic Dry Index', value: b.value ?? '—', unit:'index', date: b.date ?? '—' });
+    }
+    for (const [k,v] of Object.entries(raw.currency_30d || {})) {
+      rows.push({ type:'currency', indicator: k, value: v.change_pct ?? '—', unit:'% 30d chg', date: raw.date ?? '—' });
+    }
+    return { rows, generated: raw.generated || '' };
+  }
+
+  if (type === 'custom-mps') {
+    const rows = (raw.politicians || []).map(p => ({
+      name: p.name, country: p.country, party: p.party, role: p.role, constituency: p.constituency
+    }));
+    return { rows, generated: raw.fetched_utc || '' };
+  }
+
+  if (type === 'custom-diaspora-summary') {
+    const rows = (raw.by_country || []).map(c => ({
+      country: c.country, gurdwaras: c.gurdwaras, politicians: c.politicians
+    }));
+    return { rows, generated: raw.fetched_utc || '' };
+  }
+
+  return { rows: [], generated: '' };
+}
+
+// ── SHOW PANEL ────────────────────────────────────────────────────────────
+async function showPanel(id) {
+  // update sidebar
+  document.querySelectorAll('.src-btn').forEach(b =>
+    b.classList.toggle('active', b.dataset.id === id));
+
+  if (id === 'overview') {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.getElementById('overview').classList.add('active');
+    return;
+  }
+
+  const src = SOURCES.find(s => s.id === id);
+  if (!src) return;
+
+  // ensure panel exists
+  let panel = document.getElementById(`panel-${id}`);
+  if (!panel) {
+    panel = document.createElement('div');
+    panel.className = 'panel';
+    panel.id = `panel-${id}`;
+    panel.innerHTML = `<div class="empty-state"><div class="icon">⏳</div>Loading…</div>`;
+    document.getElementById('main').appendChild(panel);
+  }
+
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  panel.classList.add('active');
+  _activeId = id;
+  _sortCol = null; _sortDir = 1;
+
+  // already rendered?
+  if (panel.dataset.rendered) return;
+
+  try {
+    const { rows, generated, raw } = await fetchSource(src);
+    renderPanel(panel, src, rows, generated, raw);
+    panel.dataset.rendered = '1';
+  } catch (e) {
+    panel.innerHTML = `<div class="empty-state"><div class="icon">⚠️</div>Failed to load: ${e.message}</div>`;
+  }
+}
+
+// ── RENDER PANEL ──────────────────────────────────────────────────────────
+function renderPanel(panel, src, rows, generated, raw) {
+  const { label, color } = freshness(generated);
+  const dotColor = generated ?
+    ((() => { const d = (Date.now()-new Date(generated))/86400000; return d<2?'var(--green)':d<8?'var(--amber)':'var(--red)'; })()) :
+    'var(--text3)';
+
+  const cols = deriveColumns(rows, src);
+  const tableId = `tbl-${src.id}`;
+
+  panel.innerHTML = `
+    <div class="panel-header">
+      <div class="panel-title">${src.label}</div>
+      <div class="panel-meta">
+        <div class="freshness">
+          <span class="freshness-dot" style="background:${dotColor}"></span>
+          <span style="color:${dotColor}">${label}</span>
+        </div>
+        <span class="source-tag">${src.src}</span>
+        <span>${rows.length} records</span>
+      </div>
+    </div>
+    <div class="filter-row">
+      <input type="text" placeholder="Filter rows…" oninput="filterTable('${tableId}', this.value)">
+      <span class="rec-count" id="rc-${tableId}">${rows.length} records</span>
+    </div>
+    <div class="tbl-wrap">
+      ${buildTable(tableId, cols, rows)}
+    </div>
+    <div class="raw-toggle">
+      <button onclick="toggleRaw('raw-${src.id}', this)">Show raw JSON</button>
+      <div class="raw-json" id="raw-${src.id}">
+        <pre>${escHtml(JSON.stringify(raw, null, 2).slice(0, 8000))}${JSON.stringify(raw).length > 8000 ? '\n… (truncated)' : ''}</pre>
+      </div>
+    </div>`;
+}
+
+function deriveColumns(rows, src) {
+  if (!rows.length) return src.cols || [];
+  // use src.cols as preferred order, then add any extra
+  const all = new Set();
+  rows.slice(0, 20).forEach(r => Object.keys(r).forEach(k => { if (!k.startsWith('color')) all.add(k); }));
+  const pref = src.cols || [];
+  const extra = [...all].filter(k => !pref.includes(k) && !['color','_lat','_lon','icon_type','url','detail','tz','updated','link','relevant'].includes(k));
+  return [...pref.filter(c => all.has(c)), ...extra].slice(0, 10);
+}
+
+function buildTable(id, cols, rows) {
+  if (!rows.length) return `<div class="empty-state"><div class="icon">📭</div>No records collected yet</div>`;
+  if (!cols.length) return `<div class="empty-state"><div class="icon">❓</div>Unrecognised structure</div>`;
+
+  const header = cols.map(c =>
+    `<th onclick="sortTable('${id}',${JSON.stringify(c)})" data-col="${c}">
+      ${colLabel(c)} <span class="sort-arrow">↕</span>
+    </th>`
+  ).join('');
+
+  const bodyRows = rows.map(r =>
+    `<tr>${cols.map(c => `<td class="${cellClass(c, r[c])}">${cellVal(c, r[c])}</td>`).join('')}</tr>`
+  ).join('');
+
+  return `<table id="${id}">
+    <thead><tr>${header}</tr></thead>
+    <tbody>${bodyRows}</tbody>
+  </table>`;
+}
+
+function colLabel(c) {
+  return c.replace(/_/g,' ').replace(/\b\w/g,l=>l.toUpperCase());
+}
+
+function cellClass(col, val) {
+  if (val === null || val === undefined || val === '—' || val === '') return 'muted';
+  const c = col.toLowerCase();
+  if (c.includes('aqi') || c.includes('score') || c.includes('depth') || c.includes('risk')) {
+    const n = parseFloat(val);
+    if (!isNaN(n)) {
+      if (c.includes('aqi'))  return n < 100 ? 'good' : n < 200 ? 'warn' : 'bad';
+      if (c.includes('risk') && typeof val === 'string') {
+        return val.toLowerCase().includes('critical') ? 'bad' : val.toLowerCase().includes('high') ? 'warn' : 'good';
+      }
+    }
+  }
+  if (c.includes('alert') && typeof val === 'string' && val.toLowerCase() !== 'normal') return 'warn';
+  const n = parseFloat(val);
+  return !isNaN(n) ? 'num' : '';
+}
+
+function cellVal(col, val) {
+  if (val === null || val === undefined) return '<span class="muted">—</span>';
+  if (typeof val === 'object') return `<span class="muted">[${Array.isArray(val)?val.length+' items':'obj'}]</span>`;
+  const str = String(val);
+  if (!str || str === '—') return '<span class="muted">—</span>';
+
+  // badge for category/risk/level
+  const col2 = col.toLowerCase();
+  if (col2 === 'category' || col2 === 'risk' || col2 === 'level' || col2 === 'alert') {
+    const lo = str.toLowerCase();
+    const color =
+      lo.includes('critical') || lo.includes('very poor') || lo.includes('severe') ? '#e53935' :
+      lo.includes('high') || lo.includes('poor') || lo.includes('warning') ? '#ff9800' :
+      lo.includes('moderate') || lo.includes('medium') ? '#ffeb3b' :
+      lo.includes('good') || lo.includes('low') || lo.includes('normal') ? '#4caf50' : '#888';
+    return `<span class="badge" style="background:${color}22;color:${color}">${escHtml(str)}</span>`;
+  }
+
+  // truncate long text
+  return str.length > 90 ? escHtml(str.slice(0, 90)) + '<span class="muted">…</span>' : escHtml(str);
+}
+
+function escHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+// ── FILTER ────────────────────────────────────────────────────────────────
+function filterTable(tableId, q) {
+  const tbl = document.getElementById(tableId);
+  if (!tbl) return;
+  const lo = q.toLowerCase();
+  let vis = 0;
+  tbl.querySelectorAll('tbody tr').forEach(tr => {
+    const match = !q || tr.textContent.toLowerCase().includes(lo);
+    tr.style.display = match ? '' : 'none';
+    if (match) vis++;
+  });
+  const rc = document.getElementById(`rc-${tableId}`);
+  if (rc) rc.textContent = q ? `${vis} of ${tbl.querySelectorAll('tbody tr').length} records` : `${vis} records`;
+}
+
+// ── SORT ──────────────────────────────────────────────────────────────────
+function sortTable(tableId, col) {
+  const tbl = document.getElementById(tableId);
+  if (!tbl) return;
+  if (_sortCol === col) _sortDir *= -1; else { _sortCol = col; _sortDir = 1; }
+
+  const tbody = tbl.querySelector('tbody');
+  const rows = [...tbody.querySelectorAll('tr')];
+  const headers = [...tbl.querySelectorAll('thead th')];
+  const ci = headers.findIndex(h => h.dataset.col === col);
+
+  rows.sort((a, b) => {
+    const av = a.cells[ci]?.textContent.trim() || '';
+    const bv = b.cells[ci]?.textContent.trim() || '';
+    const an = parseFloat(av), bn = parseFloat(bv);
+    if (!isNaN(an) && !isNaN(bn)) return (an - bn) * _sortDir;
+    return av.localeCompare(bv) * _sortDir;
+  });
+
+  headers.forEach(h => {
+    h.classList.toggle('sorted', h.dataset.col === col);
+    const arr = h.querySelector('.sort-arrow');
+    if (arr) arr.textContent = h.dataset.col === col ? (_sortDir === 1 ? '↑' : '↓') : '↕';
+  });
+  rows.forEach(r => tbody.appendChild(r));
+}
+
+// ── RAW JSON ──────────────────────────────────────────────────────────────
+function toggleRaw(id, btn) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const show = el.style.display !== 'block';
+  el.style.display = show ? 'block' : 'none';
+  btn.textContent = show ? 'Hide raw JSON' : 'Show raw JSON';
+}
+</script>
+</body>
+</html>
