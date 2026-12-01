@@ -1,0 +1,233 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.192,
+          32.162
+        ]
+      },
+      "properties": {
+        "id": "misl-bhangi",
+        "name": "Bhangi Misl",
+        "capital": "Gujranwala",
+        "territory": "central Punjab",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.192,
+          32.162
+        ]
+      },
+      "properties": {
+        "id": "misl-sukerchakia",
+        "name": "Sukerchakia",
+        "capital": "Gujranwala",
+        "territory": "NW Punjab (Ranjit Singh)",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.38,
+          31.381
+        ]
+      },
+      "properties": {
+        "id": "misl-ahluwalia",
+        "name": "Ahluwalia",
+        "capital": "Kapurthala",
+        "territory": "Doaba",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.379,
+          31.828
+        ]
+      },
+      "properties": {
+        "id": "misl-ramgarhia",
+        "name": "Ramgarhia",
+        "capital": "Sri Hargobindpur",
+        "territory": "central Doaba",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8,
+          31.9
+        ]
+      },
+      "properties": {
+        "id": "misl-kanhaiya",
+        "name": "Kanhaiya",
+        "capital": "Sohian",
+        "territory": "Gurdaspur area",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.0,
+          30.929
+        ]
+      },
+      "properties": {
+        "id": "misl-nakkai",
+        "name": "Nakkai",
+        "capital": "Chunian",
+        "territory": "south Punjab",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.381,
+          30.34
+        ]
+      },
+      "properties": {
+        "id": "misl-phulkian",
+        "name": "Phulkian",
+        "capital": "Patiala",
+        "territory": "Malwa",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.879,
+          31.634
+        ]
+      },
+      "properties": {
+        "id": "misl-shahid",
+        "name": "Shahid Misl",
+        "capital": "Amritsar",
+        "territory": "Majha (guardians of Darbar Sahib)",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.782,
+          30.378
+        ]
+      },
+      "properties": {
+        "id": "misl-nishanwalia",
+        "name": "Nishanwalia",
+        "capital": "Ambala",
+        "territory": "SE Malwa",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.238,
+          31.658
+        ]
+      },
+      "properties": {
+        "id": "misl-dallewalia",
+        "name": "Dallewalia",
+        "capital": "Fatehpur Kherian",
+        "territory": "Doaba",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.203,
+          31.818
+        ]
+      },
+      "properties": {
+        "id": "misl-karora",
+        "name": "Karora Singhia",
+        "capital": "Batala",
+        "territory": "Majha",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.46,
+          29.517
+        ]
+      },
+      "properties": {
+        "id": "misl-faizullapuria",
+        "name": "Faizullapuria",
+        "capital": "Fatehabad",
+        "territory": "south Haryana",
+        "type": "misl_capital",
+        "date": "1748-1799",
+        "source": "curated"
+      }
+    }
+  ]
+}

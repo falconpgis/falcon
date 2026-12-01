@@ -1,0 +1,224 @@
+{
+  "generated_at": "2026-12-01T22:25:42.682569Z",
+  "source": "SIPRI (via World Bank API) + SIPRI public records",
+  "note": "Military expenditure in current USD. Arms transfers from SIPRI public annual reports.",
+  "military_expenditure": {
+    "India": {
+      "code": "IN",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 92057013588.16
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 2.3
+      }
+    },
+    "Pakistan": {
+      "code": "PK",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 11871380866.11
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 2.91
+      }
+    },
+    "China": {
+      "code": "CN",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 335524155624.44
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 1.72
+      }
+    },
+    "Russia": {
+      "code": "RU",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 190416640325.21
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 7.5
+      }
+    },
+    "United States": {
+      "code": "US",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 954387000000.0
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 3.12
+      }
+    },
+    "Saudi Arabia": {
+      "code": "SA",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 83181333333.33
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 6.48
+      }
+    },
+    "UAE": {
+      "code": "AE",
+      "expenditure_usd": {
+        "year": "2014",
+        "value": 22755071477.2
+      },
+      "pct_gdp": {
+        "year": "2014",
+        "value": 5.64
+      }
+    },
+    "Iran": {
+      "code": "IR",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 7396057109.81
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 2.09
+      }
+    },
+    "Afghanistan": {
+      "code": "AF",
+      "expenditure_usd": {
+        "year": "2021",
+        "value": 278250788.01
+      },
+      "pct_gdp": {
+        "year": "2021",
+        "value": 1.83
+      }
+    },
+    "Turkey": {
+      "code": "TR",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 29986711540.6
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 1.91
+      }
+    },
+    "Israel": {
+      "code": "IL",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 48281256782.26
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 7.81
+      }
+    },
+    "Kazakhstan": {
+      "code": "KZ",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 1308552096.6
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 0.43
+      }
+    },
+    "United Kingdom": {
+      "code": "GB",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 88977496940.39
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 2.35
+      }
+    },
+    "France": {
+      "code": "FR",
+      "expenditure_usd": {
+        "year": "2025",
+        "value": 68007580714.3
+      },
+      "pct_gdp": {
+        "year": "2025",
+        "value": 2.03
+      }
+    }
+  },
+  "arms_transfers_context": {
+    "India": {
+      "major_suppliers": [
+        "Russia",
+        "France",
+        "Israel",
+        "United States"
+      ],
+      "systems": {
+        "S-400 (Russia)": {
+          "delivered": 2021,
+          "qty": "5 regiments"
+        },
+        "Rafale (France)": {
+          "delivered": 2020,
+          "qty": "36 aircraft"
+        },
+        "INS Vikrant (domestic)": {
+          "delivered": 2022,
+          "qty": "1 carrier"
+        },
+        "Apache helicopters (US)": {
+          "delivered": 2019,
+          "qty": "22"
+        }
+      },
+      "note": "World's largest arms importer 2019-2023 (SIPRI)"
+    },
+    "Pakistan": {
+      "major_suppliers": [
+        "China",
+        "United States (pre-2010)",
+        "Turkey"
+      ],
+      "systems": {
+        "JF-17 Thunder (China/Pakistan)": {
+          "delivered": "ongoing",
+          "qty": "140+"
+        },
+        "HAROP drone (Israel)": {
+          "delivered": "reported 2015",
+          "qty": "unknown"
+        },
+        "HQ-9/P (China)": {
+          "delivered": "2021",
+          "qty": "reported"
+        }
+      },
+      "note": "China supplies ~70% of Pakistan arms imports (SIPRI 2019-2023)"
+    },
+    "China": {
+      "major_suppliers": [
+        "domestic"
+      ],
+      "note": "Self-sufficient; world's 4th largest arms exporter"
+    },
+    "Russia": {
+      "major_suppliers": [
+        "domestic"
+      ],
+      "note": "World's 2nd largest arms exporter; exports strained by Ukraine war"
+    }
+  }
+}

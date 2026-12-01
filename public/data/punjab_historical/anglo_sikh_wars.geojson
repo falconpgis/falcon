@@ -1,0 +1,243 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.704,
+          31.451
+        ]
+      },
+      "properties": {
+        "name": "Nankana Sahib (Parkash Asthan)",
+        "type": "gurdwara",
+        "date": "1469",
+        "notes": "Birthplace of Guru Nanak Dev Ji",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.876,
+          31.62
+        ]
+      },
+      "properties": {
+        "name": "Harmandir Sahib (Golden Temple)",
+        "type": "gurdwara",
+        "date": "1604",
+        "notes": "Compiled Guru Granth Sahib, built by Guru Arjan Dev Ji",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.497,
+          31.232
+        ]
+      },
+      "properties": {
+        "name": "Anandpur Sahib",
+        "type": "gurdwara",
+        "date": "1665",
+        "notes": "Founded by Guru Tegh Bahadur Ji; Khalsa founded 1699",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.387,
+          30.641
+        ]
+      },
+      "properties": {
+        "name": "Fatehgarh Sahib (Sirhind)",
+        "type": "gurdwara",
+        "date": "1705",
+        "notes": "Sahibzadey Shaheedi \u2014 two younger Sahibzade",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.415,
+          30.891
+        ]
+      },
+      "properties": {
+        "name": "Chamkaur Sahib",
+        "type": "gurdwara",
+        "date": "1704",
+        "notes": "Battle of Chamkaur \u2014 two elder Sahibzade",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.326,
+          19.065
+        ]
+      },
+      "properties": {
+        "name": "Hazur Sahib, Nanded",
+        "type": "gurdwara",
+        "date": "1708",
+        "notes": "Guru Gobind Singh Ji Jyoti Jot",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.515,
+          30.473
+        ]
+      },
+      "properties": {
+        "name": "Muktsar Sahib",
+        "type": "gurdwara",
+        "date": "1705",
+        "notes": "Muktsar battle \u2014 Chali Mukte",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.879,
+          31.62
+        ]
+      },
+      "properties": {
+        "name": "Jallianwala Bagh",
+        "type": "memorial",
+        "date": "1919",
+        "notes": "Massacre by British forces, April 13 1919",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.601,
+          30.775
+        ]
+      },
+      "properties": {
+        "name": "Battle of Mudki",
+        "type": "battle",
+        "date": "1845-12-18",
+        "notes": "First Anglo-Sikh War \u2014 first engagement",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.43,
+          31.07
+        ]
+      },
+      "properties": {
+        "name": "Battle of Sobraon",
+        "type": "battle",
+        "date": "1846-02-10",
+        "notes": "First Anglo-Sikh War \u2014 decisive British victory",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.53,
+          32.72
+        ]
+      },
+      "properties": {
+        "name": "Battle of Chillianwala",
+        "type": "battle",
+        "date": "1849-01-13",
+        "notes": "Second Anglo-Sikh War \u2014 Sikh tactical victory",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.313,
+          31.588
+        ]
+      },
+      "properties": {
+        "name": "Lahore Fort (Sikh Empire HQ)",
+        "type": "palace",
+        "date": "1799-1849",
+        "notes": "Capital of Sikh Empire under Maharaja Ranjit Singh",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4,
+          32.0
+        ]
+      },
+      "properties": {
+        "name": "Chhota Ghalughara 1746",
+        "type": "battle",
+        "date": "1746",
+        "notes": "Mughal-Sikh confrontation, thousands killed",
+        "source": "curated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.89,
+          30.53
+        ]
+      },
+      "properties": {
+        "name": "Vadda Ghalughara 1762",
+        "type": "battle",
+        "date": "1762",
+        "notes": "Ahmad Shah Durrani vs Sikh Khalsa \u2014 20,000+ killed",
+        "source": "curated"
+      }
+    }
+  ]
+}

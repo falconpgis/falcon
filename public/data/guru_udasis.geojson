@@ -1,0 +1,1126 @@
+{
+  "type": "FeatureCollection",
+  "generated_at": "2026-12-01T22:25:52.013678Z",
+  "total_stops": 53,
+  "udasis": [
+    "Udasi 1",
+    "Udasi 2",
+    "Udasi 3",
+    "Udasi 4"
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.187,
+          31.023
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 1,
+        "name": "Sultanpur Lodhi",
+        "note": "Departure point; revelation at River Bein",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.969,
+          29.39
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 2,
+        "name": "Panipat",
+        "note": "Met Shaikh Taahraan",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.209,
+          28.613
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 3,
+        "name": "Delhi",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.166,
+          29.945
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 4,
+        "name": "Haridwar",
+        "note": "Kumbh Mela visit; sun-water episode",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.191,
+          28.44
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 5,
+        "name": "Gorakhmata",
+        "note": "Later became Nanakmata; Sidh conversation",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.005,
+          25.317
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 6,
+        "name": "Benares (Varanasi)",
+        "note": "Major stop; conversation with Pandit Chatur Das",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.994,
+          24.796
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 7,
+        "name": "Gaya",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.818,
+          19.804
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 8,
+        "name": "Puri (Jagannath)",
+        "note": "Aarti episode at Jagannath Temple",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.882,
+          20.462
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 9,
+        "name": "Cuttack",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.313,
+          9.288
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 10,
+        "name": "Rameshwaram",
+        "note": "Southernmost point of Udasi 1",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.007,
+          9.669
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 11,
+        "name": "Sri Lanka (Jaffna)",
+        "note": "Ceylon visit",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.419,
+          13.634
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 12,
+        "name": "Tirupati",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.326,
+          19.065
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 13,
+        "name": "Nanded",
+        "note": "Later site of Sachkhand Sri Hazur Sahib",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.512,
+          17.913
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 14,
+        "name": "Bidar",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.343,
+          19.877
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 15,
+        "name": "Aurangabad",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.79,
+          19.998
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 16,
+        "name": "Nashik",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.777,
+          23.182
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 17,
+        "name": "Ujjain",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.028,
+          31.444
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 1",
+        "udasi_num": 1,
+        "direction": "East",
+        "years": "~1499-1506",
+        "seq": 18,
+        "name": "Kartarpur (return)",
+        "note": "Return and founding of Kartarpur",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.028,
+          31.444
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 1,
+        "name": "Kartarpur",
+        "note": "Departure",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.343,
+          31.549
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 2,
+        "name": "Lahore",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.704,
+          31.451
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 3,
+        "name": "Talwandi (Nankana)",
+        "note": "Birthplace visit",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.385,
+          30.343
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 4,
+        "name": "Pak Pattan",
+        "note": "Farid's shrine",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.481,
+          30.197
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 5,
+        "name": "Multan",
+        "note": "Major stop",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.37,
+          25.396
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 6,
+        "name": "Sindh",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.4,
+          23.733
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 7,
+        "name": "Kutch",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.967,
+          22.238
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 8,
+        "name": "Dwarka",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.401,
+          20.888
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 9,
+        "name": "Somnath",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.825,
+          21.388
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 10,
+        "name": "Mecca",
+        "note": "Famous shoe-turning episode",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.611,
+          24.467
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 11,
+        "name": "Medina",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.401,
+          33.34
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 12,
+        "name": "Baghdad",
+        "note": "Mardana and flower episode; met Pir Bahlol",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.179,
+          34.526
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 13,
+        "name": "Kabul",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.028,
+          31.444
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 2",
+        "udasi_num": 2,
+        "direction": "South / Arabia",
+        "years": "~1506-1513",
+        "seq": 14,
+        "name": "Kartarpur (return)",
+        "note": "Return",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.028,
+          31.444
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 1,
+        "name": "Kartarpur",
+        "note": "Departure",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.797,
+          34.084
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 2,
+        "name": "Srinagar",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.343,
+          34.202
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 3,
+        "name": "Baramulla",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.51,
+          34.216
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 4,
+        "name": "Amarnath",
+        "note": "Himalayan pilgrimage",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.312,
+          30.764
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 5,
+        "name": "Kailash Mansarovar",
+        "note": "Tibet; summit with Sidhs — Sidh Gosht",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.318,
+          27.7
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 6,
+        "name": "Nepal (Kathmandu)",
+        "note": "Pashupatinath",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.805,
+          28.631
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 7,
+        "name": "Pilibhit",
+        "note": "Nanakmata nearby",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.028,
+          31.444
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 3",
+        "udasi_num": 3,
+        "direction": "North / Himalayas",
+        "years": "~1514-1518",
+        "seq": 8,
+        "name": "Kartarpur (return)",
+        "note": "Return",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.028,
+          31.444
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 1,
+        "name": "Kartarpur",
+        "note": "Departure",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.663,
+          32.26
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 2,
+        "name": "Pasrur",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.531,
+          32.492
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 3,
+        "name": "Sialkot",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.207,
+          32.059
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 4,
+        "name": "Saidpur (Eminabad)",
+        "note": "Lalo's house; Babar's invasion foretold",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.179,
+          34.526
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 5,
+        "name": "Kabul",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.7,
+          31.628
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 6,
+        "name": "Kandahar",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.204,
+          34.352
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 7,
+        "name": "Herat",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.606,
+          36.297
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 8,
+        "name": "Mashad",
+        "note": "Imam Reza shrine",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 9,
+        "name": "Tehran",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.401,
+          33.34
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 10,
+        "name": "Baghdad",
+        "note": "Second visit; Pir Dastgir shrine",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.825,
+          21.388
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 11,
+        "name": "Mecca (second visit)",
+        "note": "",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.37,
+          25.396
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 12,
+        "name": "Sindh",
+        "note": "Return route through Sindh",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.028,
+          31.444
+        ]
+      },
+      "properties": {
+        "udasi": "Udasi 4",
+        "udasi_num": 4,
+        "direction": "West / Afghanistan",
+        "years": "~1518-1521",
+        "seq": 13,
+        "name": "Kartarpur (final)",
+        "note": "Settled permanently; final years",
+        "source": "Sri Nanak Parkash (Bhai Santokh Singh) / Janam Sakhis",
+        "date": "2026-12-01"
+      }
+    }
+  ]
+}
