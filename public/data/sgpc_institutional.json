@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "source": "FALCON Civilisational Intelligence Engine 5",
+    "description": "SGPC institutional health monitor — election status, Sahajdhari case, saroop crises",
+    "updated": "2026-12-02",
+    "update_frequency": "monthly"
+  },
+  "sgpc_election": {
+    "last_election_year": 2011,
+    "years_overdue": 14,
+    "status": "significantly_delayed",
+    "current_house_year": 2011,
+    "legal_barrier": "CWP 11978/2017 — Sehajdhari Sikh Party petition challenging Sikh Gurdwaras Amendment Act 2016 pending in Punjab and Haryana High Court",
+    "chief_commissioner_status": "Justice SS Saron denied extension (2025) — further delay mechanism",
+    "note": "Longest SGPC election gap in 100-year history. Badal machine using procedural delays to extend institutional control."
+  },
+  "sahajdhari_case": {
+    "case_number": "CWP 11978/2017",
+    "court": "Punjab and Haryana High Court",
+    "filed_by": "Sehajdhari Sikh Party",
+    "challenge": "Constitutional validity of Sikh Gurdwaras (Amendment) Act 2016 under Article 25",
+    "status": "pending",
+    "last_known_hearing": "2024-05-16",
+    "stay_granted": false,
+    "timeline": [
+      {"year": 1925, "event": "Section 2(10-A) Sikh Gurdwaras Act gives Sahajdharis formal recognition and SGPC voting rights"},
+      {"year": 2003, "event": "Vajpayee BJP government notification removes ~70 lakh Sahajdhari Sikhs from SGPC electoral rolls"},
+      {"year": 2011, "event": "Punjab Haryana HC full bench (Justice Surya Kant) quashes 2003 notification — Sehajdhari Sikh Federation v. Union of India"},
+      {"year": 2016, "event": "Parliament passes Sikh Gurdwaras (Amendment) Act 2016 — retroactively removes Sahajdhari voting rights from Oct 2003 — overturns HC ruling"},
+      {"year": 2017, "event": "Sehajdhari Sikh Party files CWP 11978/2017 in Punjab Haryana HC challenging 2016 amendment"},
+      {"year": 2024, "event": "Punjab Haryana HC issues notice to Union of India, Punjab, SGPC on petition (April 2024)"},
+      {"year": 2025, "event": "Case pending — no verdict. SAD-BJP alliance broken — most favourable political environment since 2003"}
+    ],
+    "voters_disenfranchised_estimate": 7000000,
+    "political_context": "SAD-BJP alliance broke in 2024 — the alliance that engineered the 2016 disenfranchisement is no longer intact"
+  },
+  "saroop_crises": [
+    {
+      "date": "2023-01",
+      "location": "Indore, Madhya Pradesh",
+      "description": "Nihang groups objected to Guru Granth Sahib saroops placed in Sindhi temples alongside Hindu idols. 50+ Sindhi temples/darbars returned saroops under pressure. SGPC sent delegation to mediate.",
+      "outcome": "Udasi seer issued global call for Sindhi Hindus worldwide to return all Guru Granth Sahib copies from their temples and follow only Sanatani practices. Sindhi Nanakpanthi communities losing 70-year connection to Guru Granth Sahib.",
+      "significance": "Civilisational fracture — SGPC's hardline Khalsa definition forces Sindhi Nanakpanthi communities out of connection with Guru Granth Sahib",
+      "source": "Swarajya Mag, Tribune India, Free Press Journal"
+    },
+    {
+      "date": "2025-05",
+      "location": "Dera Baba Nanak / Galarhi, Punjab border",
+      "description": "SGPC moved saroops from border Gurdwaras amid India-Pakistan tensions",
+      "outcome": "Precautionary measure during military tensions",
+      "significance": "Punjab border security signal",
+      "source": "Tribune India"
+    },
+    {
+      "date": "2025-12",
+      "location": "Amritsar",
+      "description": "Amritsar police registered case over 328 missing saroops from Gurdwaras",
+      "outcome": "Active criminal investigation",
+      "significance": "Institutional integrity signal — requires monitoring",
+      "source": "Daily Excelsior, Tribune India"
+    }
+  ],
+  "sikh_civilisational_cohesion_index": {
+    "description": "Composite 0-100 score indicating Sikh civilisational institutional strength. Lower = weaker. Leading indicator of Punjab political instability and external interference opportunity.",
+    "components": {
+      "sgpc_election_regularity": {"weight": 0.25, "current_value": 0, "note": "0 = no election in 5+ years; elections 14 years overdue"},
+      "sahajdhari_voting_rights": {"weight": 0.25, "current_value": 0, "note": "0 = disenfranchised (since 2003/2016)"},
+      "saroop_crisis_incidents": {"weight": 0.20, "current_value": 30, "note": "Inverse score — 2 major incidents in 2023-2025"},
+      "nanakpanthi_institutional_count": {"weight": 0.15, "current_value": 40, "note": "Darbars/sangats with active Guru Granth Sahib connection — declining"},
+      "hindu_sikh_communal_incident_rate": {"weight": 0.15, "current_value": 70, "note": "From ACLED data — relatively stable"}
+    },
+    "current_composite_score": 28,
+    "threshold_alert": 40,
+    "last_calculated": "2026-12-02"
+  },
+  "sources": [
+    {"title": "Sehajdhari Sikh Party — Wikipedia", "url": "https://en.wikipedia.org/wiki/Sehajdhari_Sikh_Party"},
+    {"title": "Restoring the Say of Sehajdhari Sikhs — kbssidhu", "url": "https://kbssidhu.substack.com/p/restoring-the-say-of-sehajdhari-sikhs"},
+    {"title": "Sindhi Temples Return Saroops — Swarajya Mag", "url": "https://swarajyamag.com/commentary/sindhi-temples-return-saroops-of-shri-guru-granth-sahib-how-sgpc-has-tied-itself-up-in-knots-on-the-issue"},
+    {"title": "SGPC Chief Commissioner denied extension — kbssidhu", "url": "https://kbssidhu.substack.com/p/chief-commissioner-gurdwara-elections"},
+    {"title": "Sehajdhari Sikh Federation v. Union of India 2011 — Indian Kanoon", "url": "https://indiankanoon.org/doc/43587527/"}
+  ]
+}

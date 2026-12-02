@@ -1,0 +1,193 @@
+{
+  "type": "FeatureCollection",
+  "meta": {
+    "source": "FALCON Engine 1 — Historical & Civilisational Record",
+    "description": "Nanakpanthi civilisational spread — Udasi Darbars, Sindhi Nanakpanthi communities, Bihar sangats, historical sites. First GIS map of full Nanakpanthi geographic presence.",
+    "updated": "2026-12-02",
+    "note": "Coordinates are approximate. Community sizes are estimates from academic sources. This layer will be refined as better data becomes available."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Patna Sahib Nanakpanthi Origin",
+        "type": "historical_sangat",
+        "category": "Bihar Nanakpanthi",
+        "description": "First centre of Nanakpanthi tradition in Patna — traced to Guru Nanak's stay. Nanakpanthis carried Guru Nanak's message to Bihar in 17th century, establishing sangats before the Khalsa arrived. Khalsa Sikhs who arrived post-WWI created tension by asserting control over Gurdwaras.",
+        "community_size": "few_lakhs_estimated",
+        "status": "declining — culturally and socially isolated",
+        "source": "Sikh Institute; ResearchGate — Sikhs and Sikhism in Bihar 2018",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [85.1376, 25.6093]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ulhasnagar Sindhi Nanakpanthi Hub",
+        "type": "sindhi_darbar_cluster",
+        "category": "Sindhi Nanakpanthi",
+        "description": "Ulhasnagar (Thane district) is the largest Sindhi settlement in India post-1947 partition. Major concentration of Sindhi Nanakpanthi Darbars maintaining Guru Granth Sahib alongside Hindu practice. Under pressure from 2023 Indore-type demands to return saroops.",
+        "community_size": "large",
+        "status": "active but under institutional pressure",
+        "source": "Inderjeet Singh 2017/2025; PIDE Sindh research",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [73.1535, 19.2183]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pune Sindhi Nanakpanthi Community",
+        "type": "sindhi_darbar_cluster",
+        "category": "Sindhi Nanakpanthi",
+        "description": "Significant Sindhi Nanakpanthi population in Pune. Maintains Darbars with Guru Granth Sahib. Part of the Maharashtra Sindhi belt displaced from Sindh post-1947.",
+        "community_size": "medium",
+        "status": "active",
+        "source": "Inderjeet Singh 2017",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [73.8567, 18.5204]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Indore Sindhi Saroop Crisis Site 2023",
+        "type": "sindhi_darbar_cluster",
+        "category": "Sindhi Nanakpanthi",
+        "description": "Site of January 2023 crisis where Nihang groups objected to Guru Granth Sahib saroops in Sindhi temples alongside Hindu idols. 50+ temples returned saroops. SGPC delegation sent. Udasi seer made global call for Sindhi Hindus to return all saroops. Civilisational fracture event.",
+        "community_size": "medium",
+        "status": "crisis — saroops largely returned under pressure",
+        "crisis_date": "2023-01",
+        "source": "Swarajya Mag; Tribune India; Free Press Journal",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [75.8577, 22.7196]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ahmedabad Sindhi Nanakpanthi Community",
+        "type": "sindhi_darbar_cluster",
+        "category": "Sindhi Nanakpanthi",
+        "description": "Gujarat Sindhi Nanakpanthi belt. Significant community maintaining dual Hindu-Nanakpanthi practice. Post-partition settlement area.",
+        "community_size": "medium",
+        "status": "active",
+        "source": "Inderjeet Singh 2017",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [72.5714, 23.0225]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jaipur Nanakpanthi Belt",
+        "type": "nanakpanthi_belt",
+        "category": "Rajasthan Nanakpanthi",
+        "description": "Rajasthan has 872,930 officially classified Sikhs (2011 census) but actual Nanakpanthi-influenced population substantially larger. Includes communities venerating Guru Nanak who identify as Hindu in census. Colonial-era Nanakpanthi presence.",
+        "community_size": "medium",
+        "status": "active — undercounted in census",
+        "source": "2011 Census India; Bharatpedia Nanakpanthi",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [75.7873, 26.9124]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lucknow / UP Nanakpanthi Belt",
+        "type": "nanakpanthi_belt",
+        "category": "UP Nanakpanthi",
+        "description": "UP has 643,500 officially classified Sikhs (2011 census). Nanakpanthi communities and devotional networks extending from Punjab eastward. West UP (Meerut, Saharanpur) has Jat civilisational continuity with Punjab. Nanakpanthi traditions exist alongside in Lucknow belt.",
+        "community_size": "medium",
+        "status": "active — undercounted in census",
+        "source": "2011 Census India; colonial gazetteer records",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [80.9462, 26.8467]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Meerut Jat Civilisational Zone",
+        "type": "civilisational_zone",
+        "category": "West UP Hindu-Sikh Continuity",
+        "description": "West UP Jat belt — Meerut, Muzaffarnagar, Saharanpur — has deep cultural continuity with Jat Sikhs and Jat Hindus of Punjab/Haryana. Same gotra system, same agricultural economy. The 2013 Muzaffarnagar riots fractured Jat-Muslim alliance serving Ganga bloc political interests. Nanakpanthi and Sikh civilisational influence zone.",
+        "community_size": "large",
+        "status": "politically fractured — civilisational connection weakened",
+        "source": "FALCON Civilisational Analysis Dec 2026",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [77.7064, 29.0044]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karachi Sindhi Nanakpanthi Darbars",
+        "type": "sindhi_darbar_cluster",
+        "category": "Pakistan Sindhi Nanakpanthi",
+        "description": "Largest concentration of Sindhi Nanakpanthi Darbars in Pakistan. Maintaining tradition under Islamisation pressure. Sindh has 4.9 million Hindus (2023, 8.81% of population), majority Nanakpanthi. Active Darbars with Guru Granth Sahib alongside other sacred texts.",
+        "community_size": "large",
+        "status": "active but under pressure",
+        "source": "Wikipedia Hinduism in Sindh; PIDE Nanakpanthi Saints of Sindh; Bangalore International Centre",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [67.0099, 24.8607]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hyderabad Sindh Nanakpanthi Darbars",
+        "type": "sindhi_darbar_cluster",
+        "category": "Pakistan Sindhi Nanakpanthi",
+        "description": "Hyderabad Sindh — major interior Sindh Nanakpanthi community. Historic heartland of Nanakpanthi tradition in Sindh. Communities maintaining dual Hindu-Nanakpanthi practice.",
+        "community_size": "medium",
+        "status": "active but declining",
+        "source": "PIDE Nanakpanthi Saints of Sindh; SikhChic Sikhs of Sindh",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [68.3578, 25.3960]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Delhi West Punjabi Civilisational Diaspora",
+        "type": "civilisational_zone",
+        "category": "Delhi Punjab Diaspora",
+        "description": "West Delhi (Punjabi Bagh, Paschim Vihar, Tilak Nagar, Rajouri Garden) — largest Punjabi population outside Punjab. Partition-era migrants, 1984 refugees, economic migrants. Culturally Punjab city within Delhi. Currently absorbed into BJP urban Hindu voter bloc voting for Ganga bloc interests. If Hindu-Sikh civilisational solidarity activated, significant political force for Punjab's interests in Parliament.",
+        "community_size": "very_large",
+        "status": "politically captured by Ganga bloc — civilisational identity dormant",
+        "source": "FALCON Civilisational Analysis Dec 2026",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [77.1025, 28.6692]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Udasi Darbar Network — Northern India (Historical)",
+        "type": "udasi_historical",
+        "category": "Udasi Order",
+        "description": "Pre-1925 Udasi mahant network managed Harmandir Sahib, Patna Sahib, Nanded and most major Gurdwaras across India. Celibate ascetics founded by Sri Chand (Guru Nanak's son). Four main lineages (dhuans). Excluded from SGPC by Sikh Gurdwaras Act 1925 — lost control of all Gurdwaras to Khalsa Akali movement. Network now a fraction of historical size.",
+        "status": "severely diminished post-1925",
+        "source": "Wikipedia Udasi; The Sikh Encyclopedia; Sikh Gurdwaras Act 1925",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [74.8723, 31.6340]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nanded Nanakpanthi / Udasi Zone",
+        "type": "udasi_historical",
+        "category": "Udasi Order / South India Nanakpanthi",
+        "description": "Takht Sri Hazur Sahib, Nanded — southernmost Takhta. Udasi connection strong historically. Nanakpanthi communities in Maharashtra / Marathwada region. Separate governance under Sachkhand Sri Hazur Sahib Nanded Board (not SGPC).",
+        "community_size": "medium",
+        "status": "active — independent of SGPC jurisdiction",
+        "source": "kbssidhu Substack — Sachkhand Sri Hazur Sahib bill analysis",
+        "date": "2026-12-02"
+      },
+      "geometry": {"type": "Point", "coordinates": [77.3159, 19.0765]}
+    }
+  ]
+}
