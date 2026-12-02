@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "source": "FALCON Engine 3 — Geopolitical Intelligence",
+    "description": "Global power moves affecting Punjab and Sikhs — US, Russia, China, Iran, Pakistan, North Korea. Live intelligence layer updated Dec 2026.",
+    "updated": "2026-12-02",
+    "update_frequency": "weekly",
+    "analyst_note": "Events sourced from: Wikipedia, Al Jazeera, The Diplomat, Gulf News, USNews, Deccan Herald, Tribune India, SCMP, 38North, Georgetown GSSR, ISDP, Congress CRS, kbssidhu Substack"
+  },
+  "active_crises": [
+    {
+      "id": "india_pak_2025_conflict",
+      "title": "India-Pakistan Military Conflict & Ceasefire",
+      "status": "ceasefire_holding",
+      "severity": "critical",
+      "date_start": "2025-04-22",
+      "date_ceasefire": "2025-05-10",
+      "trigger": "April 22 2025: Pahalgam militant attack killed 26 tourists in Indian-administered Kashmir",
+      "military_action": "4-day military confrontation — most serious since 2019. India conducted strikes, Pakistan responded. US-brokered ceasefire via DGMO hotline May 10 2025.",
+      "ceasefire_status": "Largely holding as of late 2025. India's other measures against Pakistan remain in place.",
+      "indus_waters_treaty": {
+        "status": "suspended_in_abeyance",
+        "india_position": "Treaty in abeyance until Pakistan verifiably and irreversibly ceases support for cross-border terrorism. Modi: Pakistan will not get water from rivers over which India has rights.",
+        "pakistan_impact": "Indus treaty provides water for 80% of Pakistan's farms. Pakistan claims Chenab River flow dropped ~90% — critically endangering agriculture in Pakistan's Punjab and Sindh.",
+        "ceasefire_link": "Treaty was NOT restored as part of ceasefire discussions — deliberately kept as leverage.",
+        "punjab_india_significance": "If Pakistan's Punjab agricultural crisis deepens due to water cutoff, economic migration pressure across border increases. India's Punjab border districts watch closely."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict",
+        "https://www.usnews.com/news/world/articles/2025-05-10/india-pakistan-water-treaty-remains-suspended-despite-ceasefire-sources-say"
+      ]
+    }
+  ],
+  "power_moves": [
+    {
+      "actor": "Russia",
+      "target": "Pakistan",
+      "move_type": "military_diplomatic",
+      "date": "2025-12",
+      "title": "Russia-Pakistan Defence Deepening",
+      "summary": "Pakistan's Field Marshal Asim Munir met Russia's General Valery Gerasimov in Moscow. Deeper military-to-military cooperation explored. Russian engines already on China-Pakistan JF-17 fighters — most significant existing link. December 2025 Tartu University report confirms Russia-Pakistan-China triangular dynamics are real but modest.",
+      "significance_for_punjab": "Russia supplies Pakistan military technology — directly relevant to Pakistan's capability on the Punjab border. Russia-Pakistan military ties shift the India-Pakistan balance India's Punjab frontier must account for.",
+      "constraints": "Russia's defence, energy, economic ties with India remain larger. Moscow frames Pakistan cooperation as complementary to, not substitute for, India relationship. Banking restrictions limit trade depth.",
+      "india_response": "Putin stated Russia won't interfere in India-China border issue. India watches but has not formally protested Russia-Pakistan military engagement.",
+      "sources": [
+        "https://gulfnews.com/world/asia/pakistan/pakistan-russia-eye-closer-defence-ties-in-moscow-1.500767721",
+        "https://aasiakeskus.ut.ee/sites/default/files/2025-12/Russia-Pakistan%20relations%20DEC%202025.pdf",
+        "https://www.oneindia.com/international/russia-pakistan-relations-should-india-worry-as-putin-deepens-ties-with-shehbaz-sharif-8276481.html"
+      ]
+    },
+    {
+      "actor": "China",
+      "target": "Pakistan + Afghanistan",
+      "move_type": "economic_infrastructure",
+      "date": "2025-08",
+      "title": "CPEC Phase 2 + Afghanistan Extension",
+      "summary": "China pushing CPEC Phase 2 ($62 billion corridor) despite security concerns — Chinese nationals repeatedly attacked by Baloch separatists and Pakistani Taliban. August 2025: Afghanistan, China, Pakistan agreed to extend CPEC to Kabul in Kabul Dialogue. China-Pakistan joint statement (May 2026) referenced Kashmir — India issued sharp response rejecting CPEC through territory India claims as its own.",
+      "significance_for_punjab": "CPEC's main artery runs Lahore-Karachi through Pakistani Punjab and Balochistan to Gwadar port. Punjab police run Chinese security cells. India's hard opposition to CPEC means the corridor is a permanent friction point along the India-Pakistan Punjab border. If CPEC stabilises Pakistan's economy it strengthens Pakistan's strategic capacity against India's Punjab frontier.",
+      "india_response": "India firmly opposes CPEC — traverses Gilgit-Baltistan which India claims. MEA issued strong statement rejecting CPEC push in May 2026. India developing Chabahar Port (Iran) + INSTC as counter-corridors bypassing Pakistan.",
+      "cpec_lahore_punjab_note": "Punjab province of Pakistan is CPEC's northern hub. Lahore-Islamabad motorway, Lahore Orange Line metro (Chinese-built), Sahiwal power plant all CPEC components. Indian Punjab border is 20-50km from CPEC's Pakistani Punjab infrastructure.",
+      "sources": [
+        "https://moderndiplomacy.eu/2026/01/16/the-cpec-effect-why-china-and-pakistan-are-resetting-security/",
+        "https://www.newsonair.gov.in/afghanistan-china-and-pakistan-agree-to-extend-cpec-boost-trilateral-cooperation-in-kabul-dialogue",
+        "https://pragativadi.com/india-hits-back-at-china-pakistan-kashmir-remarks-rejects-cpec-push-in-strong-diplomatic-response/"
+      ]
+    },
+    {
+      "actor": "China + Russia + North Korea",
+      "target": "Global — indirect India implications",
+      "move_type": "axis_consolidation",
+      "date": "2026-08",
+      "title": "Authoritarian Axis Hardening",
+      "summary": "The Diplomat (Aug 2026): China-Russia-North Korea authoritarian axis active across Ukraine, Iran, and Indo-Pacific. North Korea supplying Russia weapons and ammunition for Ukraine war. Russia supplying North Korea with satellite and military technology. China's role with North Korea: economic and diplomatic (not primarily military). North Korea balancing between China and Russia — Russia partnership diminishing China's leverage over Pyongyang.",
+      "significance_for_india_punjab": "Axis alignment has indirect Punjab implications: (1) Russia-North Korea military ties free up Russian capacity to deepen Pakistan engagement. (2) China-Russia coordination strengthens China's hand in India-Pakistan dynamics. (3) If US focuses on Europe+Taiwan axis, South Asia receives less US attention — opening for China-Pakistan to press harder on the Punjab frontier. (4) India's multi-alignment policy under pressure — cannot fully rely on Russia while Russia arms Pakistan.",
+      "india_strategic_dilemma": "India buys Russian defence equipment (S-400, Su-30, BrahMos components) but Russia is now also equipping Pakistan's military indirectly. India is walking a tightrope. Punjab's defence calculus directly affected.",
+      "sources": [
+        "https://thediplomat.com/2026/08/the-china-russia-north-korea-authoritarian-axis-looms-over-wars-in-ukraine-and-iran/",
+        "https://www.38north.org/2026/07/north-korea-balances-between-china-and-russia-while-hardening-its-regional-posture/",
+        "https://usiofindia.org/pdf/file_6883534594798.pdf"
+      ]
+    },
+    {
+      "actor": "USA",
+      "target": "India + Pakistan + Kashmir",
+      "move_type": "diplomatic",
+      "date": "2026-08",
+      "title": "US Kashmir Pivot — Envoy Visit + India-US Trade Tensions",
+      "summary": "August 2026: US Ambassador Sergio Gor visited Indian-administered Kashmir — first standalone US envoy visit since India revoked J&K special status in 2019. Gor publicly described Kashmir as part of India. Pakistan rejected the remark. Analysts read as a boost for India-US relations but complicating US-Pakistan ties. Separately, the 2025-26 US-India diplomatic and trade crisis: Trump imposed sweeping 50% tariffs on Indian exports from August 2025.",
+      "significance_for_punjab_sikhs": "(1) US backing India's Kashmir position weakens Pakistan's diplomatic argument on the border — reduces Pakistan's leverage relevant to Punjab border posture. (2) US-India trade war creates economic pressure on India — could affect Punjab agricultural exports and trade-dependent industries. (3) US foreign interference commission in Canada documented both Khalistani networks AND Indian state interference targeting Sikh diaspora — the US is watching both sides of the Khalistan issue.",
+      "khalistan_usa_link": "2023 alleged Indian plot against Gurpatwant Singh Pannun (Khalistan supporter) in the US — still unresolved. India's foreign interference in Sikh diaspora communities documented by both Canadian and US intelligence. Punjab Sikhs in diaspora directly affected.",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/8/20/why-a-trump-envoys-kashmir-visit-has-led-to-us-pakistan-spat",
+        "https://en.wikipedia.org/wiki/2025_United_States%E2%80%93India_diplomatic_and_trade_crisis",
+        "https://www.congress.gov/crs_external_products/R/PDF/R47597/R47597.6.pdf"
+      ]
+    },
+    {
+      "actor": "Canada + India",
+      "target": "Sikh Diaspora",
+      "move_type": "intelligence_diplomatic",
+      "date": "2026-05",
+      "title": "Canada-India Khalistan-Interference Standoff Continuing",
+      "summary": "May 2026: Canadian intelligence report simultaneously flagged Khalistani extremist networks as national security threat AND accused India of foreign interference activities targeting Sikh diaspora on Canadian soil. The Foreign Interference Commission final report documented India's use of surveillance, intimidation, coercive tactics, and disinformation against Sikh community members. Canada-India diplomatic row (2023-25) ongoing — India denied involvement in Nijjar killing, Canada expelled Indian diplomats, India expelled Canadian diplomats.",
+      "significance_for_punjab_sikhs": "The diaspora is not just a distant community — it is a civilisational lifeline for Punjab. Remittances from Canada, UK, USA constitute a significant portion of Punjab's household income, especially in Doaba. If India's interference fractures the diaspora community or if Khalistan framing radicalises diaspora youth, Punjab's economic and political stability is directly affected. The World Sikh Organisation of Canada submitted to Senate on Bill C-9 — Sikh diaspora is politically active on issues directly connected to Punjab.",
+      "both_sides_problem": "Both Indian state interference AND Khalistani extremist framing are documented. The Sikh diaspora is squeezed between Indian state surveillance/intimidation and the radicalising effect of Khalistan movements being treated as equivalent to terrorism. Ordinary Sikhs in Canada who support Punjabi cultural rights are caught in the middle.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2023%E2%80%9325_Canada%E2%80%93India_diplomatic_row",
+        "https://www.scmp.com/week-asia/politics/article/3353121/canada-labels-sikh-extremism-threat-while-accusing-india-meddling",
+        "https://dailypioneer.com/news/slug-lite/why-canadas-intelligence-reports-matter-for-india-canada-relations?year=2026",
+        "https://sencanada.ca/Content/Sen/Committee/451/RIDR/briefs/WorldSikhOrganizationofCanada_e.pdf"
+      ]
+    },
+    {
+      "actor": "Iran",
+      "target": "Regional",
+      "move_type": "indirect",
+      "date": "2026",
+      "title": "Iran-Pakistan Corridor — India Counter via Chabahar",
+      "summary": "Iran's Chabahar Port is India's strategic counter to CPEC — gives India access to Afghanistan and Central Asia bypassing Pakistan. India has invested heavily in Chabahar development. The China-Russia-North Korea-Iran axis framing (described by some Western analysts as 'new Axis of Evil') includes Iran as a pressure point on Pakistan's western flank. Pakistan and Iran share a border — any Iran instability spills into Pakistan's Balochistan affecting CPEC security.",
+      "significance_for_punjab": "Indirect but real: If Iran-related instability disrupts Chabahar, India loses its main strategic bypass of Pakistan — increasing India's pressure to manage the Punjab border more carefully. Conversely, if Chabahar succeeds, India gains strategic depth that reduces dependence on Punjab border corridor.",
+      "sources": [
+        "https://gssr.georgetown.edu/the-forum/regions/asia/will-cpec-weather-the-growing-storm-of-militant-violence/"
+      ]
+    }
+  ],
+  "punjab_specific_implications": {
+    "border_security": {
+      "assessment": "Punjab border is India's most militarised civilian interface. After April-May 2025 India-Pakistan conflict, border posture elevated. Indus Water Treaty suspension creates long-term hostile dynamic that keeps the border hot regardless of ceasefire.",
+      "water_as_weapon": "India's suspension of Indus Waters Treaty — giving India water leverage over Pakistan's Punjab and Sindh agriculture — is the single most significant new strategic tool on the Punjab frontier since the 1971 war.",
+      "cpec_proximity": "CPEC infrastructure runs 20-50km from Indian Punjab border in some segments. Chinese workers, Chinese investment, Pakistani military securing CPEC — all within operational range of the Punjab frontier."
+    },
+    "economic_pressure": {
+      "trade_war": "US-India 50% tariffs hit Punjab's agricultural exports (wheat, rice, cotton) and textile industries. Combined with MSP disputes and farm debt crisis, Punjab's rural economy faces triple pressure: domestic policy, regional conflict, global trade war.",
+      "remittances": "Canada-India diplomatic row creates uncertainty for Punjabi diaspora in Canada — any further deterioration could affect the remittance flows that sustain Doaba household economies."
+    },
+    "civilisational_threat": {
+      "diaspora_squeeze": "Sikh diaspora between Indian state interference and Khalistan radicalisation framing. Erodes the diaspora's ability to serve as Punjab's civilisational ambassador and economic lifeline.",
+      "external_actors_strategy": "Both US bloc and China-Russia-Pakistan bloc benefit from Punjab remaining weak and divided. The India-Pakistan 2025 conflict, Indus Water suspension, CPEC expansion, Canada-India row — all create conditions that keep Punjab unstable and dependent."
+    }
+  },
+  "strategic_summary": {
+    "date": "2026-12-02",
+    "one_line": "Punjab sits at the intersection of a live India-Pakistan post-conflict freeze, CPEC infrastructure on the border, Russia-Pakistan military deepening, a China-led regional corridor strategy, Sikh diaspora being squeezed between Indian state interference and Khalistan framing, and an India-US trade war — all simultaneously active.",
+    "most_urgent_signal": "Indus Waters Treaty remaining suspended — this is the clearest measure of how close the India-Pakistan relationship remains to open conflict. Punjab's border posture and farmer water security are directly tied to this treaty's status.",
+    "falcon_monitoring_priority": [
+      "Indus Waters Treaty status (restored / still suspended)",
+      "SGPC election + Sahajdhari case — internal civilisational cohesion",
+      "CPEC Phase 2 progress and attack incidents (Baloch/TTP)",
+      "Canada-India diplomatic normalisation or further deterioration",
+      "Russia-Pakistan military cooperation scope expansion",
+      "India-US tariff negotiations outcome — Punjab agriculture exposure"
+    ]
+  }
+}

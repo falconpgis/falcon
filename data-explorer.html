@@ -263,6 +263,7 @@ const SOURCES = [
   { id:'nanakpanthi',   group:'Civilisation',label:'Nanakpanthi Communities',file:'public/data/nanakpanthi_communities.geojson', src:'FALCON Engine 1/5', type:'geojson-props', cols:['name','category','type','status','community_size','description'] },
   { id:'sgpc_inst',     group:'Intelligence',label:'SGPC Institutional',    file:'public/data/sgpc_institutional.json',           src:'FALCON Engine 5',  type:'custom-sgpc' },
   { id:'civ_analysis',  group:'Intelligence',label:'Civilisational Analysis',file:'public/data/punjab_civilisational_analysis.json',src:'FALCON Analyst', type:'custom-civ-analysis' },
+  { id:'global_moves', group:'Intelligence',label:'Global Power Moves',      file:'public/data/global_moves_punjab.json',               src:'FALCON Engine 3', type:'custom-global-moves' },
 ];
 
 const GROUP_COLORS = {
@@ -636,6 +637,40 @@ function parseSource(src, raw) {
     add('Sahajdhari', 'Status', raw.sahajdhari_legal_status?.current_status);
     add('Sahajdhari', 'Political window', raw.sahajdhari_legal_status?.political_window);
     return { rows, generated: raw.meta?.date || '' };
+  }
+
+  if (type === 'custom-global-moves') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    for (const cr of (raw.active_crises || [])) {
+      add('Active Crisis', cr.title, cr.status);
+      const iwt = cr.indus_waters_treaty;
+      if (iwt) {
+        add('Active Crisis', 'Indus Waters Treaty', iwt.status);
+        add('Active Crisis', 'India position', iwt.india_position);
+        add('Active Crisis', 'Punjab significance', iwt.punjab_india_significance);
+      }
+    }
+    for (const mv of (raw.power_moves || [])) {
+      add(mv.actor, mv.title, mv.date);
+      add(mv.actor, 'Summary', mv.summary);
+      if (mv.significance_for_punjab) add(mv.actor, 'Punjab significance', mv.significance_for_punjab);
+      if (mv.significance_for_punjab_sikhs) add(mv.actor, 'Sikh significance', mv.significance_for_punjab_sikhs);
+      if (mv.significance_for_india_punjab) add(mv.actor, 'India/Punjab significance', mv.significance_for_india_punjab);
+    }
+    const pi = raw.punjab_specific_implications || {};
+    for (const [section, obj] of Object.entries(pi)) {
+      for (const [key, val] of Object.entries(obj)) {
+        add('Punjab Implications / ' + section, key, val);
+      }
+    }
+    const ss = raw.strategic_summary || {};
+    if (ss.one_line) add('Strategic Summary', 'Assessment', ss.one_line);
+    if (ss.most_urgent_signal) add('Strategic Summary', 'Most urgent signal', ss.most_urgent_signal);
+    for (const item of (ss.falcon_monitoring_priority || [])) {
+      add('Monitoring Priority', '→', item);
+    }
+    return { rows, generated: raw.meta?.updated || '' };
   }
 
   return { rows: [], generated: '' };
