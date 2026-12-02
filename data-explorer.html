@@ -258,6 +258,11 @@ const SOURCES = [
   { id:'vessels',    group:'Civilisation',label:'Vessels',             file:'public/data/vessels.geojson',          src:'MarineTraffic / AIS',    type:'geojson-props', cols:['name','country','type','port_type','date'] },
   { id:'airtraffic', group:'Civilisation',label:'Air Traffic',         file:'public/data/air_traffic.geojson',      src:'OpenSky Network',        type:'geojson-props', cols:['callsign','country','altitude_ft','speed_kts','heading'] },
   { id:'diaspora_summary',group:'Civilisation',label:'Diaspora Summary',file:'public/data/diaspora_summary.json',  src:'Various',                type:'custom-diaspora-summary' },
+
+  // ── Civilisational Intelligence ──
+  { id:'nanakpanthi',   group:'Civilisation',label:'Nanakpanthi Communities',file:'public/data/nanakpanthi_communities.geojson', src:'FALCON Engine 1/5', type:'geojson-props', cols:['name','category','type','status','community_size','description'] },
+  { id:'sgpc_inst',     group:'Intelligence',label:'SGPC Institutional',    file:'public/data/sgpc_institutional.json',           src:'FALCON Engine 5',  type:'custom-sgpc' },
+  { id:'civ_analysis',  group:'Intelligence',label:'Civilisational Analysis',file:'public/data/punjab_civilisational_analysis.json',src:'FALCON Analyst', type:'custom-civ-analysis' },
 ];
 
 const GROUP_COLORS = {
@@ -572,6 +577,65 @@ function parseSource(src, raw) {
       country: c.country, gurdwaras: c.gurdwaras, politicians: c.politicians
     }));
     return { rows, generated: raw.fetched_utc || '' };
+  }
+
+  if (type === 'custom-sgpc') {
+    const rows = [];
+    const el = raw.sgpc_election || {};
+    rows.push({ section:'SGPC Election', key:'Last election', value: el.last_election_year ?? '—', status: el.status ?? '—' });
+    rows.push({ section:'SGPC Election', key:'Years overdue', value: el.years_overdue ?? '—', status: el.status ?? '—' });
+    rows.push({ section:'SGPC Election', key:'Legal barrier', value: el.legal_barrier ?? '—', status: '' });
+    const sc = raw.sahajdhari_case || {};
+    rows.push({ section:'Sahajdhari Case', key:'Case number', value: sc.case_number ?? '—', status: sc.status ?? '—' });
+    rows.push({ section:'Sahajdhari Case', key:'Last hearing', value: sc.last_known_hearing ?? '—', status: sc.stay_granted ? 'stay granted' : 'no stay' });
+    rows.push({ section:'Sahajdhari Case', key:'Voters affected', value: sc.voters_disenfranchised_estimate ? sc.voters_disenfranchised_estimate.toLocaleString() : '—', status: '' });
+    rows.push({ section:'Sahajdhari Case', key:'Political context', value: sc.political_context ?? '—', status: '' });
+    for (const ev of (sc.timeline || [])) {
+      rows.push({ section:'Timeline', key: String(ev.year), value: ev.event, status: '' });
+    }
+    for (const cr of (raw.saroop_crises || [])) {
+      rows.push({ section:'Saroop Crisis', key: cr.date ?? '—', value: cr.description ?? '—', status: cr.outcome ?? '—' });
+    }
+    const scci = raw.sikh_civilisational_cohesion_index || {};
+    rows.push({ section:'SCCI Index', key:'Composite score', value: scci.current_composite_score ?? '—', status: `threshold ${scci.threshold_alert}` });
+    for (const [k,v] of Object.entries(scci.components || {})) {
+      rows.push({ section:'SCCI Index', key: k, value: v.current_value ?? '—', status: v.note ?? '' });
+    }
+    return { rows, generated: raw.meta?.updated || '' };
+  }
+
+  if (type === 'custom-civ-analysis') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    const ge = raw.geopolitical_context_dec2026 || {};
+    for (const [bloc, bd] of Object.entries(ge.global_bloc_signals || {})) {
+      (bd.events || []).forEach(e => add('Global Blocs', bloc, e));
+      add('Global Blocs', bloc + ' implications', bd.implications_for_punjab ?? '');
+    }
+    const sad = ge.sad_bjp_alliance_dec2026 || {};
+    add('SAD-BJP Alliance', 'Event', sad.event);
+    add('SAD-BJP Alliance', 'Assessment', sad.assessment);
+    for (const p of (raw.punjab_2027_election_assessment?.party_trajectories || [])) {
+      add('2027 Election', p.party, `${p.trajectory} — ${p.reason}`);
+    }
+    add('2027 Election', 'Majority', raw.punjab_2027_election_assessment?.majority_assessment);
+    for (const [bloc, bd] of Object.entries(raw.external_interference_strategy || {})) {
+      if (typeof bd === 'object' && bd.goal) {
+        add('External Interference', bloc + ' goal', bd.goal);
+        (bd.strategy || []).forEach(s => add('External Interference', bloc + ' strategy', s));
+      }
+    }
+    add('AAP Assessment', 'Verdict', raw.aap_bjp_bteam_assessment?.verdict);
+    (raw.aap_bjp_bteam_assessment?.evidence || []).forEach(e => add('AAP Assessment', 'Evidence', e));
+    add('SAD Stability', 'Answer', raw.sad_stability_assessment?.answer);
+    (raw.sad_stability_assessment?.structural_barriers || []).forEach(b => add('SAD Stability', 'Barrier', b));
+    add('Punjab Hindu', 'Core thesis', raw.punjab_hindu_character_analysis?.core_thesis);
+    add('Punjab Hindu', 'Key mechanism', raw.punjab_hindu_character_analysis?.key_mechanism);
+    add('Nanakpanthi Framework', 'Proposal', raw.nanakpanthi_civilisational_framework?.proposal);
+    add('Nanakpanthi Framework', 'Haryana insight', raw.nanakpanthi_civilisational_framework?.haryana_key_insight);
+    add('Sahajdhari', 'Status', raw.sahajdhari_legal_status?.current_status);
+    add('Sahajdhari', 'Political window', raw.sahajdhari_legal_status?.political_window);
+    return { rows, generated: raw.meta?.date || '' };
   }
 
   return { rows: [], generated: '' };
