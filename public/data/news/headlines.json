@@ -1,222 +1,348 @@
 {
-  "generated": "2026-12-01T16:21:55Z",
-  "date": "2026-12-01",
+  "generated": "2026-12-02T21:48:30Z",
+  "date": "2026-12-02",
   "source": "GDELT 2.0 + RSS aggregation",
   "articles": [
     {
       "topic": "rss",
-      "title": "Delimitation Bill LIVE Updates: Lok Sabha Clears Delimitation To Implement Women's Quota With 366 \"Ayes\"",
+      "title": "Punjab AAP's Malvinder Kang Faces Flak From Party For Defying Whip",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-bill-live-updates-lok-sabha-debate-womens-reservation-bill-voting-lok-sabha-braces-for-crucial-test-today-parliament-special-session-news-12399307#publisher=newsstand]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Centre Orders Social Media Platforms To Inform Users Of Content Block Orders",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/centre-orders-social-media-platforms-to-inform-users-of-content-block-orders-12403260#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-bill-punjab-aaps-malvinder-singh-kang-faces-flak-from-party-for-defying-whip-12409417#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "How Missing Opposition MPs Smoothed The Path Of Delimitation Bill",
+      "title": "Delimitation Voting | Priyanka Gandhi, Misa Bharti, And A Brother-In-Law Who Lost His Congress Post",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/how-missing-opposition-mps-smoothed-the-path-of-the-delimitation-bill-12403190#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-debate-priyanka-gandhi-tried-to-persuade-misa-bharti-an-in-laws-mention-came-up-12409229#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Lok Sabha Passes Delimitation Bill. Path Clear For Women Quota, New Electoral Map",
+      "title": "Meghalaya MLA Accused Of Rape, Cops Await Survivor's Psychiatric Test",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-delimitation-bill-clears-lok-sabha-test-with-two-thirds-majority-12402427#publisher=newsstand]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Rs 419 Crore Sanctioned, 16 Delhi School Projects Unfinished; Now, A Vigilance Probe",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/rs-419-crore-sanctioned-16-delhi-school-projects-unfinished-now-a-vigilance-probe-12403051#publisher=newsstand]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "kashmir",
-      "title": "51,121 Internship Slots Allocated For Foreign Medical Graduates; Uttar Pradesh Gets 6,149",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/51-121-internship-slots-allocated-for-foreign-medical-graduates-uttar-pradesh-gets-6-149-12402975#publisher=newsstand]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "\"DMK Fought, Tamil Nadu Won\": MK Stalin On Delimitation Bill",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-test-dmk-fought-tamil-nadu-won-mk-stalin-on-delimitation-bill-12402786#publisher=newsstand]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Analysis | The BJP-Akali Reunion: Can Voters In Punjab Move Beyond Farm Laws?",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/analysis-the-bjp-akali-reunion-can-voters-in-punjab-move-beyond-farm-laws-12402865#publisher=newsstand]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Who Is Shyam Sankar? Palantir CTO's Reservation Remarks Spark Row",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/servile-liar-palantir-cto-shyam-sankars-reservation-comment-sparks-row-12400148#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/meghalaya-mla-sanbor-shullai-accused-of-rape-cops-await-survivors-psychiatric-test-12409384#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "'Change Stand': Ex-Poll Officer, Actor, 63 Others Write To DMK, Team Pawar",
+      "title": "Assam's Badarpur Municipal Board Renamed To Siddheswar Dham",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/an-open-letter-to-mk-stalin-sharad-pawar-jagan-reddy-over-their-support-to-delimitation-bill-12400063#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/assams-badarpur-municipal-board-renamed-to-siddheswar-dham-12408921#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Zakir Naik Declared Fugitive Economic Offender In Rs 193-Crore Money Laundering Case",
+      "title": "Delimitation Bill LIVE Updates: \"First Failure In My 12-Year Career\": PM Modi On April Delimitation Bill",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/zakir-naik-declared-fugitive-economic-offender-in-rs-193-crore-money-laundering-case-12402732#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "\"She Was Threatened\": Rahul Gandhi's Big Claim On Supriya Sule In Parliament. She Says \"Not True\"",
+      "title": "PM Modi Didn't Mention 'Delimitation' Once In Rajya Sabha, M Kharge Says 'Old Speech, Real Issue Missing'",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/she-was-threatened-rahul-gandhis-big-claim-on-supriya-sule-in-parliament-she-says-not-true-12401722#publisher=newsstand]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/pm-modi-didnt-say-delimitation-once-in-rajya-sabha-m-kharge-says-real-issue-missing-in-same-old-speech-12409214#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "punjab_drugs",
+      "title": "Bulldozer Action On Illegal Constructions Over Drugs Cases In Ahmedabad",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/bulldozer-action-on-illegal-constructions-over-drugs-cases-in-ahmedabad-12409322#publisher=newsstand]]>",
+      "date": "<![CDATA[W",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "\"No Access to Bhagwant Mann\": 2 AAP MLAs Move To BJP After Ticket Denial",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/no-access-to-bhagwant-mann-2-aap-mlas-move-to-bjp-after-ticket-denial-12409311#publisher=newsstand]]>",
+      "date": "<![CDATA[W",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Murder-Accused Snatches Police Gun, Shoots At Cop In Rajasthan",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/murder-accused-snatches-police-gun-shoots-at-cop-in-rajasthan-12409304#publisher=newsstand]]>",
+      "date": "<![CDATA[W",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Mumbai Man Tells Girls, 3 And 8, He Has Chocolates. Then Molests Them",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/mumbai-man-tells-girls-3-and-8-he-has-chocolates-then-molests-them-12409270#publisher=newsstand]]>",
+      "date": "<![CDATA[W",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "7 Days After Wedding, Ghaziabad Woman Found Hanging In Wardrobe At In-Laws' Home",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/7-days-after-wedding-ghaziabad-woman-found-hanging-in-wardrobe-at-in-laws-home-in-indirapuram-12409236#publisher=newsstand]]>",
+      "date": "<![CDATA[W",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "'Rights Can't Depend On Preferences Of Electoral Majority': Chief Justice",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/rights-cant-depend-on-preferences-of-electoral-majority-chief-justice-12409145#publisher=newsstand]]>",
+      "date": "<![CDATA[W",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Punjab by-polls: Notices served on minister, SAPM for 'violating' election code of conduct",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381918-notices-served-on-minister-sapm-for-violating-election-code-of-conduct]]>",
+      "date": "<![CDATA[F",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "27th Amendment empowers FCC to hear all constitutional cases: minister",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381786-27th-amendment-empowers-fcc-to-hear-all-constitutional-cases-minister]]>",
+      "date": "<![CDATA[F",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "JF-17 attracts strong attention at Dubai Airshow as friendly country inks procurement MoU",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381731-jf-17-attracts-strong-attention-at-dubai-airshow-as-friendly-country-inks-procurement-mou]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Democrats pick ‘old guard’ Schumer in Senate majority leader race",
+      "title": "US lawmakers laud Punjab govt's initiative to modernise brick-kiln",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381705-us-lawmakers-laud-punjab-govts-initiative-to-modernise-brick-kiln]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Security forces gun down 30 terrorists in multiple IBOs in KP: ISPR",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381698-security-forces-gun-down-30-terrorists-in-multiple-ibos-in-kp-ispr]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "MQM-P calls for new province in Sindh",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381701-mqm-p-calls-for-new-province-in-sindh]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "pakistan_economy",
+      "title": "US report validates Pakistan military edge over India: PM",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381699-us-report-validates-pakistan-military-edge-over-india-pm]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "pakistan_economy",
+      "title": "Banned TTP poses serious threat to Pakistan security: UNSC panel",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359210-banned-ttp-poses-serious-threat-to-pakistan-security-unsc-panel]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "CM Afridi clarifies remarks on by-poll after ECP requests army deployment",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359222-ecp-seeks-troops-deployment-in-haripur-by-polls-takes-notices-of-cm-afridis-threats]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "pakistan_economy",
+      "title": "Dubai sees 3.2m Pakistani passengers in 2025 as airport sets new milestone",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359184-dubai-sees-32m-pakistani-passengers-in-2025-as-airport-sets-new-milestone]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Security forces kill 23 Indian proxy terrorists in KP's Kurram",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359185-security-forces-kill-23-indian-proxy-terrorists-in-kps-kurram]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "pakistan_economy",
+      "title": "Pakistan to construct island to boost oil exploration: report",
+      "source": "The News Pakistan",
+      "domain": "www.thenews.com.pk",
+      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359101-pakistan-to-construct-island-to-boost-oil-exploration-report]]>",
+      "date": "<![CDATA[W",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Hezbollah’s unprecedented legal challenge fuelling supporter protests",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "US parents sue Google demanding removal of Gemini AI from schools",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "US Congress passes a new Epstein files bill. What would it do?",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
+      "title": "Rubio: Russia-Ukraine war could spread across the globe",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "‘Intolerable’: Settler attacks on West Bank churches prompt condemnations",
+      "title": "Suspected arson attacks gut two mosques in Texas",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "url": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Qatar says it’s trying to revive US-Iran talks",
+      "title": "Trump administration clears Syria to receive military assistance",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "Torture claims rock Ukraine as officer who staged ‘crucifixion’ returns",
+      "title": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Israeli settler attacks on churches in the West Bank: What we know",
+      "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Two women race for top UN job: What’s their track record on women’s rights?",
+      "title": "The coffee culture bringing people together in eastern Sudan",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/the-coffee-culture-bringing-people-together-in-eastern-sudan?traffic_source=rss",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now?traffic_source=rss",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "russia_ukraine",
-      "title": "Victims of Rodrigo Duterte’s drug war watch his ICC trial",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/victims-of-rodrigo-dutertes-drug-war-watch-his-icc-trial?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Iraq’s oil smuggling crackdown puts federalism and Kurdish unity on trial",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/iraqs-oil-smuggling-crackdown-puts-federalism-and-kurdish-unity-on-trial?traffic_source=rss",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
-      "date": "Tue, 01 De",
+      "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
@@ -248,20 +374,11 @@
     },
     {
       "topic": "rss",
-      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+      "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-      "date": "Thu, 26 No",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-      "date": "Wed, 25 No",
+      "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+      "date": "Tue, 01 De",
       "tone": null
     },
     {
@@ -301,237 +418,228 @@
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "topic": "china_military",
+      "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-      "date": "Sat, 28 No",
+      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
-      "topic": "china_military",
-      "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+      "topic": "rss",
+      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-      "date": "Tue, 01 De",
+      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "The six deals that shaped Buffett’s career",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-      "date": "Mon, 30 No",
+      "title": "Warren Buffett versus the world’s mightiest hedge funds",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+      "title": "How the ‘Oracle of Omaha’ became the world’s greatest investor",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
+      "url": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "The three key questions facing Jensen Huang on Capitol Hill",
+      "title": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
+      "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Trump and Huang can’t save each other",
+      "title": "Buffett proved you don’t need to be a genius to get rich",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
+      "url": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Trump’s big healthcare cuts begin to bite",
+      "title": "US Supreme Court appears split on striking down assault weapon bans",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
-      "date": "Tue, 01 De",
+      "url": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Norway replaces head of Nobel Peace Prize committee",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/8b634ddc-a486-48dc-83e9-65509bb289e6?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "The mysterious downfall of Shanghai’s party boss",
+      "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "OpenAI investor doubts grow over valuation and cash needs",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Ford to end German car production after 100-year history",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Eisenkot moves closer to forming government after coalition deals",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "US population set to fall for first time in 100 years after immigration crackdown",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Prada Group changes its name to 1913",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Louis Vuitton picks new chief after struggle to boost sales",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1",
-      "date": "Mon, 30 No",
+      "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "Hong Kong proposes search warrants and tougher penalties for animal abuse",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376483/hong-kong-proposes-search-warrants-and-tougher-penalties-animal-abuse",
-      "date": "Tue, 01 De",
+      "title": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Jensen Huang faces US Congress over suspected Chinese spy ties, Nvidia chip exports",
+      "title": "Rubio claims Trump ‘not desperate’ to schedule meeting with Kim Jong-un",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3376482/jensen-huang-faces-congress-over-suspected-chinese-spy-ties-nvidia-chip-exports",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3376634/rubio-claims-trump-not-desperate-schedule-meeting-kim-jong-un",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "China’s global clout set to grow, while room for domestic reform narrows: report",
+      "title": "China fights US-backed bid to bring UN ocean treaty headquarters to Chile",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/us/article/3376481/chinas-global-clout-set-grow-while-room-domestic-reform-narrows-report",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376633/china-fights-us-backed-bid-bring-un-ocean-treaty-headquarters-chile",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Snubbing Trump, courting Xi: how Kim Jong-un’s Beijing visit is shaped by Asian security",
+      "title": "Paraguay charges ex-first lady with laundering US$350,000 used to furnish summer home",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376460/snubbing-trump-courting-xi-how-kim-jong-uns-beijing-visit-shaped-asian-security",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/world/americas/article/3376632/paraguay-charges-ex-first-lady-laundering-us350000-used-furnish-summer-home",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Hong Kong Adventist Hospital hack exposes data of 1,244 patients and individuals",
+      "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376480/hong-kong-adventist-hospital-hack-exposes-data-1244-patients-and-individuals",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "Thailand readies glittering golden crematorium ahead of Queen Sirikit funeral",
+      "topic": "russia_ukraine",
+      "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376479/thailand-readies-glittering-golden-crematorium-ahead-queen-sirikit-funeral",
-      "date": "Tue, 01 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong to pay for Dongjiang water in yuan from 2028 as part of currency hub drive",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376477/hong-kong-pay-dongjiang-water-yuan-2028-part-currency-hub-drive",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads",
+      "title": "North Korea’s Kim stops in Tianjin on way home from China state visit",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3375816/us-firms-use-chinese-ai-jensen-huangs-return-new-tariffs-7-us-china-relations-reads",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "At least 50 dead as boat carrying 300 Spain-bound migrants capsizes off coast",
+      "title": "Epstein bill heads to Trump’s desk after unanimous approval by US Senate",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/world/africa/article/3376469/least-50-dead-boat-carrying-300-spain-bound-migrants-capsizes-coast",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "PLA mounts East China Sea air patrols in response to Japanese ‘provocations’",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Cancer and Parkinson’s: Chinese Medicine Hospital adds 5 specialist programmes",
+      "title": "New Hong Kong medical school wins conditional approval for graduate-entry degree",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376467/cancer-and-parkinsons-chinese-medicine-hospital-adds-5-specialist-programmes",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3376619/new-hong-kong-medical-school-wins-conditional-approval-graduate-entry-degree",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "North Korea’s Kim Jong-un receives grand welcome for first state visit to China",
+      "title": "Precision timing race: China now has 2 of the world’s 3 working nuclear clocks",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/china/science/article/3376531/precision-timing-race-china-now-has-2-worlds-3-working-nuclear-clocks",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "Xi Jinping tells Kim Jong-un China-North Korea ties can help counter global uncertainty",
+      "title": "US-EU China talks revived, AI maths disruption: 7 global relations reads",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376464/xi-jinping-tells-kim-jong-un-china-north-korean-ties-can-help-counter-global-uncertainty",
-      "date": "Tue, 01 De",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376355/us-eu-china-talks-revived-ai-maths-disruption-7-global-relations-reads",
+      "date": "Wed, 02 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Colombia’s Taiwan woes, China backs Cuba, Brazil BYD play: 7 Latin America relations reads",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376101/colombias-taiwan-woes-china-backs-cuba-brazil-byd-play-7-latin-america-relations-reads",
+      "date": "Wed, 02 De",
       "tone": null
     },
     {
