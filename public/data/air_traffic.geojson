@@ -6,38 +6,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.4542,
-          30.5326
+          73.9746,
+          31.9849
         ]
       },
       "properties": {
-        "icao24": "885225",
-        "callsign": "THA934",
-        "country": "Thailand",
-        "altitude_ft": 35975,
-        "speed_kts": 442,
-        "heading": 305,
-        "date": "2026-12-02T22:03:12.146945Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.4577,
-          31.4668
-        ]
-      },
-      "properties": {
-        "icao24": "885283",
-        "callsign": "THA910",
-        "country": "Thailand",
+        "icao24": "780a70",
+        "callsign": "CPA3067",
+        "country": "China",
         "altitude_ft": 32000,
-        "speed_kts": 461,
+        "speed_kts": 447,
         "heading": 323,
-        "date": "2026-12-02T22:03:12.146945Z",
+        "date": "2026-12-04T01:31:29.621964Z",
         "source": "OpenSky Network"
       }
     },
@@ -46,118 +26,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.3373,
-          31.6001
+          75.0084,
+          30.9424
         ]
       },
       "properties": {
-        "icao24": "899136",
-        "callsign": "EVA095",
-        "country": "Taiwan",
-        "altitude_ft": 36000,
-        "speed_kts": 453,
-        "heading": 322,
-        "date": "2026-12-02T22:03:12.146945Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.0362,
-          31.3298
-        ]
-      },
-      "properties": {
-        "icao24": "4ba9d4",
-        "callsign": "THY62Y",
-        "country": "Turkey",
-        "altitude_ft": 37000,
-        "speed_kts": 529,
-        "heading": 99,
-        "date": "2026-12-02T22:03:12.146945Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.8627,
-          31.2453
-        ]
-      },
-      "properties": {
-        "icao24": "886289",
-        "callsign": "TAX865",
-        "country": "Thailand",
-        "altitude_ft": 41000,
-        "speed_kts": 525,
-        "heading": 106,
-        "date": "2026-12-02T22:03:12.146945Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.4922,
-          31.4278
-        ]
-      },
-      "properties": {
-        "icao24": "88517a",
-        "callsign": "THA970",
-        "country": "Thailand",
+        "icao24": "06a07f",
+        "callsign": "QTR8049",
+        "country": "Qatar",
         "altitude_ft": 34000,
-        "speed_kts": 461,
-        "heading": 322,
-        "date": "2026-12-02T22:03:12.146945Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.6931,
-          31.3206
-        ]
-      },
-      "properties": {
-        "icao24": "76cdb9",
-        "callsign": "SIA312",
-        "country": "Singapore",
-        "altitude_ft": 38000,
-        "speed_kts": 432,
-        "heading": 286,
-        "date": "2026-12-02T22:03:12.146945Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          76.5104,
-          30.7707
-        ]
-      },
-      "properties": {
-        "icao24": "4cac0f",
-        "callsign": "KZR563",
-        "country": "Ireland",
-        "altitude_ft": 35000,
-        "speed_kts": 488,
-        "heading": 112,
-        "date": "2026-12-02T22:03:12.146945Z",
+        "speed_kts": 410,
+        "heading": 317,
+        "date": "2026-12-04T01:31:29.621964Z",
         "source": "OpenSky Network"
       }
     }

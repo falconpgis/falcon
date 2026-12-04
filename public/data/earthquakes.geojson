@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796248993000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-02&endtime=2026-12-02&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1796347890000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-04&endtime=2026-12-04&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
@@ -783,143 +783,14 @@
         ]
       },
       "id": "us7000tw2x"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "65 km SW of Zahedan, Iran",
-        "time": 1793725669403,
-        "updated": 1794777892040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tvpc",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tvpc&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000tvpc",
-        "ids": ",us7000tvpc,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 36,
-        "dmin": 5.558,
-        "rms": 0.65,
-        "gap": 71,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 65 km SW of Zahedan, Iran",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          60.3716,
-          29.0945,
-          10
-        ]
-      },
-      "id": "us7000tvpc"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "98 km NNE of Khand\u016bd, Afghanistan",
-        "time": 1793684136192,
-        "updated": 1794811783040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tv3p",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tv3p&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000tv3p",
-        "ids": ",us7000tv3p,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 31,
-        "dmin": 0.667,
-        "rms": 0.52,
-        "gap": 57,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 98 km NNE of Khand\u016bd, Afghanistan",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          72.8741,
-          37.72,
-          10
-        ]
-      },
-      "id": "us7000tv3p"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "29 km SE of Dullewala, Pakistan",
-        "time": 1793602202625,
-        "updated": 1795531779040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txjn",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000txjn&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000txjn",
-        "ids": ",us7000txjn,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 36,
-        "dmin": 2.385,
-        "rms": 0.47,
-        "gap": 143,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 29 km SE of Dullewala, Pakistan",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          71.6867,
-          31.6688,
-          10
-        ]
-      },
-      "id": "us7000txjn"
     }
   ],
   "bbox": [
-    60.3716,
+    66.2542,
     28.2447,
     10,
     79.3994,
-    37.72,
+    37.4777,
     202.737
   ]
 }
