@@ -6,18 +6,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.9746,
-          31.9849
+          76.773,
+          30.4674
         ]
       },
       "properties": {
-        "icao24": "780a70",
-        "callsign": "CPA3067",
-        "country": "China",
-        "altitude_ft": 32000,
-        "speed_kts": 447,
-        "heading": 323,
-        "date": "2026-12-04T01:31:29.621964Z",
+        "icao24": "801627",
+        "callsign": "AXB3305",
+        "country": "India",
+        "altitude_ft": 30500,
+        "speed_kts": 444,
+        "heading": 178,
+        "date": "2026-12-05T08:23:56.729188Z",
         "source": "OpenSky Network"
       }
     },
@@ -26,18 +26,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.0084,
-          30.9424
+          74.3953,
+          31.4564
         ]
       },
       "properties": {
-        "icao24": "06a07f",
-        "callsign": "QTR8049",
-        "country": "Qatar",
+        "icao24": "760a09",
+        "callsign": "SIF786",
+        "country": "Pakistan",
+        "altitude_ft": 2775,
+        "speed_kts": 207,
+        "heading": 218,
+        "date": "2026-12-05T08:23:56.729188Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4956,
+          31.8299
+        ]
+      },
+      "properties": {
+        "icao24": "801411",
+        "callsign": "IGO2496",
+        "country": "India",
+        "altitude_ft": 37025,
+        "speed_kts": 449,
+        "heading": 16,
+        "date": "2026-12-05T08:23:56.729188Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8952,
+          32.0732
+        ]
+      },
+      "properties": {
+        "icao24": "4cac0d",
+        "callsign": "KZR908",
+        "country": "Ireland",
         "altitude_ft": 34000,
-        "speed_kts": 410,
-        "heading": 317,
-        "date": "2026-12-04T01:31:29.621964Z",
+        "speed_kts": 374,
+        "heading": 323,
+        "date": "2026-12-05T08:23:56.729188Z",
         "source": "OpenSky Network"
       }
     }
