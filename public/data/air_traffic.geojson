@@ -6,18 +6,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.773,
-          30.4674
+          76.8931,
+          29.8223
         ]
       },
       "properties": {
-        "icao24": "801627",
-        "callsign": "AXB3305",
+        "icao24": "80169c",
+        "callsign": "IGO494",
         "country": "India",
-        "altitude_ft": 30500,
-        "speed_kts": 444,
-        "heading": 178,
-        "date": "2026-12-05T08:23:56.729188Z",
+        "altitude_ft": 27875,
+        "speed_kts": 400,
+        "heading": 25,
+        "date": "2026-12-06T08:09:09.362606Z",
         "source": "OpenSky Network"
       }
     },
@@ -26,18 +26,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.3953,
-          31.4564
+          74.3357,
+          31.5881
         ]
       },
       "properties": {
-        "icao24": "760a09",
-        "callsign": "SIF786",
-        "country": "Pakistan",
-        "altitude_ft": 2775,
-        "speed_kts": 207,
-        "heading": 218,
-        "date": "2026-12-05T08:23:56.729188Z",
+        "icao24": "507cc3",
+        "callsign": "MFX558",
+        "country": "Uzbekistan",
+        "altitude_ft": 32000,
+        "speed_kts": 374,
+        "heading": 322,
+        "date": "2026-12-06T08:09:09.362606Z",
         "source": "OpenSky Network"
       }
     },
@@ -46,18 +46,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.4956,
-          31.8299
+          74.3559,
+          31.8438
         ]
       },
       "properties": {
-        "icao24": "801411",
-        "callsign": "IGO2496",
-        "country": "India",
-        "altitude_ft": 37025,
-        "speed_kts": 449,
-        "heading": 16,
-        "date": "2026-12-05T08:23:56.729188Z",
+        "icao24": "ab30ef",
+        "callsign": "PAF759",
+        "country": "United States",
+        "altitude_ft": 14450,
+        "speed_kts": 281,
+        "heading": 323,
+        "date": "2026-12-06T08:09:09.362606Z",
         "source": "OpenSky Network"
       }
     },
@@ -66,18 +66,78 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.8952,
-          32.0732
+          74.9197,
+          31.0244
         ]
       },
       "properties": {
-        "icao24": "4cac0d",
+        "icao24": "4caf23",
         "callsign": "KZR908",
         "country": "Ireland",
         "altitude_ft": 34000,
-        "speed_kts": 374,
-        "heading": 323,
-        "date": "2026-12-05T08:23:56.729188Z",
+        "speed_kts": 337,
+        "heading": 317,
+        "date": "2026-12-06T08:09:09.362606Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8217,
+          31.35
+        ]
+      },
+      "properties": {
+        "icao24": "717ccf",
+        "callsign": "KNE680",
+        "country": "Saudi Arabia",
+        "altitude_ft": 34000,
+        "speed_kts": 0,
+        "heading": 0,
+        "date": "2026-12-06T08:09:09.362606Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.2413,
+          31.6923
+        ]
+      },
+      "properties": {
+        "icao24": "4cac13",
+        "callsign": "KZR8132",
+        "country": "Ireland",
+        "altitude_ft": 34025,
+        "speed_kts": 359,
+        "heading": 322,
+        "date": "2026-12-06T08:09:09.362606Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7098,
+          30.7021
+        ]
+      },
+      "properties": {
+        "icao24": "4cac0e",
+        "callsign": "KZR162",
+        "country": "Ireland",
+        "altitude_ft": 38025,
+        "speed_kts": 325,
+        "heading": 292,
+        "date": "2026-12-06T08:09:09.362606Z",
         "source": "OpenSky Network"
       }
     }

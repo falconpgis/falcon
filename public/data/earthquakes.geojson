@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796459037000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-05&endtime=2026-12-05&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1796544550000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-06&endtime=2026-12-06&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
@@ -10,6 +10,49 @@
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "19 km W of Ashk\u0101sham, Afghanistan",
+        "time": 1796495984382,
+        "updated": 1796496908040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufys",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufys&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ufys",
+        "ids": ",us6000ufys,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 37,
+        "dmin": 1.879,
+        "rms": 1.24,
+        "gap": 146,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 19 km W of Ashk\u0101sham, Afghanistan",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.317,
+          36.6771,
+          161.632
+        ]
+      },
+      "id": "us6000ufys"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -697,49 +740,6 @@
         ]
       },
       "id": "us7000tx7n"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5,
-        "place": "135 km ENE of Thang, India",
-        "time": 1793897786175,
-        "updated": 1794775284628,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tw8p",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tw8p&format=geojson",
-        "felt": 1,
-        "cdi": 2,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 385,
-        "net": "us",
-        "code": "7000tw8p",
-        "ids": ",us7000tw8p,",
-        "sources": ",us,",
-        "types": ",dyfi,origin,phase-data,",
-        "nst": 88,
-        "dmin": 5.2,
-        "rms": 0.75,
-        "gap": 57,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.0 - 135 km ENE of Thang, India",
-        "near_punjab": false,
-        "alert_level": "moderate",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          78.0343,
-          35.6054,
-          85.287
-        ]
-      },
-      "id": "us7000tw8p"
     }
   ],
   "bbox": [
