@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796633809000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-07&endtime=2026-12-07&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1796728756000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-08&endtime=2026-12-08&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
@@ -400,10 +400,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.1,
+        "mag": 4,
         "place": "43 km S of Jurm, Afghanistan",
-        "time": 1794852145427,
-        "updated": 1794869417040,
+        "time": 1794852145464,
+        "updated": 1796685245040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykx",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tykx&format=geojson",
@@ -413,19 +413,19 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 259,
+        "sig": 246,
         "net": "us",
         "code": "7000tykx",
         "ids": ",us7000tykx,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 28,
-        "dmin": 2.36,
-        "rms": 0.6,
-        "gap": 108,
+        "nst": 37,
+        "dmin": 2.362,
+        "rms": 0.43,
+        "gap": 101,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.1 - 43 km S of Jurm, Afghanistan",
+        "title": "M 4.0 - 43 km S of Jurm, Afghanistan",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -433,9 +433,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          70.7503,
-          36.4773,
-          202.737
+          70.7516,
+          36.4792,
+          201.55
         ]
       },
       "id": "us7000tykx"
@@ -487,9 +487,9 @@
       "type": "Feature",
       "properties": {
         "mag": 5,
-        "place": "74 km N of P\u0101r\u016bn, Afghanistan",
-        "time": 1794764916959,
-        "updated": 1794766098040,
+        "place": "73 km N of P\u0101r\u016bn, Afghanistan",
+        "time": 1794764916669,
+        "updated": 1796686386040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyfh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tyfh&format=geojson",
@@ -505,13 +505,13 @@
         "ids": ",us7000tyfh,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 96,
-        "dmin": 2.165,
-        "rms": 0.67,
-        "gap": 55,
+        "nst": 112,
+        "dmin": 2.178,
+        "rms": 0.7,
+        "gap": 38,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.0 - 74 km N of P\u0101r\u016bn, Afghanistan",
+        "title": "M 5.0 - 73 km N of P\u0101r\u016bn, Afghanistan",
         "near_punjab": false,
         "alert_level": "moderate",
         "source": "USGS"
@@ -519,9 +519,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          70.9503,
-          36.0947,
-          100.728
+          70.9939,
+          36.078,
+          97.612
         ]
       },
       "id": "us7000tyfh"
@@ -748,6 +748,6 @@
     10,
     79.3994,
     37.4777,
-    202.737
+    201.55
   ]
 }

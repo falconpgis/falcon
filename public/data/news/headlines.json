@@ -1,330 +1,231 @@
 {
-  "generated": "2026-12-07T11:12:27Z",
-  "date": "2026-12-07",
+  "generated": "2026-12-08T11:04:34Z",
+  "date": "2026-12-08",
   "source": "GDELT 2.0 + RSS aggregation",
   "articles": [
     {
       "topic": "rss",
-      "title": "Adani Group To Invest Rs 1 Lakh Crore On Telangana Data Centre Business Over 5 Years: Jeet Adani",
+      "title": "Cars Vandalised, Massive Protest In Ayodhya Over Akhilesh Yadav's Visit",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/adani-group-plans-rs-1-lakh-crore-investment-in-telangana-data-centres-over-5-years-12428768#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Allahabad High Court Grants Interim Stay On Single Judge's Order Cancelling 3 UPPSC Exams",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/allahabad-high-court-grants-interim-stay-on-single-judges-order-cancelling-3-uppsc-exams-12429172#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Opinion: Opinion | Trump's Deportation Flights Have A New Destination. Inside US' Migrant Dumping Business",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/opinion/trumps-deportation-flights-have-a-new-destination-inside-us-migrant-dumping-business-12429126#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "After RBI's Surprise Hike, Economists Forecast Repo Rate Climbing To 6.5%",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/after-rbis-surprise-hike-economists-forecast-repo-rate-climbing-to-6-5-12428862#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Amid 'Himanta-Mandering' Charges, Assam Chief Minister Defends Delimitation",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/amid-himanta-mandering-charges-assam-chief-minister-defends-delimitation-12429098#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Class 1 Student Becomes Monitor In Rajasthan By Distributing Kurkure, Internet Says \"Freebies Strike Again\"",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/class-1-student-becomes-monitor-in-rajasthan-by-distributing-kurkure-internet-says-freebies-strike-again-12428974#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Homegrown 1,000-Km KAL Strike Drone Tested In Rajasthan Amid Export Talks",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/homegrown-1-000-km-kal-strike-drone-tested-in-rajasthan-amid-export-talks-12428789#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/ugc-net-december-2026-admit-card-soon-exam-from-next-week-12428859#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Tejashwi Yadav's Mahabharat Lesson As Party Faces Questions Over Cross Voting",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/tejashwi-yadavs-mahabharat-lesson-as-his-party-rjd-faces-questions-over-delimitation-cross-voting-12428825#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Tamil Nadu To Introduce Entrepreneurship Lessons In 3,205 Government Schools",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/tamil-nadu-to-introduce-entrepreneurship-lessons-in-3-205-government-schools-12428790#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Chaotic Scenes After Minor Girl's Marriage Stopped In Faridabad, Groom Detained By Police",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/video-chaotic-scenes-after-minor-girls-marriage-stopped-in-faridabad-groom-detained-by-police-12428558#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Man Invites 2 Drivers For Dinner, Then Kills Them. They Had Harassed His Wife",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/maharashtra-man-invites-2-drivers-for-dinner-then-kills-them-they-had-harassed-his-wife-12428653#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Punjab by-polls: Notices served on minister, SAPM for 'violating' election code of conduct",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381918-notices-served-on-minister-sapm-for-violating-election-code-of-conduct]]>",
-      "date": "<![CDATA[F",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "27th Amendment empowers FCC to hear all constitutional cases: minister",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381786-27th-amendment-empowers-fcc-to-hear-all-constitutional-cases-minister]]>",
-      "date": "<![CDATA[F",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "JF-17 attracts strong attention at Dubai Airshow as friendly country inks procurement MoU",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381731-jf-17-attracts-strong-attention-at-dubai-airshow-as-friendly-country-inks-procurement-mou]]>",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/cars-vandalised-massive-protest-in-ayodhya-over-akhilesh-yadavs-visit-12434102#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "US lawmakers laud Punjab govt's initiative to modernise brick-kiln",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381705-us-lawmakers-laud-punjab-govts-initiative-to-modernise-brick-kiln]]>",
+      "title": "BITS Pilani Launches Extended Reality Lab For Engineering Education",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/education/bits-pilani-launches-extended-reality-lab-for-engineering-education-12434081#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Security forces gun down 30 terrorists in multiple IBOs in KP: ISPR",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381698-security-forces-gun-down-30-terrorists-in-multiple-ibos-in-kp-ispr]]>",
+      "title": "New SIM-Binding Rule Starts January 1: What It Means For Messaging App Users",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/governments-new-sim-binding-rule-starts-january-1-what-it-means-for-messaging-app-users-12433952#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "MQM-P calls for new province in Sindh",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381701-mqm-p-calls-for-new-province-in-sindh]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "pakistan_economy",
-      "title": "US report validates Pakistan military edge over India: PM",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1381699-us-report-validates-pakistan-military-edge-over-india-pm]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "pakistan_economy",
-      "title": "Banned TTP poses serious threat to Pakistan security: UNSC panel",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359210-banned-ttp-poses-serious-threat-to-pakistan-security-unsc-panel]]>",
+      "title": "Bank Holiday On December 9: Sikkim Banks To Remain Closed For 5 Consecutive Days",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/bank-holiday-on-december-9-sikkim-banks-to-remain-closed-for-5-consecutive-days-12433907#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "CM Afridi clarifies remarks on by-poll after ECP requests army deployment",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359222-ecp-seeks-troops-deployment-in-haripur-by-polls-takes-notices-of-cm-afridis-threats]]>",
-      "date": "<![CDATA[T",
-      "tone": null
-    },
-    {
-      "topic": "pakistan_economy",
-      "title": "Dubai sees 3.2m Pakistani passengers in 2025 as airport sets new milestone",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359184-dubai-sees-32m-pakistani-passengers-in-2025-as-airport-sets-new-milestone]]>",
+      "title": "\"Petty Politics\": Lalu Prasad, Rabri Devi Reject Z+ Security Upgrade",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/rjd-delimitation-cross-voting-petty-politics-lalu-prasad-rabri-devi-reject-z-security-upgrade-bihar-government-12433831#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Security forces kill 23 Indian proxy terrorists in KP's Kurram",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359185-security-forces-kill-23-indian-proxy-terrorists-in-kps-kurram]]>",
+      "title": "\"If It Was Me\": UP Poet Himanshi Babra's Fiery Response To Heckling At Event Goes Viral",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/if-i-were-there-up-poet-himanshi-babras-fiery-response-to-heckling-at-event-goes-viral-12433800#publisher=newsstand]]>",
       "date": "<![CDATA[T",
       "tone": null
     },
     {
-      "topic": "pakistan_economy",
-      "title": "Pakistan to construct island to boost oil exploration: report",
-      "source": "The News Pakistan",
-      "domain": "www.thenews.com.pk",
-      "url": "<![CDATA[https://www.thenews.com.pk/latest/1359101-pakistan-to-construct-island-to-boost-oil-exploration-report]]>",
-      "date": "<![CDATA[W",
+      "topic": "rss",
+      "title": "'IAS Was Always The Final Dream': IPS Officer Garima Jain On Last UPSC Attempt",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/education/upsc-civil-services-interview-2026-ips-officer-garima-jain-shares-experience-why-ias-remains-her-dream-12433482#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Opinion: Opinion | The Deepam Battle, And The BJP's Search For A Tamil Identity",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/opinion/the-deepam-battle-and-the-bjps-search-for-a-tamil-identity-12433700#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Actor Deleted Phone Data Before Arrest In Firearms Case: Police",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/actor-anjali-verma-deleted-phone-data-before-arrest-in-firearms-case-police-12433705#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "\"Questions Were Tricky\": UPSC Candidate Vishal Goswami Shares Interview Experience",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/education/questions-were-tricky-upsc-candidate-vishal-goswami-shares-interview-experience-12433683#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "title": "Won't Name Planned Mosque 'Babri Masjid': Bengal MLA After Chief Minister's Warning",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/will-not-name-planned-mosque-babri-masjid-says-west-bengal-mla-humayun-kabir-after-suvendu-adhikari-warning-12433635#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "title": "UP Teen Swallows Mobile Phone After Mother Catches Her Talking To Boyfriend",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/mother-walks-in-as-up-teen-talks-to-boyfriend-girl-swallows-mobile-phone-in-panic-12433351#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?",
+      "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Israeli air strike in Gaza kills at least two Palestinians",
+      "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "kashmir",
+      "title": "Could AI unlock your digital secrets? What’s at stake",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Driver loses control of bus in Turkiye and veers off road",
+      "title": "Wall Street extends trading hours in appeal to international investors",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+      "title": "The Gambia shows why Africa must change more than its presidents",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
+      "title": "Brazil proposes tax on Big Tech companies",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "pakistan_economy",
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Nepal flood survivors wait for aid as winter sets in",
+      "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
+      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "Attacks on water systems are now a common feature of war",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "‘Eisenkot’s new government will be more stable than people think’",
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss",
-      "date": "Mon, 07 De",
+      "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
@@ -365,11 +266,20 @@
     },
     {
       "topic": "rss",
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "date": "Wed, 02 De",
+      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+      "date": "Mon, 07 De",
       "tone": null
     },
     {
@@ -401,227 +311,209 @@
     },
     {
       "topic": "rss",
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "date": "Fri, 04 De",
+      "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-      "date": "Fri, 04 De",
+      "title": "Chinese smugglers reroute AI chips through Europe",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Investment-grade inflation",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Who killed the teen Saturday job?",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "The book industry is riven with Pangram angst",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "US tech stocks set to rise after Nvidia sparks sell-off",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "China’s exports jump by a third despite pushback from EU and US",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "North Korea calls on its citizens to crowdfund warship construction",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Australia lags behind Asian trading partners in electrification, report finds",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "date": "Sun, 06 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+      "title": "Trump threatens to cut military aid to Ukraine",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
+      "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Wall Street begins 23-hour trading",
+      "title": "Bank of Korea chief defends rising rates in face of AI boom",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
+      "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "The bond yield that rules the world",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Greg Brockman: OpenAI’s leader-in-waiting",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "The case for collective defined contribution pension schemes",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Israel’s Eisenkot says he can form government",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
-      "date": "Sun, 06 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Economists expect back-to-back rate rises from Fed, FT poll shows",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
+      "topic": "russia_ukraine",
+      "title": "China showcases export version of Atlas AI drone swarm at Zhuhai air show",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong bolsters offshore yuan arsenal with new tender scheme",
+      "title": "China’s subsidies fuel global industrial policy arms race, report finds",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/banking-finance/article/3377157/hong-kong-bolsters-offshore-yuan-arsenal-new-tender-scheme",
-      "date": "Mon, 07 De",
+      "url": "https://www.scmp.com/news/china/article/3377200/chinas-subsidies-fuel-global-industrial-policy-arms-race-report-finds",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Why Thailand is slamming the door on cheap EV imports as pickup sales stall",
+      "title": "Hong Kong organiser of Japanese-language exam investigates mass-cheating claims",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/economics/article/3377143/why-thailand-slamming-door-cheap-ev-imports-pickup-sales-stall",
-      "date": "Mon, 07 De",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3377313/hong-kong-organiser-japanese-language-exam-investigates-mass-cheating-claims",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Far-right AfD loses first-round vote for premier of east German state",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "kashmir",
+      "title": "Ganges water deadlock adds to India–Bangladesh friction over Hasina",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/politics/article/3377310/ganges-water-deadlock-adds-india-bangladesh-friction-over-hasina",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Indonesia pledged 20,000 troops for Gaza. Why won’t it deploy yet?",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/politics/article/3377307/indonesia-pledged-20000-troops-gaza-why-wont-it-deploy-yet",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "KMT lawmaker sparks row with plans to cut Taiwan’s defence funding",
+      "title": "Hong Kong regulator plans platform to close mental health insurance gaps",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding",
-      "date": "Mon, 07 De",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377306/hong-kong-regulator-plans-platform-close-mental-health-insurance-gaps",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "Hong Kong temperatures to fall to 16 degrees after record December warmth",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377303/hong-kong-temperatures-fall-16-degrees-after-record-december-warmth",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "How Malaysia’s central bank warning to BigPay exposes deeper strains across AirAsia brand",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/economics/article/3377305/how-malaysias-central-bank-warning-bigpay-exposes-deeper-strains-across-airasia-brand",
+      "date": "Tue, 08 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Viral video of baggage-tossing at Thailand’s Bangkok airport stirs debate",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377304/viral-video-baggage-tossing-thailands-bangkok-airport-stirs-debate",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "Vice-Premier Zhang Guoqing to replace ousted Shanghai party chief",
+      "title": "China park’s tree obituary moves netizens, spotlights dignity of non-human life, sparks debate",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong police probe 11 reports of unauthorised HSBC ATM withdrawals in Britain",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Chinese man helping trapped driver killed by phone-distracted motorist on cruise control",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377151/chinese-man-helping-trapped-driver-killed-phone-distracted-motorist-cruise-control",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Asia-Pacific likely to see more sports, athleisure brands’ expansion in 2027, CBRE says",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/article/3376968/asia-pacific-likely-see-more-sports-athleisure-brands-expansion-2027-cbre-says",
-      "date": "Mon, 07 De",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "China unveils next-generation advances in helicopter tech at Zhuhai air show",
+      "title": "Defence-linked universities lead as China secures 75% of global drone patents",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/military/article/3377126/china-unveils-next-generation-advances-helicopter-tech-zhuhai-air-show",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong rated highly by Muslim tourists, but lacks religious facilities: study",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377147/hong-kong-rated-highly-muslim-tourists-lacks-religious-facilities-study",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Malaysia’s latest deportation of Myanmar nationals spurs rights concerns",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377145/malaysias-latest-deportation-myanmar-nationals-spurs-rights-concerns",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Beijing urges US to ‘severely’ punish killers of Chinese chef Jacky Liang",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377144/beijing-urges-us-severely-punish-killers-chinese-chef-jacky-liang",
-      "date": "Mon, 07 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "What ‘unwritten rules’ are eroding China’s government and corrupting the party?",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/politics/article/3377105/what-unwritten-rules-are-eroding-chinas-government-and-corrupting-party",
-      "date": "Mon, 07 De",
+      "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+      "date": "Tue, 08 De",
       "tone": null
     },
     {
