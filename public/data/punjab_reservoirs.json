@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-08T11:19:34.639277Z",
+  "generated_at": "2026-12-09T12:00:43.062377Z",
   "features": [
     {
       "type": "Feature",
@@ -20,7 +20,7 @@
         "percent_full": 72,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     },
     {
@@ -41,7 +41,7 @@
         "percent_full": 72,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     },
     {
@@ -62,7 +62,7 @@
         "percent_full": 72,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     },
     {
@@ -83,7 +83,7 @@
         "percent_full": 72,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     }
   ]

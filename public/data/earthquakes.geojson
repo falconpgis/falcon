@@ -1,15 +1,58 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796728756000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-08&endtime=2026-12-08&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1796817619000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-09&endtime=2026-12-09&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
-    "api": "2.8.4",
+    "api": "2.9.0",
     "limit": 500,
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "70 km N of Khand\u016bd, Afghanistan",
+        "time": 1796727003058,
+        "updated": 1796739384040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugyp&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000ugyp",
+        "ids": ",us6000ugyp,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 24,
+        "dmin": 0.733,
+        "rms": 0.86,
+        "gap": 136,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 70 km N of Khand\u016bd, Afghanistan",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3755,
+          37.5834,
+          189.918
+        ]
+      },
+      "id": "us6000ugyp"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -228,10 +271,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.3,
-        "place": "27 km S of Surab, Pakistan",
-        "time": 1795486585675,
-        "updated": 1795492163040,
+        "mag": 4.2,
+        "place": "36 km SSW of Surab, Pakistan",
+        "time": 1795486585387,
+        "updated": 1796797308040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud3q",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ud3q&format=geojson",
@@ -241,19 +284,19 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 284,
+        "sig": 271,
         "net": "us",
         "code": "6000ud3q",
         "ids": ",us6000ud3q,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 18,
-        "dmin": 8.08,
-        "rms": 0.58,
+        "nst": 23,
+        "dmin": 8.208,
+        "rms": 0.96,
         "gap": 205,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.3 - 27 km S of Surab, Pakistan",
+        "title": "M 4.2 - 36 km SSW of Surab, Pakistan",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -261,8 +304,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          66.2542,
-          28.2447,
+          66.1182,
+          28.1854,
           10
         ]
       },
@@ -743,11 +786,11 @@
     }
   ],
   "bbox": [
-    66.2542,
-    28.2447,
+    66.1182,
+    28.1854,
     10,
     79.3994,
-    37.4777,
+    37.5834,
     201.55
   ]
 }
