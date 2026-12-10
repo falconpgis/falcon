@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796817619000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-09&endtime=2026-12-09&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1796914497000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-10&endtime=2026-12-10&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -400,10 +400,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.4,
-        "place": "21 km ESE of Khorugh, Tajikistan",
-        "time": 1794927549523,
-        "updated": 1794938439040,
+        "mag": 4.3,
+        "place": "19 km ESE of Khorugh, Tajikistan",
+        "time": 1794927549598,
+        "updated": 1796853835040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyss",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tyss&format=geojson",
@@ -413,19 +413,19 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 298,
+        "sig": 284,
         "net": "us",
         "code": "7000tyss",
         "ids": ",us7000tyss,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 32,
-        "dmin": 2.039,
-        "rms": 0.99,
-        "gap": 64,
+        "nst": 36,
+        "dmin": 2.034,
+        "rms": 0.93,
+        "gap": 63,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 21 km ESE of Khorugh, Tajikistan",
+        "title": "M 4.3 - 19 km ESE of Khorugh, Tajikistan",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -433,9 +433,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          71.7849,
-          37.4353,
-          131.901
+          71.7682,
+          37.4414,
+          132.562
         ]
       },
       "id": "us7000tyss"
@@ -740,49 +740,6 @@
         ]
       },
       "id": "us7000txz5"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4,
-        "place": "14 km E of Khorugh, Tajikistan",
-        "time": 1794266104191,
-        "updated": 1795063846040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx7n",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tx7n&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 246,
-        "net": "us",
-        "code": "7000tx7n",
-        "ids": ",us7000tx7n,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 1.031,
-        "rms": 0.51,
-        "gap": 159,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.0 - 14 km E of Khorugh, Tajikistan",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          71.7181,
-          37.4777,
-          138.715
-        ]
-      },
-      "id": "us7000tx7n"
     }
   ],
   "bbox": [
