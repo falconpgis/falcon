@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796914497000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-10&endtime=2026-12-10&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1797003906000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-11&endtime=2026-12-11&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -10,6 +10,92 @@
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "296 km S of Aqqan, China",
+        "time": 1796925672412,
+        "updated": 1796927083040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uhj2&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "6000uhj2",
+        "ids": ",us6000uhj2,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 89,
+        "dmin": 7.625,
+        "rms": 0.62,
+        "gap": 47,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 296 km S of Aqqan, China",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4206,
+          33.8244,
+          10
+        ]
+      },
+      "id": "us6000uhj2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "7 km WNW of Dh\u0101rchula, India",
+        "time": 1796889876879,
+        "updated": 1796895899040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhff",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uhff&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000uhff",
+        "ids": ",us6000uhff,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 7.179,
+        "rms": 0.71,
+        "gap": 173,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 7 km WNW of Dh\u0101rchula, India",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.4532,
+          29.8794,
+          19.657
+        ]
+      },
+      "id": "us6000uhff"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -659,9 +745,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.4,
-        "place": "29 km WNW of Baghl\u0101n, Afghanistan",
-        "time": 1794565039293,
-        "updated": 1794595119040,
+        "place": "19 km WNW of Baghl\u0101n, Afghanistan",
+        "time": 1794565039614,
+        "updated": 1796915604040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txz7",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000txz7&format=geojson",
@@ -677,13 +763,13 @@
         "ids": ",us7000txz7,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 1.793,
-        "rms": 0.53,
-        "gap": 149,
+        "nst": 35,
+        "dmin": 1.767,
+        "rms": 0.5,
+        "gap": 113,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 29 km WNW of Baghl\u0101n, Afghanistan",
+        "title": "M 4.4 - 19 km WNW of Baghl\u0101n, Afghanistan",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -691,8 +777,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          68.3878,
-          36.2047,
+          68.5139,
+          36.2118,
           10
         ]
       },
@@ -701,10 +787,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.1,
-        "place": "66 km SSE of Farkh\u0101r, Afghanistan",
-        "time": 1794564456127,
-        "updated": 1794596759040,
+        "mag": 4,
+        "place": "69 km SSE of Farkh\u0101r, Afghanistan",
+        "time": 1794564455726,
+        "updated": 1796914667040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txz5",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000txz5&format=geojson",
@@ -714,19 +800,19 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 259,
+        "sig": 246,
         "net": "us",
         "code": "7000txz5",
         "ids": ",us7000txz5,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 19,
-        "dmin": 1.785,
-        "rms": 0.9,
+        "nst": 20,
+        "dmin": 1.748,
+        "rms": 0.73,
         "gap": 123,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.1 - 66 km SSE of Farkh\u0101r, Afghanistan",
+        "title": "M 4.0 - 69 km SSE of Farkh\u0101r, Afghanistan",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -734,8 +820,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          70.2408,
-          36.0578,
+          70.2287,
+          36.0199,
           10
         ]
       },
@@ -746,7 +832,7 @@
     66.1182,
     28.1854,
     10,
-    79.3994,
+    82.4206,
     37.5834,
     201.55
   ]
