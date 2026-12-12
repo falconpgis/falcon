@@ -265,7 +265,8 @@ const SOURCES = [
   { id:'civ_analysis',  group:'Intelligence',label:'Civilisational Analysis',file:'public/data/punjab_civilisational_analysis.json',src:'FALCON Analyst', type:'custom-civ-analysis' },
   { id:'global_moves', group:'Intelligence',label:'Global Power Moves',      file:'public/data/global_moves_punjab.json',               src:'FALCON Engine 3', type:'custom-global-moves' },
   { id:'weekly_intel', group:'Intelligence',label:'Weekly Intel Digest',     file:'public/data/weekly_intel.json',                      src:'FALCON Analyst',  type:'custom-weekly-intel' },
-  { id:'sikh_orgs',    group:'Civilisation',label:'Sikh Orgs Global',        file:'public/data/sikh_orgs_global.json',                   src:'FALCON Engine 5', type:'custom-sikh-orgs' },
+  { id:'sikh_orgs',      group:'Civilisation',  label:'Sikh Orgs Global',        file:'public/data/sikh_orgs_global.json',                   src:'FALCON Engine 5', type:'custom-sikh-orgs' },
+  { id:'punjab_govt',    group:'Administration',label:'Punjab Govt Departments',  file:'public/data/punjab_govt_departments.json',            src:'FALCON Engine 3', type:'custom-punjab-govt' },
 ];
 
 const GROUP_COLORS = {
@@ -694,6 +695,30 @@ function parseSource(src, raw) {
     for (const f of (scci.factors || [])) add('SCCI Direction', '↓', f);
     if (scci.one_positive) add('SCCI Direction', '↑ Positive', scci.one_positive);
     return { rows, generated: raw.meta?.week_ending || '' };
+  }
+
+  if (type === 'custom-punjab-govt') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    const gov = raw.government_overview || {};
+    add('Overview', 'CM', gov.cm);
+    add('Overview', 'Budget 2026-27', gov.total_budget_2026_27);
+    add('Overview', 'Political status', gov.political_status);
+    for (const dept of (raw.departments || [])) {
+      const sec = dept.name;
+      add(sec, 'Minister', dept.minister || dept.portal || '—');
+      add(sec, 'Status', dept.status);
+      for (const act of (dept.current_activities || [])) add(sec, 'Activity', act);
+      for (const con of (dept.concerns || [])) add(sec, 'Concern', con);
+      if (dept.falcon_signal) add(sec, 'FALCON signal', dept.falcon_signal);
+    }
+    const cc = raw.cross_cutting_issues_dec2026 || {};
+    for (const [k, v] of Object.entries(cc)) add('Cross-Cutting Issues', k.replace(/_/g,' '), v);
+    const s = raw.summary_dec2026 || {};
+    if (s.one_line) add('Dec 2026 Summary', 'Assessment', s.one_line);
+    if (s.most_urgent_governance_signal) add('Dec 2026 Summary', 'Governance signal', s.most_urgent_governance_signal);
+    if (s.most_urgent_welfare_signal) add('Dec 2026 Summary', 'Welfare signal', s.most_urgent_welfare_signal);
+    return { rows, generated: raw.meta?.updated || '' };
   }
 
   if (type === 'custom-sikh-orgs') {

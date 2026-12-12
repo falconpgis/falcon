@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "source": "FALCON Engine 3 — Punjab Administration Monitor",
+    "description": "Live status of all Punjab (India) government departments — portals, current activities, schemes, crises and FALCON signals. Dec 2026 snapshot. Covers CM/Finance/Home/Revenue/Agriculture/Health/Education/Power/Industry/Social Security/Rural Dev/NRI/Police.",
+    "updated": "2026-12-12",
+    "update_frequency": "monthly",
+    "analyst_note": "Sources: Tribune India, PTC News, Punjab News Express, Rozana Spokesman, kbssidhu Substack, IMPRI Policy Tracker, DNP India, Downtoearth, Social News XYZ, NationPress, IndiaTV News. Claims from CMO press releases are government-sourced and should be independently verified."
+  },
+  "government_overview": {
+    "cm": "Bhagwant Singh Mann (AAP)",
+    "deputy_cm": "None (portfolio split)",
+    "govt_type": "Aam Aadmi Party majority government",
+    "term_started": "2022-03-16",
+    "election_due": "early 2027 (Punjab Assembly election)",
+    "total_budget_2026_27": "₹2,60,437 crore",
+    "investment_claims": "₹1.92 lakh crore in investment proposals since 2022 (government claim; actual disbursed amount contested)",
+    "political_status": "Under pressure — 3 AAP MLAs defected to BJP by Nov 2026; Congress chargesheet campaign running door-to-door across 117 constituencies; anti-sacrilege act deadlock with Akal Takht; farmer agitation active",
+    "portal": "https://punjab.gov.in"
+  },
+  "departments": [
+    {
+      "id": "cm_office",
+      "name": "Chief Minister's Office / General Administration",
+      "minister": "Bhagwant Singh Mann",
+      "portal": "https://punjab.gov.in",
+      "status": "active",
+      "current_activities": [
+        "CM called 2026 'a year of historic progress' — cited canal water use rise from 22% to 85-86%, ₹1.92L crore investment proposals, AAC clinics, school upgrades",
+        "After Modi Punjab visit, CM Mann slammed PM for not speaking about farmers, Bandi Singhs, Punjab waters, Chandigarh, or pending central funds",
+        "Yudh Nashian Virudh (anti-drug drive) Day 650 running — 98,783 drug smugglers arrested; 73,789 FIRs under NDPS Act; 4,857 kg heroin seized cumulative",
+        "Gangsteran Te Vaar (anti-gangster drive) Day 326 running — 88,568 cumulative arrests; 615 raids on Dec 6 2026 alone",
+        "Merit-based government recruitment continues — CMO says 36,000+ govt jobs given on merit since 2022"
+      ],
+      "falcon_signal": "2027 election mode is ON. Every announcement is pre-election positioning. AAP MLA defections (3 to BJP) signal internal party cracks. Congress chargesheet campaign across 117 constituencies is the most organised opposition ground game since 2022.",
+      "sources": [
+        "https://www.dnpindia.in/people/bhagwant-mann-highlights-punjabs-achievements-calls-2026-a-year-of-historic-progress/623597/",
+        "https://www.nationpress.com/national/punjab-govt-vows-merit-jobs-for-youth",
+        "https://organiser.org/2026/11/03/423496/bharat/punjab-aap-crisis-deepens-as-three-mlas-join-bjp-bhagwant-mann-government-faces-growing-anger/"
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance Department",
+      "minister": "Harpal Singh Cheema",
+      "portal": "https://finance.punjab.gov.in",
+      "status": "active",
+      "current_activities": [
+        "Budget 2026-27 (last AAP budget before 2027 election) — ₹2,60,437 crore total outlay tabled Mar 8 2026",
+        "Key schemes funded: Mukh Mantri Mawan Dheeyan Satkar Yojana (₹1,000-1,500/month for women), 300-unit free electricity, Aam Aadmi Clinics, School of Eminence",
+        "Tax dues settlement scheme extended to March 31, 2027",
+        "Cheema directed Education Dept to expedite teacher union processes (Dec 2026)",
+        "Punjab's fiscal position: state debt concerns persistent — ₹3.27 lakh crore total debt estimated by analysts; Centre withholding funds over AAC branding dispute (resolved by renaming to Ayushman Arogya Kendra)"
+      ],
+      "falcon_signal": "Pre-election budget = maximum welfare announcements vs fiscal reality. The ₹1,000/month women's scheme, 300-unit free electricity, and AAC clinics are AAP's core vote-bank insurance. Watch whether Delhi central government releases Punjab's pending grants before 2027 election.",
+      "sources": [
+        "https://www.newsonair.gov.in/punjab-government-announces-%E2%82%B92-60-lakh-crore-outlay-with-focus-on-welfare-and-development/",
+        "https://kbssidhu.substack.com/p/women-welfare-and-waiting-bills-punjabs"
+      ]
+    },
+    {
+      "id": "home_police",
+      "name": "Home Department / Punjab Police",
+      "minister": "Bhagwant Singh Mann (holds Home portfolio)",
+      "dgp": "Gaurav Yadav",
+      "portal": "https://punjabpolice.gov.in",
+      "status": "active — high operational tempo",
+      "current_activities": [
+        "Dec 12 2026: SSOC Amritsar busted ISI-sponsored terror module — recovered 2 hand grenades and a drone; accused had links to Pakistan-based handlers",
+        "Nov 30 2026: Major police reshuffle — 85 SPs and DSPs transferred; over 390 cops shifted in 10 days (pre-election positioning of loyalist officers)",
+        "Anti-gangster drive: 615 raids Dec 6; 88,568 cumulative arrests since campaign began",
+        "Anti-drug drive Day 650: 97 drug smugglers arrested Dec 12; 1 kg heroin, 42,335 intoxicant pills seized on that day alone",
+        "Punjab seized 58% of India's total heroin in 2025 — highest state seizure share in country",
+        "2.33 lakh drug users referred to de-addiction/OOAT centres; 48,998 admitted to de-addiction centres since Mar 1 2025"
+      ],
+      "concerns": [
+        "Opposition alleges police reshuffle is for political control ahead of 2027 election, not governance",
+        "Murder of anti-drug activist Parvinder Singh Jhota used by Congress/SAD to challenge AAP's law-and-order narrative",
+        "Punjab Outlook commentary: 'Is Punjab becoming an undeclared police state?' — citing RTI refusals, journalist intimidation, critics arrested"
+      ],
+      "falcon_signal": "ISI terror module bust (Dec 12) is a major security signal — Pakistan-based handlers directing attacks inside Indian Punjab using drone consignments. This is the same Pakistan-Punjab nexus flagged in FALCON's geopolitical layer. The anti-gangster/drug drives are real but the police reshuffle pattern is classic pre-election political consolidation.",
+      "sources": [
+        "https://www.socialnews.xyz/2026/12/12/punjab-police-busts-isi-sponsored-terror-module-recovers-two-hand-grenades-drone/",
+        "https://www.tribuneindia.com/news/amritsar/punjab-orders-fresh-police-reshuffle-85-sps-dsps-transferred-over-390-cops-shifted-in-10-days/",
+        "https://news-usa.today/punjab-seized-58-of-indias-heroin-in-2025-two-campaigns-launched-since-march-2025/"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture and Farmers' Welfare Department",
+      "minister": "Gurmeet Singh Khudian",
+      "portal": "https://agri.punjab.gov.in",
+      "status": "active — crisis management mode",
+      "current_activities": [
+        "Kharif 2026-27 paddy procurement: target 180 lakh MT at ₹2,461/quintal MSP; over 150 lakh MT procured by Nov 2026",
+        "Stubble burning: 6,433 incidents recorded Nov 16 2026, fines ₹1.12 crore; down from 10,909 incidents in 2024",
+        "₹1,388 crore annual CRM (Crop Residue Management) plan 2026-27 submitted to Centre; ₹600 crore under CRM scheme for straw-management machines",
+        "Centre urged Punjab to implement PM Fasal Bima Yojana crop insurance — Punjab has not adopted it (AAP vs BJP-Centre political standoff)",
+        "Farmers blockade rally of CM Mann in multiple districts (Dec 2026) — SKM and other unions protesting MSP laws, farm debt, straw fine waivers"
+      ],
+      "structural_crisis": "Paddy monoculture persists — MSP procurement system makes diversification economically irrational. Groundwater depletion is agriculture's core long-term threat. Straw burning = air quality emergency every October-November but no structural solution yet.",
+      "falcon_signal": "Punjab farmers are AAP's core 2022 vote base. The active farmer agitation (blockades of CM Mann's rallies) in Dec 2026 is the clearest warning sign for AAP's 2027 prospects. If farmers do not feel the government has addressed crop insurance, MSP, and debt — AAP loses Malwa.",
+      "sources": [
+        "https://www.bighaat.com/kisan-vedika/blogs/punjab-paddy-procurement",
+        "https://vividhbharathi.com/punjab-records-6433-stubble-burning-incidents-fines-cross-rs-1-12-crore/",
+        "https://www.babushahi.com/full-news.php?id=219446"
+      ]
+    },
+    {
+      "id": "water_resources",
+      "name": "Water Resources Department / Canal Management",
+      "minister": "Barinder Kumar Goyal",
+      "portal": "https://waterresources.punjab.gov.in",
+      "status": "active — major investment push",
+      "current_activities": [
+        "₹6,700 crore invested in irrigation systems since early 2026 — 14,000 km of pipelines and channels laid",
+        "Canal water utilisation claimed: rose from ~21% in 2022 to ~80-82% in 2026 (government claim; Central Ground Water Board data cited)",
+        "Groundwater extraction fell but still 52% above sustainable level: 26.32 BCM extracted vs 17.29 BCM available (2025-26)",
+        "CGWB data: more blocks moving from 'over-exploited' to 'critical' or 'semi-critical' category — first improvement in decades",
+        "Water scarcity MoU with Israel for drip/micro-irrigation technology transfer"
+      ],
+      "structural_crisis": "Even with canal improvement, 95% of groundwater is for irrigation — paddy crop alone drains aquifers. Structural fix requires crop diversification away from paddy, which requires overcoming MSP procurement incentive structure — that is a Centre-state political fight, not just a water department problem.",
+      "falcon_signal": "Punjab's water crisis is an existential long-term threat. The government's canal improvement is real but not sufficient. Indus Waters Treaty suspension by India (affecting Pakistan's Punjab) has paradoxically added pressure — if Pakistan Punjab's agriculture collapses, it increases political pressure on Pakistan's military, which may respond with cross-border escalation. Punjab India's water crisis and Punjab Pakistan's IWT water crisis are linked.",
+      "sources": [
+        "https://www.downtoearth.org.in/water/punjabs-groundwater-crisis-52-more-groundwater-extraction-than-annual-availability-canals-being-sought-as-a-solution",
+        "https://www.oneindia.com/india/punjab-groundwater-management-canal-water-use-improvement-012-8192225.html",
+        "https://indianmasterminds.com/news/punjab-groundwater-levels-rise-2026-229618/"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health and Family Welfare Department",
+      "minister": "Balbir Singh",
+      "portal": "https://health.punjab.gov.in",
+      "status": "active",
+      "current_activities": [
+        "881 Aam Aadmi Clinics (now rebranded Ayushman Arogya Kendra after Centre-Punjab branding dispute) operational — 80 types of medicines and 38 diagnostic tests free",
+        "New scheme (Nov 2026): health insurance up to ₹10 lakh with cashless treatment for residents with Aadhaar + voter ID",
+        "Drug de-addiction: beds increased from 2,000 to 5,000; 200 psychologists recruited; 48,998 admissions since Mar 2025; 11,000+ NDPS Section 64A immunities granted",
+        "Punjab Health Department partnered with Narcotics Anonymous (Jan 2025) for community-based recovery support",
+        "14,000+ people admitted to government de-addiction centres in 2026 alone (164% year-on-year rise)"
+      ],
+      "flagship_scheme": "Aam Aadmi Clinic / Ayushman Arogya Kendra — free primary healthcare in mohalla-level clinics; original target was 16,000 clinics but only ~881 operational; long way from target",
+      "falcon_signal": "Drug crisis is Punjab's most acute health emergency. The 164% rise in de-addiction admissions reflects genuine demand but also shows the depth of the problem. AAP's health brand rests almost entirely on AAC clinics — the Centre's refusal to fund them until the AAP branding was removed was a political attack on Punjab's most visible welfare scheme.",
+      "sources": [
+        "https://www.thenorthnews.in/over-14000-people-admitted-to-punjab-de-addiction-centres-in-2026/",
+        "https://www.dnpindia.in/states/punjab/admissions-at-punjab-govt-de-addiction-centres-rise-164-percent-in-one-year/613960/",
+        "https://www.tribuneindia.com/news/punjab/anti-drug-drive-in-punjab-2-33-lakh-referred-to-de-addiction-ooat-centres/"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "School Education Department",
+      "minister": "Harjot Singh Bains",
+      "portal": "https://educationrecruitmentboard.com / ssapunjab.org",
+      "status": "active",
+      "current_activities": [
+        "Punjab Lecturer Cadre Recruitment 2026: 1,013 vacancies (829 fresh + 184 backlog) — notification Jun 18 2026; applications closed Aug 2026; Scheduled Castes Commission directed department to halt process over reservation roster disputes",
+        "ETT (Elementary Training Teacher): ~4,000 vacancies expected; official notification not yet released as of Dec 2026",
+        "School of Eminence: 117 schools upgraded with smart classes, sports infrastructure; ~36 lakh students enrolled in government schools",
+        "CM-level 'Super 100' scheme for Class 12 meritorious students from government schools — entry to IIT/NIT coaching",
+        "Finance Minister Cheema directed Education Dept to expedite pending teachers' union matters (Dec 2026)"
+      ],
+      "concerns": [
+        "Lecturer recruitment stalled by SC Commission reservation dispute — leaves 1,013 posts unfilled",
+        "ETT recruitment notification still awaited — 4,000 posts",
+        "Opposition alleges teacher regularisation promises from 2022 election still not fully honoured"
+      ],
+      "falcon_signal": "Education is AAP's biggest political brand after Delhi schools narrative. Any failure on teacher recruitment or school quality will be heavily weaponised by Congress and SAD. The reservation dispute in lecturer recruitment is a potential legal/political flashpoint.",
+      "sources": [
+        "https://www.adda247.com/teaching-jobs-exam/punjab-lecturer-cadre-recruitment-2026/",
+        "https://result91.com/article/punjab-ett-teacher-recruitment-2026-notification-for-4000-vacancies-expected-soon"
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Power Department / PSPCL",
+      "minister": "Harbhajan Singh ETO",
+      "portal": "https://pspcl.in",
+      "status": "active — subsidy strain",
+      "current_activities": [
+        "300-unit free electricity per month for all domestic consumers continues FY 2026-27",
+        "PSERC tariff order 2026-27: domestic rate above 300 units = ₹7.05/unit (down from ₹7.75); electricity rates cut for FY 2026-27",
+        "Cliff effect: consuming 1 unit over 300 wipes out entire subsidy — full month billed at ₹7.05/unit",
+        "PSPCL financial stress: subsidy burden estimated at ₹7,000-9,000 crore annually; Centre-Punjab standoff on payment"
+      ],
+      "structural_issue": "Free electricity is Punjab's most expensive welfare promise. PSPCL is in perpetual financial stress. Agricultural tubewells are subsidised separately — the combination makes Punjab's power sector one of India's most fiscally strained utilities.",
+      "falcon_signal": "If AAP reduces the free electricity scheme (even slightly) before 2027 election, it will be used as a U-turn charge. If it continues, PSPCL debt deepens. The cliff-effect at 300 units creates a perverse incentive — households consume exactly 300 units or dramatically below, distorting energy market.",
+      "sources": [
+        "https://theshillongtimes.com/2026/10/30/zero-bill-or-full-bill-the-one-rule-that-decides-your-pspcl-electricity-cost/",
+        "https://dailypioneer.com/news/how-punjabs-300-unit-free-electricity-scheme-actually-works"
+      ]
+    },
+    {
+      "id": "industries",
+      "name": "Industries and Commerce Department",
+      "minister": "Tarunpreet Singh Sond",
+      "portal": "https://investpunjab.gov.in",
+      "status": "active — investment push mode",
+      "current_activities": [
+        "Industrial and Business Development Policy 2026 launched Mar 2026 — target ₹75,000 crore investment; first-ever capital subsidy; incentives up to 100% of Fixed Capital Investment",
+        "Employment Generation Subsidy now accessible from ₹25 crore investment / 50 workers (down from higher threshold)",
+        "Progressive Punjab Investors' Summit 2026 held Mar 13-15 at ISB Mohali",
+        "Pre-summit investor roadshows: Hyderabad and other cities",
+        "Target sectors: textiles, engineering, auto components, EVs, IT, data centres, agro-processing (dairy, grain, cold storage)",
+        "₹1.92 lakh crore in investment proposals claimed (actual disbursed/on-ground amount contested by opposition and analysts)"
+      ],
+      "concerns": [
+        "Tribune India: 'incentives in new industrial policy fail to enthuse bizmen' — industry bodies say power, raw material and logistics costs remain higher than Maharashtra, Karnataka",
+        "Congress chargesheet alleges Mann government's policies have put off investors",
+        "NRI affairs minister Sanjeev Arora arrested May 2026 (money laundering) — portfolio transferred to Ravjot Singh"
+      ],
+      "falcon_signal": "Punjab's industrial base is traditional (Ludhiana cycles/hosiery, Jalandhar sports goods, Amritsar textiles) — not tech/EV ready. The ₹75,000 crore target is aspirational; actual new greenfield investment is modest. EV and data centre incentives are forward-looking but need 5-10 years to materialise. 2027 election reality: industry policy yields visible jobs only in next term.",
+      "sources": [
+        "https://www.indiatvnews.com/news/india/will-make-punjab-no-1-investment-destination-cm-bhagwant-mann-unveils-industrial-and-business-development-policy-2026-2026-03-07-1032981",
+        "https://www.oneindia.com/india/punjab-industrial-policy-2026-incentives-textiles-engineering-evs-012-8266615.html"
+      ]
+    },
+    {
+      "id": "revenue",
+      "name": "Revenue, Rehabilitation and Disaster Management Department",
+      "minister": "Bram Shankar Jimpa",
+      "portal": "https://jamabandi.punjab.gov.in / https://easyjamabandi.punjab.gov.in",
+      "status": "active",
+      "current_activities": [
+        "Land records 99% digitised — revenue villages covered under DILRMP",
+        "Main portal: jamabandi.punjab.gov.in — search by owner name, khewat, khatauni, khasra number",
+        "EasyJamabandi portal (easyjamabandi.punjab.gov.in) launched Jun 2025 — simplified citizen interface",
+        "467 revenue courts active; 1.70 lakh cases registered on the Revenue Courts portal",
+        "Mutation process digital — pherd (certified copy) delivery through portal"
+      ],
+      "pending_issues": [
+        "Shamlat deh (common village land) encroachment cases unresolved in many villages",
+        "Urban land conversion disputes active — especially Mohali/Chandigarh periphery",
+        "DILRMP: satellite imagery land survey in some districts still pending"
+      ],
+      "falcon_signal": "Land records digitisation is FALCON Engine 1's historical layer complement — same land that was divided in 1947 is now mapped digitally. Watch for: revenue court backlog, panchayat land disputes, and urban encroachment cases which often have political backing.",
+      "sources": [
+        "https://housepartner.in/punjab-land-record-jamabandi/",
+        "https://cdnbbsr.s3waas.gov.in/s3d69116f8b0140cdeb1f99a4d5096ffe4/uploads/2024/10/20241004479077465.pdf"
+      ]
+    },
+    {
+      "id": "social_security",
+      "name": "Social Security and Women & Child Development Department",
+      "minister": "Dr. Baljit Kaur",
+      "portal": "https://sswcd.punjab.gov.in",
+      "status": "active — flagship scheme launched 2026",
+      "current_activities": [
+        "Mukh Mantri Mawan Dheeyan Satkar Yojana (Apr 2, 2026 gazette notification): ₹1,000/month for general women; ₹1,500/month for SC women — DBT to Aadhaar-linked account; estimated 97% of adult women eligible",
+        "Widowed and Destitute Women Pension Scheme: 6.91 lakh beneficiaries; ₹305 crore released in 2026",
+        "Old Age Pension, Divyang Pension — existing schemes continue",
+        "ICDS (Integrated Child Development Services) — anganwadi network"
+      ],
+      "falcon_signal": "The ₹1,000/month women's scheme is AAP's big pre-election welfare announcement for 2027 — mirroring the AAP Delhi model. With 97% of women eligible, this is a universal basic income in everything but name. Watch for: payment irregularities, Aadhaar-linkage exclusions of marginalised women, and whether funding is sustainable in Punjab's fiscal condition.",
+      "sources": [
+        "https://www.impriindia.com/insights/policy-update/mukh-mantri-mawan-dheeyan-satkar-yojana/",
+        "http://www.rozanaspokesman.com/news/punjab/200626/punjab-government-extends-major-support-to-widowed-and-destitute-women.html",
+        "https://www.govtschemes.in/sites/default/files/2026-04/Punjab%20Mukh%20Mantri%20Mawan%20Dheeyan%20Satkar%20Yojana.pdf"
+      ]
+    },
+    {
+      "id": "rural_development",
+      "name": "Rural Development and Panchayats Department",
+      "portal": "https://www.pbrdp.gov.in",
+      "status": "active",
+      "current_activities": [
+        "MGNREGA works: village development, individual-benefit works, biogas plant construction across Punjab panchayats",
+        "Cluster Facilitation Project: MGNREGA CFP recruitment active",
+        "Panchayat elections: Punjab panchayat elections 2024 results being implemented — new sarpanches/panches in office",
+        "Jal Jeevan Mission: rural drinking water connections — Punjab claims near-100% household tap connections"
+      ],
+      "concerns": [
+        "MGNREGA fund diversion by some sarpanches flagged by Tribune historically — vigilance mechanisms needed",
+        "Panchayat funds allocation disputes between state and gram panchayats",
+        "Shamlat deh (common land) encroachment by politically connected parties"
+      ],
+      "falcon_signal": "Rural panchayats are the front-line of AAP vs SAD/Congress political competition. Sarpanch loyalties matter enormously in 2027. MGNREGA work quality is the most visible metric rural voters judge — if roads, drains and community works are delivered, AAP survives in villages.",
+      "sources": [
+        "https://www.pbrdp.gov.in/home",
+        "https://x.com/punjab_rural/status/1905181221597880450"
+      ]
+    },
+    {
+      "id": "nri_affairs",
+      "name": "NRI Affairs Department",
+      "minister": "Ravjot Singh (earlier Sanjeev Arora — arrested May 2026 for money laundering)",
+      "portal": "https://nri.punjab.gov.in",
+      "status": "active — credibility dented",
+      "current_activities": [
+        "NRI portal with 27 online services launched — property, pension, legal certificate services; thousands of registrations in first month",
+        "NRI Milni 2026: diaspora summit for business-education-agriculture-health-tech partnerships",
+        "NRI Milni Bathinda (Aug 26 2026): diaspora property disputes, family cases, extortion complaints heard by senior officials",
+        "British MP raised NRI property disputes and extortion with CM Mann (Aug 12 2026)",
+        "North American Punjabi Association requested dedicated Diaspora Department creation"
+      ],
+      "concerns": [
+        "Sanjeev Arora (original NRI Minister) arrested May 2026 in money laundering case — in judicial custody",
+        "NRI property encroachment is Punjab's biggest diaspora grievance — politically connected land mafias operate with impunity in many districts",
+        "Canada-India diplomatic row affected NRI confidence in Punjab investments"
+      ],
+      "falcon_signal": "NRI remittances to Doaba sustain entire household economies in Hoshiarpur, Nawanshahr, Kapurthala, Jalandhar districts. If the minister himself is arrested for money laundering, it confirms diaspora fears about Punjab's governance. Watch: will any new diaspora investment policy emerge before 2027 election?",
+      "sources": [
+        "https://www.rozanaspokesman.com/news/punjab/030226/punjabs-digital-diaspora-bridge-how-the-mann-administration-is-emp.html",
+        "https://pravasisamwad.com/punjab-to-hold-nri-milni-in-bathinda-on-august-26-to-address-diaspora-grievances/",
+        "https://en.wikipedia.org/wiki/Sanjeev_Arora_(politician)"
+      ]
+    },
+    {
+      "id": "employment",
+      "name": "Employment Generation and Training Department",
+      "portal": "https://pgrkam.com",
+      "status": "active",
+      "current_activities": [
+        "Ghar Ghar Rozgar Yojana: online portal pgrkam.com for job-seekers and employers; district-level job fairs",
+        "36,000+ government jobs given on merit since 2022 (CMO claim)",
+        "Skill training programmes under Himmat Punjab scheme",
+        "Berojgari Bhatta (unemployment allowance) — advertised but independent verification of payments pending"
+      ],
+      "falcon_signal": "Youth unemployment is Punjab's demographic time bomb. 36,000 government jobs is a drop in the ocean for a state with 3 crore+ population and 1.3 million youth entering employment age annually. Emigration to Canada/UK/Australia remains the preferred 'employment strategy' — the brain/labour drain that empties Punjab's villages.",
+      "sources": [
+        "https://schemesinindia.in/schemes/punjab/ghar-ghar-rozgar-punjab",
+        "https://www.nationpress.com/national/punjab-govt-vows-merit-jobs-for-youth"
+      ]
+    }
+  ],
+  "cross_cutting_issues_dec2026": {
+    "2027_election_preparation": "Every department's Dec 2026 activity is filtered through the 2027 election lens. Schemes are pre-election welfare; reshuffles are political officer placement; press releases are voter messaging.",
+    "centre_state_conflict": "Centre vs Punjab on: (1) AAC clinic branding funds withheld until renamed; (2) crop insurance — Centre wants PMFBY, Punjab refuses; (3) pending central grants; (4) Chandigarh status; (5) Punjab river waters. India's federal tension is most acute in Punjab.",
+    "aap_internal_crisis": "3 MLAs defected to BJP by Nov 2026. Congress chargesheet campaign across 117 constituencies. NRI Minister arrested. Farmer agitation active. Anti-sacrilege act deadlock with Akal Takht. AAP Punjab is under simultaneous pressure from every direction.",
+    "drug_security_nexus": "Punjab Police's Dec 12 ISI terror module bust + drone interception + grenade recovery = Pakistan-based handlers actively directing criminal/terror operations inside Indian Punjab. The drug-gangster-terror nexus is real and externally sponsored. 58% of India's heroin seized in Punjab in 2025.",
+    "water_agriculture_link": "Groundwater crisis + paddy monoculture + IWT suspension (cutting Pakistan Punjab's water) = both sides of the border in a slow-motion water emergency. Indian Punjab is 52% over-extracting. This is the existential 20-year threat, not any single election."
+  },
+  "summary_dec2026": {
+    "one_line": "Punjab's AAP government is governing with one eye on 2027 elections — maximum welfare announcements, anti-drug/gangster enforcement drives, and investment policy launches — while facing MLA defections, farmer agitation, Akal Takht deadlock, NRI minister arrest, Centre-state funding conflicts, and an existential groundwater crisis.",
+    "most_urgent_governance_signal": "ISI terror module + drone/grenades busted Dec 12 — Pakistan-based handlers directing attacks inside Punjab. This intersects with the geopolitical bloc realignment in FALCON Engine 3.",
+    "most_urgent_welfare_signal": "Farmer agitation Dec 2026 — if AAP cannot deliver on MSP, crop insurance, and debt waiver before 2027, it loses the Jat Sikh rural base that brought it to power."
+  }
+}
