@@ -267,6 +267,7 @@ const SOURCES = [
   { id:'weekly_intel', group:'Intelligence',label:'Weekly Intel Digest',     file:'public/data/weekly_intel.json',                      src:'FALCON Analyst',  type:'custom-weekly-intel' },
   { id:'sikh_orgs',      group:'Civilisation',  label:'Sikh Orgs Global',        file:'public/data/sikh_orgs_global.json',                   src:'FALCON Engine 5', type:'custom-sikh-orgs' },
   { id:'punjab_govt',    group:'Administration',label:'Punjab Govt Departments',  file:'public/data/punjab_govt_departments.json',            src:'FALCON Engine 3', type:'custom-punjab-govt' },
+  { id:'punjab_opendata',group:'Administration',label:'Punjab Open Data Catalogue',file:'public/data/punjab_open_data_catalogue.json',           src:'punjab.data.gov.in', type:'custom-punjab-opendata' },
 ];
 
 const GROUP_COLORS = {
@@ -719,6 +720,32 @@ function parseSource(src, raw) {
     if (s.most_urgent_governance_signal) add('Dec 2026 Summary', 'Governance signal', s.most_urgent_governance_signal);
     if (s.most_urgent_welfare_signal) add('Dec 2026 Summary', 'Welfare signal', s.most_urgent_welfare_signal);
     return { rows, generated: raw.meta?.updated || '' };
+  }
+
+  if (type === 'custom-punjab-opendata') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    const m = raw.meta || {};
+    add('Portal', 'Source', m.source || '');
+    add('Portal', 'Total catalogs', m.total_catalogs || '');
+    add('Portal', 'Sectors', m.sectors_count || '');
+    add('Portal', 'Crawled', m.crawled || '');
+    add('Portal', 'Note', m.note || '');
+    const sum = raw.summary || {};
+    if (sum.largest_sector) add('Summary', 'Largest sector', sum.largest_sector);
+    if (sum.data_currency) add('Summary', 'Data currency', sum.data_currency);
+    for (const g of (sum.key_gaps_for_falcon || [])) add('Key Gaps for FALCON', '—', g);
+    for (const b of (sum.best_datasets_for_falcon || [])) add('Best Datasets for FALCON', '→', b);
+    for (const s of (raw.sectors || [])) {
+      add('Sectors', s.sector, `${s.count} catalogs`);
+    }
+    for (const d of (raw.most_recently_updated || [])) {
+      add('Recently Updated', d.title, `${d.sector} | ${d.updated}`);
+    }
+    for (const d of (raw.falcon_relevant_datasets || [])) {
+      add('FALCON Relevant', d.title, `${d.sector} | ${d.updated} | ${d.falcon_use}`);
+    }
+    return { rows, generated: m.crawled || '' };
   }
 
   if (type === 'custom-sikh-orgs') {
