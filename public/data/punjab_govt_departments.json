@@ -1,7 +1,10 @@
 {
   "meta": {
     "source": "FALCON Engine 3 — Punjab Administration Monitor",
-    "description": "Live status of all Punjab (India) government departments — portals, current activities, schemes, crises and FALCON signals. Dec 2026 snapshot. Covers CM/Finance/Home/Revenue/Agriculture/Health/Education/Power/Industry/Social Security/Rural Dev/NRI/Police.",
+    "description": "Live portal data and current activities for Punjab (India) government departments — scrape from official portals Dec 12 2026. Covers CM/Finance/Home/Revenue/Agriculture/Health/Education/Power/Industry/Social Security/Rural Dev/NRI/Police/Excise/Medical Education/Employment. Official list: 53 departments at punjab.gov.in/government/departments/",
+    "official_dept_count": 53,
+    "departments_with_portal_data": 16,
+    "official_list_url": "https://punjab.gov.in/government/departments/",
     "updated": "2026-12-12",
     "update_frequency": "monthly",
     "analyst_note": "Sources: Tribune India, PTC News, Punjab News Express, Rozana Spokesman, kbssidhu Substack, IMPRI Policy Tracker, DNP India, Downtoearth, Social News XYZ, NationPress, IndiaTV News. Claims from CMO press releases are government-sourced and should be independently verified."
@@ -318,6 +321,39 @@
         "https://pravasisamwad.com/punjab-to-hold-nri-milni-in-bathinda-on-august-26-to-address-diaspora-grievances/",
         "https://en.wikipedia.org/wiki/Sanjeev_Arora_(politician)"
       ]
+    },
+    {
+      "id": "excise_taxation",
+      "name": "Excise and Taxation Department",
+      "address": "Excise and Taxation Bhawan, Sector 69, SAS Nagar (Mohali), Punjab 140308",
+      "portal": "https://excise.punjab.gov.in",
+      "helpline": "9875961127",
+      "status": "active — revenue enforcement",
+      "current_activities": [
+        "What's Current (Dec 10, 2026): Label objection notices for 5 new liquor products — Rakka Botanical Liquor, Icarus The Rise Gin, Icarus The Fall Gin, Horn Ok Please Indian, Jordy's Bar Royal Prestige",
+        "e-Abkari portal v2.1 operational (launched 01.04.2024) — 3,53,82,357 e-transactions to date; 7,729 licensees; 26,867 registered users; 18,13,115 permits/passes issued",
+        "Preventive raids: 2023 baseline — Hoshiarpur raid recovered 12,700 litre lahan, 2 furnace boilers from mand area Abdulapur",
+        "Helpline/Complaint Number 98759-61126 operational for excise crime complaints"
+      ],
+      "falcon_signal": "Excise revenue is Punjab's major own-tax resource. Label objection activity (new liquor brands entering Punjab market) reflects the state's political economy — Punjab is 2nd-highest liquor consuming state per capita in India. Revenue from liquor is used to fund welfare schemes. AAP's moral conflict: publicly anti-drug/liquor while financially dependent on excise revenue.",
+      "sources": ["https://excise.punjab.gov.in/Portal_New_Default.aspx"]
+    },
+    {
+      "id": "medical_education",
+      "name": "Department of Medical Education and Research",
+      "portal": "https://punjabmedicaleducation.org",
+      "status": "active — recruitment drive",
+      "infrastructure": "3 Govt Medical Colleges, 2 Govt Dental Colleges, 1 Govt Ayurvedic College, 2 Nursing Colleges; 10 private medical + 16 dental + 12 ayurvedic + 4 homeopathic + 9 physiotherapy colleges under NOC supervision",
+      "current_activities": [
+        "Contractual recruitment: 66 Staff Nurses for Critical Care Block at Govt Rajindra Hospital Patiala (GMC Patiala) — advertisement 4ME2-2026/10518 dated 03.09.2026; interview scheduled; ineligible candidates notice issued",
+        "Final Seniority List of Staff Nurses released 30.10.2026",
+        "Operation Theatre Assistants provisional seniority list released (status as of 31.10.2026)",
+        "Direct Quota posts of Assistant Professors for Hospital Administration at GMC Amritsar and GMC Patiala — applications invited",
+        "Tutors at Govt Nursing College Patiala and Amritsar — promotion-based vacancy filling advertised",
+        "VC (Vice Chancellor) post deadline extended to 30.06.2026 (Baba Farid University of Health Sciences, Faridkot)"
+      ],
+      "falcon_signal": "Punjab's medical education system serves as a healthcare workforce pipeline. GMC Patiala and GMC Amritsar are the state's two premier government medical institutions — their staffing levels directly determine healthcare access for rural Punjab. Critical Care Block at GMC Patiala (new block) is the most significant infrastructure addition in 2026.",
+      "sources": ["https://punjabmedicaleducation.org"]
     },
     {
       "id": "employment",
