@@ -268,6 +268,7 @@ const SOURCES = [
   { id:'sikh_orgs',      group:'Civilisation',  label:'Sikh Orgs Global',        file:'public/data/sikh_orgs_global.json',                   src:'FALCON Engine 5', type:'custom-sikh-orgs' },
   { id:'punjab_govt',    group:'Administration',label:'Punjab Govt Departments',  file:'public/data/punjab_govt_departments.json',            src:'FALCON Engine 3', type:'custom-punjab-govt' },
   { id:'punjab_opendata',group:'Administration',label:'Punjab Open Data Catalogue',file:'public/data/punjab_open_data_catalogue.json',           src:'punjab.data.gov.in', type:'custom-punjab-opendata' },
+  { id:'punjab_urban',  group:'Administration',label:'Punjab Urban Development (PUDA 7 Authorities)',file:'public/data/punjab_urban_development.json', src:'puda.gov.in',        type:'custom-puda' },
 ];
 
 const GROUP_COLORS = {
@@ -745,6 +746,38 @@ function parseSource(src, raw) {
     for (const d of (raw.falcon_relevant_datasets || [])) {
       add('FALCON Relevant', d.title, `${d.sector} | ${d.updated} | ${d.falcon_use}`);
     }
+    return { rows, generated: m.crawled || '' };
+  }
+
+  if (type === 'custom-puda') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    const m = raw.meta || {};
+    add('Portal', 'Source', m.source_full || m.source || '');
+    add('Portal', 'Crawled', m.crawled || '');
+    add('Portal', 'API backend', m.api_backend || '');
+    add('Portal', 'Access note', m.note || '');
+    for (const a of (raw.authorities || [])) {
+      add(`Authority: ${a.name}`, 'Full name', a.full_name);
+      add(`Authority: ${a.name}`, 'Jurisdiction', a.jurisdiction);
+      add(`Authority: ${a.name}`, 'Address', a.address);
+      add(`Authority: ${a.name}`, 'Phone', a.phone);
+      add(`Authority: ${a.name}`, 'Email', a.email || '—');
+      add(`Authority: ${a.name}`, 'FALCON relevance', a.falcon_relevance);
+    }
+    const stats = raw.live_application_stats || {};
+    if (stats.total_received) {
+      add('Live Stats', 'Total applications received (since May 2021)', stats.total_received);
+      add('Live Stats', 'Total disposed', stats.total_disposed);
+      add('Live Stats', 'Under process', stats.under_process);
+      add('Live Stats', 'Pending with applicant', stats.pending_with_applicant);
+    }
+    for (const n of (raw.active_notices_dec2026 || [])) add('Active Notices (Dec 2026)', 'Notice', n);
+    for (const s of (raw.citizen_services || [])) add('Citizen Services', 'Service', s);
+    for (const r of (raw.rules_and_acts_sections || [])) add('Rules & Acts Sections', 'Category', r);
+    const fi = raw.falcon_integration || {};
+    if (fi.engine) add('FALCON Integration', 'Engine', fi.engine);
+    for (const l of (fi.data_layers || [])) add('FALCON Integration', 'Data layer', l);
     return { rows, generated: m.crawled || '' };
   }
 

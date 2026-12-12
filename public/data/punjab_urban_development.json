@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "source": "puda.gov.in",
+    "source_full": "Punjab Urban Planning & Development Authority",
+    "crawled": "2026-12-12",
+    "api_backend": "https://puda.gov.in/puda-Gateway/api/",
+    "portal_type": "React SPA with REST gateway (CORS-restricted)",
+    "note": "Direct API calls blocked by CORS; data extracted via app UI and JS bundle analysis"
+  },
+  "authorities": [
+    {
+      "org_id": 2,
+      "set_org_id_url": "https://www.puda.gov.in/set-org-id/2",
+      "name": "PUDA",
+      "full_name": "Punjab Urban Planning & Development Authority",
+      "jurisdiction": "State-level authority — Mohali HQ",
+      "address": "Puda Bhawan Sector-62, S.A.S. Nagar Mohali, Punjab-160062",
+      "phone": "18001800062, +91-172-2215202",
+      "email": "helpdesk@puda.gov.in",
+      "falcon_relevance": "Master regulator — sets rules for all 6 regional bodies"
+    },
+    {
+      "org_id": 3,
+      "set_org_id_url": "https://www.puda.gov.in/set-org-id/3",
+      "name": "GMADA",
+      "full_name": "Greater Mohali Area Development Authority",
+      "jurisdiction": "Greater Mohali / SAS Nagar / Kharar / Derabassi / Dera Bassi corridor",
+      "address": "PUDA Bhawan Sector-62, S.A.S. Nagar Mohali, Punjab-160062",
+      "phone": "18001800062, +91-172-5027180",
+      "email": "helpdesk@gmada.gov.in",
+      "falcon_relevance": "Fastest growing urban corridor — IT city, Chandigarh expansion, land price signals"
+    },
+    {
+      "org_id": 1,
+      "set_org_id_url": "https://www.puda.gov.in/set-org-id/1",
+      "name": "GLADA",
+      "full_name": "Greater Ludhiana Area Development Authority",
+      "jurisdiction": "Ludhiana metropolitan area",
+      "address": "Glada Complex, Near Rajguru Nagar, Ferozepur Road Ludhiana-141001",
+      "phone": "18001800062, 0161-2457469, 2460924, 2460804",
+      "email": "glada.ldh@punjab.gov.in",
+      "falcon_relevance": "Punjab's industrial capital — textile, hosiery, manufacturing land use signals"
+    },
+    {
+      "org_id": 4,
+      "set_org_id_url": "https://www.puda.gov.in/set-org-id/4",
+      "name": "BDA",
+      "full_name": "Bathinda Development Authority",
+      "jurisdiction": "Bathinda district",
+      "address": "PUDA/BDA Complex, Bhagu Road, Phase 1, Model Town, Bathinda-151001",
+      "phone": "18001800062, 0164-2212632, 0164-5050157",
+      "email": "ca.bdabti@punjab.gov.in, bdaoffice@puda.gov.in",
+      "falcon_relevance": "Malwa heartland — farm-to-urban migration pressure, petrochem corridor"
+    },
+    {
+      "org_id": 5,
+      "set_org_id_url": "https://www.puda.gov.in/set-org-id/5",
+      "name": "JDA",
+      "full_name": "Jalandhar Development Authority",
+      "jurisdiction": "Jalandhar district",
+      "address": "SCO 41, PUDA complex Opp. DAC Complex, Ladowali Road, Jalandhar, Punjab",
+      "phone": "18001800062, 0181-5040742 (CA), 5040732 (Addl.CA), 5040752 (EO)",
+      "email": null,
+      "falcon_relevance": "Doaba hub — NRI remittance corridor, sports industry, migration origin point"
+    },
+    {
+      "org_id": 6,
+      "set_org_id_url": "https://www.puda.gov.in/set-org-id/6",
+      "name": "ADA",
+      "full_name": "Amritsar Development Authority",
+      "jurisdiction": "Amritsar district",
+      "address": "PUDA/ADA Bhawan, Shri Guru Ram Das Urban Estate, Amritsar",
+      "phone": "18001800062, 0183-2508989, 2501339, 2503276",
+      "email": null,
+      "falcon_relevance": "Spiritual capital — Harmandir Sahib heritage zone, border corridor, tourism economy"
+    },
+    {
+      "org_id": 7,
+      "set_org_id_url": "https://www.puda.gov.in/set-org-id/7",
+      "name": "PDA",
+      "full_name": "Patiala Urban Planning & Development Authority",
+      "jurisdiction": "Patiala district",
+      "address": "PUDA Complex, Urban Estate, Phase II, Patiala",
+      "phone": "18001800062, 0175-5020555",
+      "email": "pdaoffice@puda.gov.in",
+      "falcon_relevance": "Historic Patiala state capital — PUNSUP HQ, PSPCL zone, Rajpura industrial belt"
+    }
+  ],
+  "api_structure": {
+    "base_url": "https://puda.gov.in/puda-Gateway/api/",
+    "auth": "none (public endpoints)",
+    "method": "POST",
+    "content_type": "application/json",
+    "request_body_schema": {
+      "OrgId": "integer (see authorities[].org_id)",
+      "ApiParams": {
+        "SearchText": "string",
+        "CurrentPageNumber": "integer (0-based)",
+        "PageSize": "integer",
+        "SortOrder": "string",
+        "FilterParams": "object"
+      }
+    },
+    "endpoints": [
+      { "path": "NewSchemes", "description": "New housing/urban schemes launched by authority" },
+      { "path": "Tenders", "description": "Active tender notices" },
+      { "path": "Notices", "description": "Notices and advertisements" },
+      { "path": "MasterPlanList", "description": "Master plan documents" },
+      { "path": "MasterPlanForCitizenPortal", "description": "Citizen-facing master plan viewer" },
+      { "path": "OrganisationList", "description": "All org metadata" }
+    ],
+    "access_note": "CORS blocks direct browser fetch from external origin; app calls internally. For programmatic access use server-side script (no Origin header restriction from server side)."
+  },
+  "citizen_services": [
+    "Change of Ownership",
+    "Change of Ownership (Death Case — Unregistered Will)",
+    "Change of Ownership (Death Case — All Legal Heirs)",
+    "Change of Ownership (Death Case — Registered Will)",
+    "Issuance of Conveyance Deed",
+    "Issue of No Due Certificate",
+    "Issue of Re-allotment Letter",
+    "Permission for Sale/Gift/Transfer",
+    "Permission to Mortgage",
+    "Permitting Professional Consultancy Services",
+    "Transfer of Letter of Intent",
+    "Transfer Permission (Before CD)",
+    "Demarcation of Plot",
+    "Issue of Completion Certificate / Occupation Certificate",
+    "Issue of Damp Proof Course (DPC) Certificate",
+    "Sanction of Building Plans — Under Self Certification Scheme",
+    "Certificate of Registration as Estate Agent",
+    "Certificate of Registration as Promoter",
+    "Regularisation of Water Connection",
+    "Sanction of Sewerage Connection",
+    "Sanction of Water Supply"
+  ],
+  "rules_and_acts_sections": [
+    "Acts", "Rules", "Change of Land Use", "Colonies",
+    "Delegation of Powers", "EWS", "MEGA", "Miscellaneous",
+    "Petrol Pump", "Policies", "Charges", "Schedule Roads",
+    "Towers", "Un-authorised Colonies", "Rice Sheller & Brick Kiln"
+  ],
+  "live_application_stats": {
+    "as_of": "2026-12-12",
+    "source_note": "Portal counter since 1 May 2021 — all 7 authorities combined",
+    "total_received": 177810,
+    "total_disposed": 168407,
+    "under_process": 2567,
+    "received_today": 6,
+    "disposed_today": 2,
+    "pending_with_applicant": 6836
+  },
+  "active_notices_dec2026": [
+    "Citizen Survey (NEW)",
+    "Final Seniority List of Junior Engineers (Building) (NEW)",
+    "Recast Seniority List of Section Officers (Serial No. 29-47) (NEW)",
+    "Video Tutorial 1 for PreDCR — Online Building Plan"
+  ],
+  "falcon_integration": {
+    "engine": "Engine 2 — Present Monitoring / Engine 4 — Prediction",
+    "data_layers": [
+      "Urban expansion zones per authority — land use change tracking",
+      "New scheme launches — housing supply signal for each city",
+      "Tender notices — infrastructure investment signal",
+      "Application volume — economic activity proxy (177k+ cases)",
+      "Master plans — future land use / development corridor mapping"
+    ],
+    "programmatic_access": {
+      "method": "Server-side Python script (no CORS restriction)",
+      "script_note": "POST to puda.gov.in/puda-Gateway/api/NewSchemes with OrgId 1-7",
+      "frequency": "Weekly — schemes and tenders change slowly",
+      "falcon_script": "scripts/fetch_puda.py (to be created)"
+    }
+  }
+}
