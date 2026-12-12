@@ -6,18 +6,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.714,
-          30.4225
+          76.5196,
+          31.0256
         ]
       },
       "properties": {
-        "icao24": "801536",
-        "callsign": "IGO681",
+        "icao24": "80196f",
+        "callsign": "IGO6467",
         "country": "India",
-        "altitude_ft": 13950,
-        "speed_kts": 273,
-        "heading": 184,
-        "date": "2026-12-11T15:45:05.765264Z",
+        "altitude_ft": 29500,
+        "speed_kts": 519,
+        "heading": 148,
+        "date": "2026-12-12T15:11:08.589043Z",
         "source": "OpenSky Network"
       }
     },
@@ -26,18 +26,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.1346,
-          30.5905
+          74.6276,
+          31.5326
         ]
       },
       "properties": {
-        "icao24": "7609ad",
-        "callsign": "ABQ416",
+        "icao24": "760a21",
+        "callsign": "FJL586",
         "country": "Pakistan",
-        "altitude_ft": 38025,
+        "altitude_ft": 19450,
+        "speed_kts": 77,
+        "heading": 126,
+        "date": "2026-12-12T15:11:08.589043Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9201,
+          32.0551
+        ]
+      },
+      "properties": {
+        "icao24": "80155a",
+        "callsign": "IGO49DY",
+        "country": "India",
+        "altitude_ft": 37025,
         "speed_kts": 58,
-        "heading": 196,
-        "date": "2026-12-11T15:45:05.765264Z",
+        "heading": 228,
+        "date": "2026-12-12T15:11:08.589043Z",
         "source": "OpenSky Network"
       }
     },
@@ -46,38 +66,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.3518,
-          29.626
+          74.6284,
+          31.5323
         ]
       },
       "properties": {
-        "icao24": "491d83",
-        "callsign": "NJE484R",
-        "country": "Portugal",
-        "altitude_ft": 43000,
-        "speed_kts": 438,
-        "heading": 352,
-        "date": "2026-12-11T15:45:05.765264Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          75.4113,
-          29.9991
-        ]
-      },
-      "properties": {
-        "icao24": "750572",
-        "callsign": "MXD751",
-        "country": "Malaysia",
-        "altitude_ft": 38000,
-        "speed_kts": 416,
-        "heading": 345,
-        "date": "2026-12-11T15:45:05.765264Z",
+        "icao24": "78114b",
+        "callsign": "CSN6038",
+        "country": "China",
+        "altitude_ft": 7850,
+        "speed_kts": 77,
+        "heading": 119,
+        "date": "2026-12-12T15:11:08.589043Z",
         "source": "OpenSky Network"
       }
     }
