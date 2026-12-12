@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "source": "FALCON Engine 5 — Civilisational Intelligence / Diaspora",
+    "description": "Global Sikh organisations — structure, current activities, advocacy posture, Dec 2026 snapshot. Covers North America, UK/Europe, Australia, South Asia, humanitarian sector.",
+    "updated": "2026-12-12",
+    "update_frequency": "monthly",
+    "analyst_note": "Sources: CBC, Al Jazeera, sikhcoalition.org, worldsikh.org, khalsaaid.org, kbssidhu.substack.com, Tribune India, Outlook India, UK Parliament submissions, PTC News, Punjab News Express"
+  },
+  "categories": {
+    "institutional_religious": "SGPC, Akal Takht, Takht Boards — formal Sikh institutional authority",
+    "political_advocacy": "Political parties, advocacy coalitions — lobbying governments",
+    "civil_rights_legal": "Legal defense, civil liberties, anti-discrimination",
+    "humanitarian_relief": "Langar-inspired global aid, disaster relief",
+    "separatist_political": "Khalistan referendum, SFJ, independence-movement orgs — documented, not endorsed",
+    "diaspora_community": "Gurdwara councils, cultural bodies, youth orgs"
+  },
+  "organisations": [
+    {
+      "id": "sgpc",
+      "name": "Shiromani Gurdwara Parbandhak Committee (SGPC)",
+      "category": "institutional_religious",
+      "hq": "Amritsar, Punjab, India",
+      "jurisdiction": "Punjab, Haryana, Himachal Pradesh Gurdwaras",
+      "current_status": "active — in institutional crisis",
+      "current_activities_dec2026": [
+        "Condemning Visnagar Gujarat gurdwara demolition (Dec 8, 2026) — SGPC president Dhami wrote to Gujarat CM Bhupendra Patel demanding inquiry; dispatched investigation team to site",
+        "Negotiating with Punjab AAP government on anti-sacrilege act (Jagat Jot Sri Guru Granth Sahib Satkar Amendment Act 2026) — Akal Takht asked Punjab to hold act in abeyance; deadlock continues",
+        "SGPC election still not held — 15 years overdue (last election 2011); Chief Commissioner post vacant after Justice SS Saron denied extension",
+        "Responding to 328 missing saroops criminal investigation (Amritsar police case)"
+      ],
+      "institutional_crises": [
+        "SGPC election 15 years overdue — longest gap in 100-year history",
+        "CWP 11978/2017 (Sahajdhari voting rights) still pending Punjab & Haryana HC",
+        "Akal Takht-Punjab government standoff on anti-sacrilege law"
+      ],
+      "falcon_signal": "SGPC election delay = Badal machine retaining institutional control without democratic mandate. Gujarat demolition = BJP-BJP tension on Sikh sacred property rights — signals systemic problem beyond Punjab.",
+      "sources": [
+        "https://www.ptcnews.tv/nation/visnagar-gujarat-gurdwara-demolition-akal-takht-sgpc-demand-action-4432746",
+        "https://punjabnewsexpress.com/national/news/jathedar-giani-kuldip-singh-gargajj-and-sgpc-strongly-condemns-demolition-of-gurdwara-sahib-in-gujarats-mehsana-334482",
+        "https://kbssidhu.substack.com/p/chief-commissioner-gurdwara-elections"
+      ]
+    },
+    {
+      "id": "akal_takht",
+      "name": "Akal Takht Sahib (Office of the Jathedar)",
+      "category": "institutional_religious",
+      "hq": "Amritsar, Punjab, India",
+      "jathedar": "Giani Kuldip Singh Gargajj",
+      "current_status": "active",
+      "current_activities_dec2026": [
+        "Ordered Gujarat gurdwara demolition investigation (Dec 11, 2026) — condemned demolition, ordered SGPC to submit full report",
+        "Anti-sacrilege act standoff with Punjab AAP government — Akal Takht expert panel seeking meeting with Punjab coordination committee",
+        "Oct 29 2026: Jathedar addressed UK Parliament event (Sikh Recovery Network 10th anniversary) flagging Punjab drug crisis, seeking UK Sikh network assistance"
+      ],
+      "falcon_signal": "Akal Takht's moral authority is its main leverage — no enforcement mechanism beyond community pressure. Gujarat demolition tests whether BJP respects Sikh religious autonomy outside Punjab.",
+      "sources": [
+        "https://www.ptcnews.tv/nation/visnagar-gujarat-gurdwara-demolition-akal-takht-sgpc-demand-action-4432746",
+        "https://www.tribuneindia.com/news/punjab/anti-sacrilege-act-row-akal-takht-panel-seeks-date-from-punjab-govt-for-next-meeting-to-resolve-deadlock"
+      ]
+    },
+    {
+      "id": "wso_canada",
+      "name": "World Sikh Organization of Canada (WSO)",
+      "category": "political_advocacy",
+      "hq": "Ottawa, Canada",
+      "legal_counsel": "Balpreet Singh",
+      "current_status": "active — high visibility",
+      "current_activities_dec2026": [
+        "Led Sikh civil society response to Modi Canada visit Dec 11-12 — urged PM Carney not to attend Toronto rally; welcomed Carney's decision to skip the event",
+        "Calling on Canada government to demand accountability for Nijjar killing before normalising India ties",
+        "Part of 60+ civil society coalition letter to Carney labelling India-Canada FTA without accountability as 'appeasement'",
+        "Monitoring Federal Court intelligence secrecy fight in Nijjar trial — advocating against withholding evidence"
+      ],
+      "position_on_canada_india_fta": "Opposed to normalisation without accountability; supportive of trade if Nijjar justice is concurrent",
+      "falcon_signal": "WSO is Canada's most credible Sikh institutional voice — mainstream, not separatist. Its opposition to the FTA is the strongest diplomatic pressure point. If FTA proceeds, WSO effectiveness in future advocacy is diminished.",
+      "sources": [
+        "https://www.worldsikh.org/canadian_sikhs_aim_to_question_indian_pm_modi_about_human_rights_issues",
+        "https://www.malaymail.com/news/world/2026/12/11/modi-visits-canada-as-sikh-groups-accuse-carney-of-appeasement-over-nijjar-killing/246832",
+        "https://cbc.ca/news/canada/toronto/modi-visit-peel-mixed-response-9.7456422"
+      ]
+    },
+    {
+      "id": "sikh_coalition_usa",
+      "name": "Sikh Coalition (USA)",
+      "category": "civil_rights_legal",
+      "hq": "New York, USA",
+      "current_status": "active",
+      "current_activities_dec2026": [
+        "Published nonpartisan 119th Congress Sikh Civil Rights Voting Record (Oct 14 2026) — covering hate crimes, immigration, transnational repression, voting rights, Sikh genocide recognition",
+        "2026 midterm GOTV: 26 tabling events at gurdwaras across 5 states; ~1,500 nonpartisan postcards; ~40,000 reminder texts",
+        "Secured FedEx religious accommodation for Sikh employee's kara in California (Oct 2026)",
+        "Filed amicus brief in Lujan case; class action against California DMV ongoing",
+        "Washington State advocacy day — 35+ legislative office meetings on school curriculum, immigrant protections, inclusive holidays"
+      ],
+      "focus_areas": ["workplace religious accommodation", "hate crimes legislation", "school curriculum (Sikh history)", "immigration protections", "anti-transnational repression policy"],
+      "falcon_signal": "Sikh Coalition is the USA's most institutionally embedded Sikh civil rights org — winning through courts and Congress, not street protests. The Congressional scorecard is a durable pressure tool for the next session.",
+      "sources": [
+        "https://www.sikhcoalition.org/blog/2026/see-where-your-elected-officials-in-congress-stand-on-sikh-civil-rights/",
+        "https://www.sikhcoalition.org/blog/2026/our-2026-gotv-work-reached-thousands-of-sikh-voters/",
+        "https://www.sikhcoalition.org/blog/2026/avaaz-october-2026-updates/"
+      ]
+    },
+    {
+      "id": "sikhs_for_justice",
+      "name": "Sikhs For Justice (SFJ)",
+      "category": "separatist_political",
+      "hq": "USA (New York) — operations in Canada, UK, Australia",
+      "general_counsel": "Gurpatwant Singh Pannun",
+      "legal_status": "Banned in India (2019) as unlawful association; not banned in USA/Canada/UK/Australia",
+      "current_status": "active — escalating",
+      "current_activities_dec2026": [
+        "Modi Canada visit protest (Dec 11-12): SFJ announced 48-hour protest campaign in Toronto and Ottawa; Pannun had vowed Khalistan supporters would challenge Modi throughout his Canada/US travels",
+        "Edmonton Khalistan referendum (Oct 18, 2026): 23,000+ votes cast at Alberta Legislature grounds",
+        "Pannun's 'fifth-generation warfare' strategy announced post-Edmonton: funding protests inside India, economic pressure on Indian government, campaign to register 2 million referendum voters by Nov 1",
+        "Commended Parti Québécois leader on electoral victory, invited PQ to observe Khalistan referendum — seeking alignment with Quebec independence movement",
+        "Khalistan referendum total: estimated 1.5 million votes worldwide across multiple cities since Oct 2021"
+      ],
+      "falcon_signal": "SFJ is the most visible Khalistan movement org globally but its referendum votes are non-binding and its reach is contested. Pannun's 'fifth-generation warfare' framing is new and signals a shift from symbolic voting to active interference strategy. High risk of being used to justify Indian state repression of all Sikh diaspora orgs.",
+      "sources": [
+        "https://aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability",
+        "https://www.nation.com.pk/20-Oct-2026/khalistan-referendum-completed-edmonton-canada",
+        "https://dailytimes.com.pk/1569375/more-than-23000-votes-cast-in-edmonton-khalistan-referendum-sfj-announces-campaign-to-register-2-million-voters/"
+      ]
+    },
+    {
+      "id": "sikh_federation_uk",
+      "name": "Sikh Federation (UK)",
+      "category": "political_advocacy",
+      "hq": "Birmingham, UK",
+      "current_status": "active — under scrutiny",
+      "current_activities_dec2026": [
+        "Hosted National Convention in Wolverhampton (Sep 28 2026) — featured 'Khalistani leaders from across the globe'",
+        "Pressed UK PM Keir Starmer to raise jailed British national's case with Modi ahead of their meeting",
+        "Submitted written evidence to UK Parliament committee on Khalistan referendum and Indian interference",
+        "Calling India 'biggest and most aggressive perpetrator of transnational repression' in UK"
+      ],
+      "note": "Described by India as a pro-Khalistan front; Sikh Federation says it is a legitimate political advocacy body. UK Charity Commission has not removed it. India lobbied UK to ban it since 2018.",
+      "falcon_signal": "Sikh Federation UK is the most organised Sikh political lobby in British Parliament. Its ability to lobby on Punjab issues (sacrilege, bandi singhs, 1984) gives it legitimate value beyond the Khalistan frame. UK-India CETA trade deal talks will be a flashpoint in 2027.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sikh_Federation_(UK)",
+        "https://committees.parliament.uk/writtenevidence/138005/html"
+      ]
+    },
+    {
+      "id": "khalsa_aid",
+      "name": "Khalsa Aid International",
+      "category": "humanitarian_relief",
+      "hq": "Slough, UK (operations in 50+ countries)",
+      "founder": "Ravi Singh",
+      "current_status": "active — award-winning",
+      "current_activities_dec2026": [
+        "Received 2026 Lions International Humanitarian Award (Jul 5 2026) — includes $500,000 USD grant for ongoing relief work",
+        "Punjab Floods 2025 response — ongoing recovery support",
+        "Active relief operations globally — disaster response, refugee support",
+        "Emergency preparedness for Israel-Iran-US conflict escalation zone (Jul 2026 alert)"
+      ],
+      "falcon_signal": "Khalsa Aid is the most globally recognised Sikh organisation — represents the Seva (selfless service) dimension of Sikh civilisational identity. Its brand has no political baggage and reaches audiences that distrust SFJ/SFUK. Critical asset for Punjab's soft power internationally.",
+      "sources": [
+        "https://finance.yahoo.com/sectors/healthcare/articles/khalsa-aid-international-receive-2026-140000336.html",
+        "https://khalsaaid.org/news/khalsa-aid-international-prepares-emergency-response-as-israel-iran-usa-conflict-escalates/2026/7/khalsa-aid-international-receives-prestigious-2026-lions-international-humanitarian-award"
+      ]
+    },
+    {
+      "id": "united_sikhs",
+      "name": "UNITED SIKHS",
+      "category": "civil_rights_legal",
+      "hq": "New York, USA (chapters: UK, India, France, Australia, Canada)",
+      "current_status": "active",
+      "current_activities_dec2026": [
+        "Australia: Parliamentary engagement on anti-Sikh hate and religious freedom (Nov 2026); EEOC compliance webinar rescheduled to Dec 11 2026",
+        "Australia: Planning legal representation for Sikh families affected by school turban discrimination",
+        "UN advocacy: Raising Indian transnational repression cases at UN Geneva",
+        "France: Legal representation for Sikh cases in French courts (turban rights)"
+      ],
+      "focus_areas": ["religious freedom", "turban rights globally", "refugee relief", "legal advocacy at UN and national courts"],
+      "falcon_signal": "UNITED SIKHS operates across multiple legal systems simultaneously — it is the go-to organisation when Sikh religious accommodation conflicts with state law (France, Australia, Germany). Critical partner if Sahajdhari case goes to UN Human Rights bodies.",
+      "sources": [
+        "https://unitedsikhs.org/locations/australia/",
+        "https://ichra.unitedsikhs.org/"
+      ]
+    },
+    {
+      "id": "global_sikh_council",
+      "name": "Global Sikh Council (GSC)",
+      "category": "diaspora_community",
+      "hq": "UK (registered charity)",
+      "scope": "Peak body — 31 national-level Sikh organisations worldwide",
+      "current_status": "active",
+      "current_activities_dec2026": [
+        "11th Annual General Meeting held in London, May 2 2026 — no December update found",
+        "Advisory role in Gurdwara disputes globally",
+        "Member of international Sikh advocacy network"
+      ],
+      "falcon_signal": "GSC is the umbrella of umbrella bodies — a coordination layer. Watch for statements on Gujarat demolition (they typically issue formal letters to home country governments).",
+      "sources": [
+        "https://globalsikhcouncil.org/",
+        "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5128189"
+      ]
+    },
+    {
+      "id": "supreme_sikh_council_australia",
+      "name": "Supreme Sikh Council of Australia",
+      "category": "diaspora_community",
+      "hq": "Australia",
+      "current_status": "active",
+      "current_activities_dec2026": [
+        "Maintained ban on Indian officials taking part in official activities at Australian gurdwaras (solidarity with Canada/USA bans post-Nijjar)",
+        "Community size: ~210,000 Sikhs in Australia (est.) — concentrated in Sydney, Melbourne, Brisbane",
+        "Sikh Youth Australia: camps, education programs, Gurmat values curriculum"
+      ],
+      "falcon_signal": "Australian Sikh community is growing fast — immigration-driven. The gurdwara ban on Indian officials is a significant political statement in a country where India-Australia trade relations are important to both governments.",
+      "sources": [
+        "https://www.sbs.com.au/language/punjabi/en/article/sikh-temples-in-australia-ban-indian-officials/mac9o4989"
+      ]
+    },
+    {
+      "id": "brescia_sikh_europe",
+      "name": "Sikh Community — Brescia / Northern Italy Hub",
+      "category": "diaspora_community",
+      "hq": "Brescia, Lombardy, Italy",
+      "current_status": "active",
+      "current_activities_dec2026": [
+        "Major Nagar Kirtan events including Sikh New Year celebrations in Brescia, Flero, Castenedolo",
+        "Brescia is largest Sikh hub in continental Europe — several active gurdwaras",
+        "European Sikh Organisation (not Italy-based Sikh European Association) estimates 810,000 Sikhs in continental Europe — primarily in Italy, Germany, Belgium, France, Spain"
+      ],
+      "note": "Two competing European Sikh representative bodies: Italy-based Sikh European Association (older) vs European Sikh Organisation (registered EU lobby). Governance dispute ongoing.",
+      "falcon_signal": "Northern Italy's Punjabi Sikh farm worker community (concentrated in Brescia, Cremona, Mantua) is one of Europe's largest immigrant labour communities. They face similar rights issues (turban, kara, work discrimination) as USA/Canada. Largely unpoliticised — potential advocacy constituency.",
+      "sources": [
+        "https://southasianherald.com/brescia-emerges-as-key-hub-for-sikh-community-in-europe-hosts-grand-nagar-kirtan-celebrating-sikh-new-year/",
+        "https://www.lobbyfacts.eu/datacard/european-sikh-organisation?rid=802136650522-58"
+      ]
+    },
+    {
+      "id": "waris_punjab_de_political",
+      "name": "Akali Dal (Waris Punjab De)",
+      "category": "political_advocacy",
+      "hq": "Punjab, India",
+      "leader": "Amritpal Singh (jailed, Dibrugarh); ground: Manpreet Singh Ayali + father",
+      "current_status": "active — building toward 2027",
+      "current_activities_dec2026": [
+        "Announced delegation to Gujarat following Visnagar gurdwara demolition (Dec 11)",
+        "Announced 20-candidate first list for 2027 Punjab Assembly elections",
+        "Projected Amritpal Singh as CM face — plans for Dhuri vs Bhagwant Mann and Khem Karan seats",
+        "Condemned Gujarat demolition alongside AAP — first joint opposition response"
+      ],
+      "falcon_signal": "Waris Punjab De is filling the Panthic political vacuum left by SAD collapse. If Amritpal remains jailed, the martyrdom narrative consolidates their vote. If released, they become a genuine threat to AAP's rural Majha/Malwa base. The Gujarat gurdwara issue is exactly the type of event they will use to build Punjab-wide Panthic solidarity.",
+      "sources": [
+        "https://theprint.in/india/punjab-aap-waris-punjab-de-slam-bjp-over-demolition-of-gurdwara-in-gujarat/3124201/",
+        "https://www.outlookindia.com/elections/waris-punjab-de-the-rise-of-amritpal-singhs-political-outfit-and-its-stakes-in-punjabs-2027-assembly-elections"
+      ]
+    },
+    {
+      "id": "sikhnet",
+      "name": "SikhNet",
+      "category": "diaspora_community",
+      "hq": "New Mexico, USA (Sikh Dharma International)",
+      "current_status": "active",
+      "note": "Global online Sikh media platform — gurbani streaming, news aggregation, community forum. Used as news source for Sahajdhari and institutional SGPC issues.",
+      "sources": ["https://sikhnet.com/tags/tags-1017"]
+    },
+    {
+      "id": "sikh_human_rights_group",
+      "name": "Sikh Human Rights Group (SHRG)",
+      "category": "civil_rights_legal",
+      "hq": "UK",
+      "current_status": "active — lower visibility",
+      "current_activities_dec2026": [
+        "Advocacy on Indian transnational repression of Sikh diaspora",
+        "Submissions to UK Parliament on Sikh rights"
+      ],
+      "note": "Less visible than Sikh Federation UK or Sikh Coalition USA but provides documentation for UN and parliamentary submissions.",
+      "sources": ["https://committees.parliament.uk/writtenevidence/139708/default/"]
+    }
+  ],
+  "org_activity_map_dec2026": {
+    "highest_activity": [
+      "WSO Canada — Modi visit response, Nijjar accountability",
+      "SGPC — Gujarat gurdwara demolition, anti-sacrilege act deadlock",
+      "Akal Takht — Gujarat response, UK Parliament appearance",
+      "Sikhs for Justice — Edmonton referendum, Modi protest campaign",
+      "Sikh Coalition USA — Congressional scorecard, GOTV, workplace cases",
+      "Waris Punjab De — 2027 election planning, Gujarat delegation"
+    ],
+    "medium_activity": [
+      "Sikh Federation UK — Convention, Starmer lobbying",
+      "United Sikhs — Australia parliamentary engagement",
+      "Khalsa Aid — post-award, Punjab floods ongoing"
+    ],
+    "monitoring_needed": [
+      "Global Sikh Council — Gujarat response expected",
+      "Supreme Sikh Council Australia — any Gujarat statement",
+      "European Sikh Organisation — no December 2026 news found"
+    ]
+  },
+  "cross_cutting_themes_dec2026": {
+    "nijjar_accountability": "WSO Canada, Sikh Coalition USA, Sikh Federation UK, United Sikhs, Sikhs for Justice all active on Indian transnational repression in various capacities",
+    "gujarat_gurdwara_demolition": "SGPC, Akal Takht, Waris Punjab De, AAP all condemning — most active India-based story of the week",
+    "2027_punjab_election": "Waris Punjab De accelerating; SAD rebuilding under Sukhbir; AAP facing defections and farm anger",
+    "canada_india_fta": "WSO Canada and Sikh Federation UK most vocal opponents; SFJ protest operationally",
+    "humanitarian": "Khalsa Aid operating globally; United Sikhs legal advocacy across 5 continents"
+  }
+}

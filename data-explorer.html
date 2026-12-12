@@ -265,6 +265,7 @@ const SOURCES = [
   { id:'civ_analysis',  group:'Intelligence',label:'Civilisational Analysis',file:'public/data/punjab_civilisational_analysis.json',src:'FALCON Analyst', type:'custom-civ-analysis' },
   { id:'global_moves', group:'Intelligence',label:'Global Power Moves',      file:'public/data/global_moves_punjab.json',               src:'FALCON Engine 3', type:'custom-global-moves' },
   { id:'weekly_intel', group:'Intelligence',label:'Weekly Intel Digest',     file:'public/data/weekly_intel.json',                      src:'FALCON Analyst',  type:'custom-weekly-intel' },
+  { id:'sikh_orgs',    group:'Civilisation',label:'Sikh Orgs Global',        file:'public/data/sikh_orgs_global.json',                   src:'FALCON Engine 5', type:'custom-sikh-orgs' },
 ];
 
 const GROUP_COLORS = {
@@ -693,6 +694,23 @@ function parseSource(src, raw) {
     for (const f of (scci.factors || [])) add('SCCI Direction', '↓', f);
     if (scci.one_positive) add('SCCI Direction', '↑ Positive', scci.one_positive);
     return { rows, generated: raw.meta?.week_ending || '' };
+  }
+
+  if (type === 'custom-sikh-orgs') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    for (const org of (raw.organisations || [])) {
+      const sec = `[${org.category}] ${org.name}`;
+      add(sec, 'HQ', org.hq);
+      add(sec, 'Status', org.current_status);
+      for (const act of (org.current_activities_dec2026 || [])) add(sec, 'Activity', act);
+      if (org.falcon_signal) add(sec, 'FALCON signal', org.falcon_signal);
+    }
+    const themes = raw.cross_cutting_themes_dec2026 || {};
+    for (const [k, v] of Object.entries(themes)) add('Cross-Cutting Themes', k, v);
+    const hi = raw.org_activity_map_dec2026?.highest_activity || [];
+    for (const item of hi) add('Highest Activity Dec 2026', '→', item);
+    return { rows, generated: raw.meta?.updated || '' };
   }
 
   return { rows: [], generated: '' };
