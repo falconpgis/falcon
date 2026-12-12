@@ -32,6 +32,74 @@
   ],
   "power_moves": [
     {
+      "actor": "USA + Israel",
+      "target": "Iran → India-Pakistan balance → Punjab",
+      "move_type": "military_conflict_realignment",
+      "date": "2026-02-28",
+      "title": "2026 Iran War — Bloc Forcing Function",
+      "summary": "Joint US-Israel airstrikes on Iran commenced Feb 28 2026, triggering a bloc realignment that is still active. Iran war is the single most significant geopolitical forcing function since the 2025 India-Pakistan conflict. India was caught in a trap: deep ties with Iran (Chabahar, INSTC corridor, energy), Israel ($8B+ defence, UAVs, missile systems), and the US (Quad, arms pipeline). India stayed silent — called for ceasefire but did not condemn US-Israel strikes, did not mediate. Pakistan seized the mediation role India could not play, offering Islamabad as a venue for US-Iran talks. Russia and China officially condemned the strikes but did not intervene. Eisenkot replaced Netanyahu as Israeli PM Dec 2026 (confidence vote 58-50); Yair Lapid is Foreign Minister. India-Israel Special Strategic Partnership Feb 2026 upgrade survives the government change but loses personal Netanyahu-Modi political intimacy.",
+      "india_iran_war_trap": "India's silence was driven by its Israel tilt — Modi visited Jerusalem DURING the war, drawing criticism at home over Indian sailors killed near conflict zones. India's Chabahar access is now leverage Iran can apply — Iran reads India as de facto US-Israel bloc. India loses INSTC corridor reliability and Global South credibility simultaneously.",
+      "pakistan_wins_the_iran_war_diplomacy": "Pakistan's official neutrality + offer of Islamabad as peace venue = diplomatic visibility India could not match despite being the larger power. Pakistan's FM and Field Marshal Asim Munir held separate talks with Russia (Shoigu meeting) on Iran mediation. Russia praised Pakistan's mediation role. This is structurally new: Russia previously engaged Pakistan mainly through its India relationship; now Russia has a direct independent Pakistan channel.",
+      "significance_for_punjab": "The Iran war locked India into the US-Israel bloc before it could choose. This means Russia-China-Pakistan perceive India's Punjab frontier as an adversarial front in a broader bloc conflict — not just a bilateral India-Pakistan dispute. Punjab is now the kinetic pressure point of a three-bloc competition (US-Israel-India / China-Pakistan-Turkey / Russia-pivot).",
+      "new_israel_govt_impact": "Eisenkot government is more Western-integrationist than Netanyahu. Defence ties with India continue but the hexagon-of-alliances framing (India-Israel-Greece-Cyprus, explicitly excluding Pakistan and Turkey) was a Netanyahu project — Eisenkot will not pursue it. Under US pressure, Eisenkot may slow some advanced weapons transfers to India that Netanyahu approved. Spyder, Barak-8, Heron UAV supply pipeline remains active but politically more conditional.",
+      "sources": [
+        "https://nationalinterest.org/blog/silk-road-rivalries/indias-iran-war-trap",
+        "https://www.epc.eu/publication/why-pakistan-has-become-the-iran-wars-key-mediator-and-india-has-not/",
+        "https://lkyspp.nus.edu.sg/cag/publications/center-publications/publication-article/detail/china-and-india-amid-the-iran-war--the-implications-of-pakistan-s-mediating-role",
+        "https://www.indiablooms.com/world/gadi-eisenkot-replaces-netanyahu-as-israel-pm-what-his-leadership-means-for-india/details",
+        "https://openthemagazine.com/politics/israel-election-2026-why-india-ties-are-unlikely-to-change-whatever-happens-to-netanyahu"
+      ]
+    },
+    {
+      "actor": "Pakistan",
+      "target": "Russia (bilateral) + bloc signalling",
+      "move_type": "diplomatic_energy",
+      "date": "2026-11-30",
+      "title": "Pakistan PM Moscow Visit — Russia-Pakistan Independent Channel Opens",
+      "summary": "PM Shehbaz Sharif official visit to Russia Nov 30 – Dec 3 2026, at Putin's invitation. Met Putin at the Kremlin (Dec 1), met PM Mishustin, addressed Pakistan-Russia Business Forum, visited Saint Petersburg. Agenda: bilateral trade ($5B by 2030 target), energy cooperation, space agreements. Shoigu separately praised Pakistan's Iran war mediation. This visit is the clearest signal that Russia-Pakistan ties are no longer routed through India's permission or India's frame.",
+      "significance_for_punjab": "Russia was previously India's strategic rear — a steady diplomatic counterweight that reduced Pakistan's room to escalate. If Russia now has independent interests in Pakistan (energy trade, Iran mediation credit, South Asia influence), Russia's restraining influence on Pakistan declines. Punjab's border posture must account for a world where neither the US nor Russia provides automatic de-escalation pressure on Pakistan.",
+      "russia_china_bloc_assessment": "Russia and China both refused to materially intervene in the Iran war on Iran's behalf — they condemned but stood aside. This signals both powers are managing their bloc alignment carefully, not fully committing. Pakistan is filling the gap as the junior regional power with diplomatic mobility that China and Russia lack.",
+      "sources": [
+        "https://thebostonreport.com/2026/11/30/pakistan-shehbaz-sharif-moscow-visit-putin",
+        "https://sputnikglobe.com/20261130/pakistans-prime-minister-shehbaz-sharif-arrives-in-moscow-1125165520.html",
+        "https://dailytimes.com.pk/1589425/shehbaz-putin-summit-today-as-pm-lands-in-russia/"
+      ]
+    },
+    {
+      "actor": "China + Pakistan + Turkey",
+      "target": "India — Punjab frontier",
+      "move_type": "military_positioning",
+      "date": "2026-10",
+      "title": "China-Pakistan-Turkey Military Axis — Punjab Choke Point Pre-positioning",
+      "summary": "Three separate but connected moves in Oct-Nov 2026: (1) Karakoram 2026 — first-ever joint China-Pakistan exercise involving regular army formations, not special forces. China's military is now operationally rehearsed with Pakistan army. (2) Makkah Joint Defence Agreement (Aug 7 2026): Pakistan-Saudi Arabia-Turkey defence pact — adds Turkey's drone capability (Bayraktar TB2 already in Pakistan service) to Pakistan's formal security architecture. (3) Indian intelligence tracked Chinese Y-20 and Turkish C-130 cargo flights into Nur Khan Airbase (near Rawalpindi) and Masroor Airbase (Karachi) over a 60-hour window — Pakistan issued NOTAM covering ~470 sq miles from Punjab across to Arabian Sea. US Congressional Security Commission Nov 2026: explicitly flagged China-Pakistan two-front scenario as 'increasingly pressing concern for India.'",
+      "punjab_as_the_choke_point": "Nur Khan airbase is 60km from Lahore, 3 hours from Wagah — the primary India-Pakistan Punjab border crossing. Chinese Y-20 logistics aircraft at Nur Khan = Chinese military supply chain is pre-positioned at the Punjab corridor entry. Every major India-Pakistan war was fought in this corridor (1965, 1971). India's airbases at Ambala, Pathankot, Adampur — all within 150km of this corridor. Pakistan's new multi-layer alliance (Chinese arms + Turkish drones + Saudi funding + Russian restraint removed) makes the two-front scenario more real than at any time since 1971.",
+      "india_response": "Indian Army Chief Gen Dwivedi: 'the two-front threat is a reality.' India accelerating Israel air defence (Barak-8, Spyder) for Punjab corridor; HAL Tejas MkII for Adampur; Rafale squadron operational at Ambala (2025).",
+      "us_commission_recommendation": "Sustained operational coordination between US and India in Indian Ocean; regular intelligence sharing; improved maritime threat-response. This is not yet a formal treaty commitment.",
+      "sources": [
+        "https://aninews.in/news/world/us/us-congressional-panel-flags-china-pakistan-military-ties-as-two-front-risk-for-india-urges-deeper-indian-ocean-maritime-cooperation20261121133836/",
+        "https://blogs.timesofisrael.com/karakoram-2026-chinas-military-partnership-with-pakistan-enters-a-new-phase/",
+        "https://www.meforum.org/mef-observer/what-chinese-and-turkish-deployments-to-pakistan-mean-for-india-and-israel",
+        "https://chinapulse.com/data-news/2026/05/07/op-sindoor-anniversary-india-prepared-to-tackle-china-pakistan-turkey-axis/"
+      ]
+    },
+    {
+      "actor": "India",
+      "target": "Israel → US-Israel bloc alignment",
+      "move_type": "diplomatic_strategic",
+      "date": "2026-02-26",
+      "title": "India-Israel Special Strategic Partnership — Modi Jerusalem Visit",
+      "summary": "Modi visited Jerusalem Feb 25-26 2026 — DURING the Iran war. Joint statement upgraded relationship to 'Special Strategic Partnership.' Both sides committed to joint development, production and technology transfer in defence. Free Trade Agreement negotiations launched. Areas: AI, cybersecurity, UAVs, missile systems, agriculture technology. Arms deals now exceed $8 billion (some reports say $10B under negotiation). Follow-up: Israeli Defence Official Amir Baram visited New Delhi (Jun 2026), met Defence Minister Rajnath Singh, Defence Secretary, CDS. Key Israeli systems in Indian service or procurement: Spyder SAM, Barak-8, Heron UAVs, HAROP drones, Green Pine radar, Trophy APS.",
+      "india_strategic_calculus": "India upgraded Israel ties specifically because: (1) Israel provides advanced weapons Western states (France, US) won't sell India due to Congressional/parliamentary restrictions; (2) Modi-Netanyahu ideological alignment on Hindu-Muslim / Jewish-Muslim civilisational narrative; (3) India-Israel-US triangle was meant to give India leverage against China-Pakistan without fully committing to US NATO-style obligations. The Iran war crystallised the cost: Iran reads India as enemy, Russia sees India as US-aligned, Global South sees India as hypocritical.",
+      "eisenkot_shift": "New Israeli PM Gadi Eisenkot (sworn in Dec 2026) is more Western-integrationist. The Netanyahu hexagon-of-alliances plan (India-Israel-Greece-Cyprus) was Netanyahu's personal project. Eisenkot will not pursue it. FM Lapid said India is 'close friend and partner' — continuity language. But the deep ideological alignment that made the Modi-Netanyahu relationship uniquely warm is gone.",
+      "significance_for_punjab": "Israeli Heron UAVs and Spyder SAM systems are deployed in Punjab border sector. Israeli electronic warfare and radar systems at Pathankot, Adampur. Israel defence supply chain is now a strategic Punjab border asset — any slowdown in Israeli arms pipeline under Eisenkot has direct Punjab air defence implications.",
+      "sources": [
+        "https://www.aljazeera.com/amp/news/2026/2/26/india-and-israel-pledge-to-boost-cooperation-on-trade-defence",
+        "https://www.israeltoday.co.il/read/israel-and-india-deepen-defense-ties-as-arms-deals-expand-past-8-billion/",
+        "https://www.pulsenewsglobal.com/post/india-israel-latest-deal-elevating-strategic-ties-with-fta-and-defense-boost-in-2026",
+        "https://www.indiablooms.com/world/gadi-eisenkot-replaces-netanyahu-as-israel-pm-what-his-leadership-means-for-india/details"
+      ]
+    },
+    {
       "actor": "Russia",
       "target": "Pakistan",
       "move_type": "military_diplomatic",
@@ -137,17 +205,50 @@
       "external_actors_strategy": "Both US bloc and China-Russia-Pakistan bloc benefit from Punjab remaining weak and divided. The India-Pakistan 2025 conflict, Indus Water suspension, CPEC expansion, Canada-India row — all create conditions that keep Punjab unstable and dependent."
     }
   },
+  "bloc_alignment_map_dec2026": {
+    "us_israel_india_tilt": {
+      "members": ["USA", "Israel", "India (tilt, not treaty)"],
+      "india_cost": "Iran Chabahar access threatened; Russia channel narrowing; Global South credibility reduced; must absorb US tariffs to maintain relationship",
+      "india_benefit": "Advanced weapons (Israel: Heron, Spyder, Barak-8; US: HIMARS, Rafale via France, F-21 pending), Quad security architecture, US backing on Kashmir",
+      "Punjab_defence_implication": "Israeli UAV and SAM systems operational in Punjab sector; Rafale squadron at Ambala; Israel supply chain is Punjab border critical infrastructure"
+    },
+    "china_pakistan_turkey_axis": {
+      "members": ["China", "Pakistan", "Turkey", "Saudi Arabia (Makkah pact)"],
+      "karakoram_2026": "First regular-army China-Pakistan joint exercise — operationally rehearsed",
+      "makkah_pact": "Pakistan-Saudi Arabia-Turkey joint defence agreement Aug 7 2026",
+      "nur_khan_flights": "Chinese Y-20 and Turkish C-130 tracked at Nur Khan (60km from Lahore) — logistics pre-positioning",
+      "CPEC_punjab_proximity": "CPEC infrastructure 20-50km from Indian Punjab border in some segments",
+      "Punjab_threat_implication": "Two-front scenario (China + Pakistan simultaneously) is now operationally rehearsed, not just theoretical"
+    },
+    "russia_pivot": {
+      "status": "Drifting from India; opening Pakistan channel",
+      "pakistan_moscow_visit": "Nov 30 – Dec 3 2026 — first standalone Pakistan PM Moscow visit; direct energy-trade-space agreements",
+      "russia_on_iran_war": "Condemned strikes but did not intervene; praised Pakistan's mediation role",
+      "india_russia_still_active": "Russia still India's largest arms supplier (S-400, Su-30) and oil source; not abandoned — but no longer automatic strategic rear for India",
+      "Punjab_implication": "Russia's restraining influence on Pakistan escalation is reduced; Punjab border deterrence calculus shifts"
+    },
+    "iran_isolation": {
+      "india_iran_breach": "India's silence + Modi Jerusalem visit during Iran war = Iran reads India as adversary",
+      "chabahar_leverage": "Iran can restrict Chabahar access — India's INSTC counter-CPEC strategy depends on Iranian cooperation",
+      "Pakistan_iran_border": "Iran-Pakistan border stability affects CPEC's Balochistan segment; shared interest in keeping border quiet"
+    }
+  },
   "strategic_summary": {
-    "date": "2026-12-02",
-    "one_line": "Punjab sits at the intersection of a live India-Pakistan post-conflict freeze, CPEC infrastructure on the border, Russia-Pakistan military deepening, a China-led regional corridor strategy, Sikh diaspora being squeezed between Indian state interference and Khalistan framing, and an India-US trade war — all simultaneously active.",
-    "most_urgent_signal": "Indus Waters Treaty remaining suspended — this is the clearest measure of how close the India-Pakistan relationship remains to open conflict. Punjab's border posture and farmer water security are directly tied to this treaty's status.",
+    "date": "2026-12-12",
+    "one_line": "The 2026 Iran war forced India into a de facto US-Israel bloc alignment. Pakistan used the same war to build an independent Russia channel and strengthen the China-Pakistan-Turkey military axis. Punjab is now the kinetic pressure point where all three blocs converge: Israeli UAVs defend it, Chinese logistics pre-position against it, Russian restraint on Pakistan has reduced, and the Sikh people on both sides of the border have no voice in any of these decisions.",
+    "most_urgent_signal": "China-Pakistan Karakoram 2026 exercise + Y-20 flights into Nur Khan — the two-front scenario is no longer theoretical. It is operationally rehearsed and logistically pre-staged at the Punjab corridor.",
+    "second_signal": "Russia-Pakistan independent channel (Moscow visit Dec 2026) — removes Russia as a reliable de-escalation backstop for India on the Pakistan border.",
+    "india_strategic_dilemma": "India is bloc-committed (US-Israel) but not bloc-protected (no Article 5 equivalent). It faces a two-front operationally rehearsed adversary, a narrowing Iran-Russia rear, and needs Israeli arms to defend Punjab while Israeli government transitions reduce supply reliability.",
+    "sikh_civilisational_exposure": "Punjab Sikhs — on both sides of the 1947 border — are the primary civilian population in every scenario's fire zone. The 1947 border divided Sikh sacred geography (Nankana Sahib, Panja Sahib in Pakistan). Any India-Pakistan escalation hits Sikh families, Sikh farmland, and Sikh border communities first. No bloc in this alignment considers Sikh interests a primary variable.",
     "falcon_monitoring_priority": [
-      "Indus Waters Treaty status (restored / still suspended)",
-      "SGPC election + Sahajdhari case — internal civilisational cohesion",
-      "CPEC Phase 2 progress and attack incidents (Baloch/TTP)",
-      "Canada-India diplomatic normalisation or further deterioration",
-      "Russia-Pakistan military cooperation scope expansion",
-      "India-US tariff negotiations outcome — Punjab agriculture exposure"
+      "Pakistan Punjab NOTAM activity (Chinese/Turkish flights into Nur Khan/Masroor) — direct Punjab corridor signal",
+      "Indus Waters Treaty status (restored / still suspended) — clearest measure of India-Pakistan war proximity",
+      "Iran Chabahar access (open / restricted) — INSTC corridor viability indicator",
+      "Russia-Pakistan trade/energy agreements scope — measures Russia drift from India",
+      "Eisenkot government arms transfer decisions (Spyder, Barak-8, Heron to India) — Punjab air defence supply chain",
+      "CPEC Phase 2 construction progress and Baloch/TTP attack frequency — Pakistan Punjab economic stability indicator",
+      "Canada-India FTA negotiations progress (tied to Nijjar accountability) — Sikh diaspora political pressure lever",
+      "SGPC election + Sahajdhari case — internal Sikh civilisational cohesion under external pressure"
     ]
   }
 }

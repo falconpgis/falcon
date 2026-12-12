@@ -7,7 +7,7 @@
   },
   "current_week": {
     "week_ending": "2026-12-12",
-    "headline": "Modi in Canada — Sikh protests live; Hague rejects India's Indus Treaty suspension; Punjab farmers blockade CM rally; Amritpal to contest 2027 from Dhuri",
+    "headline": "Modi in Canada — Sikh protests live; Gujarat gurdwara demolished; Iran war forces India into US-Israel bloc; Pakistan opens Russia channel; Punjab is now a three-bloc choke point",
     "stories": [
       {
         "id": "modi_canada_dec2026",
@@ -110,17 +110,54 @@
           "https://eastasiaforum.org/2025/11/29/pakistan-afghanistan-conflict-tests-chinas-regional-influence/",
           "https://www.isdp.eu/wp-content/uploads/2026/08/Stockholm-Paper-Noose1_Aug-23.pdf"
         ]
+      },
+      {
+        "id": "gujarat_gurdwara_demolition_dec2026",
+        "title": "Gujarat Gurdwara Demolished — Visnagar, Mehsana District",
+        "date": "2026-12-08",
+        "impact": "HIGH",
+        "actor": "Gujarat Municipal Authority + BJP state government",
+        "summary": "Visnagar Municipality (Mahesana district, Gujarat) demolished a historic Sikh gurdwara on Dec 8 2026 during an anti-encroachment drive. Reports indicate a Guru Granth Sahib saroop was inside the gurdwara at the time of demolition. Akal Takht Jathedar Giani Kuldip Singh Gargajj immediately condemned the demolition. SGPC President Dhami wrote to Gujarat CM Bhupendra Patel demanding inquiry and action. Gujarat state government suspended the Visnagar municipal chief officer; allotted alternative land to the Sikh community. AAP and Waris Punjab De condemned the demolition and announced a delegation to Gujarat.",
+        "akal_takht_response": "Jathedar Gargajj ordered SGPC to dispatch an investigation team to Visnagar immediately. Called the demolition 'an attack on Sikh faith' and demanded criminal accountability.",
+        "sikh_impact": "HIGH — desecration of a saroop during demolition is treated as sacrilege equivalent to Kotkapura/Bargari incidents. The Gujarat gurdwara issue signals that Sikh sacred property rights are not protected outside Punjab even under a BJP government that courts Sikh votes. Historically significant: Sikh presence in Gujarat dates to Guru Nanak's first Udasi (Nankana Sahib-Gujarat route per Sikh historical records).",
+        "political_dimension": "BJP governs both India (Modi) and Gujarat (Bhupendra Patel). The incident undermines BJP's Sikh outreach strategy. AAP (which governs Punjab) condemned BJP — adds to 2027 Punjab election narrative. Waris Punjab De's Gujarat delegation positions Amritpal Singh's party as defenders of Sikh rights outside Punjab.",
+        "falcon_signal": "SGPC election 15 years overdue — the institution that should have lobbied Gujarat's government most effectively has no democratic mandate. The Gujarat incident = what happens when Sikh institutional capacity is weakened. Monitor: does the suspended municipal officer face criminal charges? Is the saroop desecration case registered?",
+        "sources": [
+          "https://www.ptcnews.tv/nation/visnagar-gujarat-gurdwara-demolition-akal-takht-sgpc-demand-action-4432746",
+          "https://punjabnewsexpress.com/national/news/jathedar-giani-kuldip-singh-gargajj-and-sgpc-strongly-condemns-demolition-of-gurdwara-sahib-in-gujarats-mehsana-334482",
+          "https://theprint.in/india/punjab-aap-waris-punjab-de-slam-bjp-over-demolition-of-gurdwara-in-gujarat/3124201/"
+        ]
+      },
+      {
+        "id": "iran_war_bloc_realignment_dec2026",
+        "title": "Iran War Forces India into US-Israel Bloc — Punjab Becomes Three-Bloc Choke Point",
+        "date": "2026-12-01",
+        "impact": "HIGH",
+        "actor": "USA + Israel + India + Pakistan + Russia + China",
+        "summary": "The 2026 Iran war (started Feb 28 — joint US-Israel strikes) has produced a bloc realignment whose consequences for Punjab are only now fully visible. India was forced to choose: it stayed silent on the strikes, did not mediate, and Modi visited Jerusalem DURING the war. Pakistan seized the mediation role (offered Islamabad as peace venue) and used that credit to build an independent Russia channel — PM Shehbaz Sharif met Putin in Moscow Nov 30-Dec 3. Meanwhile China and Pakistan conducted Karakoram 2026 (first regular-army joint exercise), Pakistani Punjab NOTAM covered Chinese Y-20 and Turkish C-130 flights into Nur Khan airbase (60km from Lahore, 3 hours from Wagah). US Congressional Security Commission Nov 2026: China-Pakistan two-front scenario is now 'increasingly pressing concern.' New Israeli PM Eisenkot (replaced Netanyahu Dec 2026) continues India defence ties but without Netanyahu's personal commitment to Modi's hexagon-of-alliances plan.",
+        "three_bloc_map": "US-Israel-India (tilt) vs China-Pakistan-Turkey-Saudi (Makkah pact Aug 7) vs Russia (pivoting away from India toward Pakistan channel). Punjab is the kinetic pressure point where all three blocs converge.",
+        "sikh_impact": "CRITICAL — Sikh Punjabis on both sides of the 1947 border are the primary civilian population in every military scenario's fire zone. The 1947 border divided Sikh sacred geography (Nankana Sahib, Panja Sahib in Pakistan). No bloc in this alignment considers Sikh interests a primary variable. The diaspora (Canada, UK, USA) has more visibility and voice than Punjab Sikhs in any of these capitals — but even diaspora leverage is declining as FTAs normalise relations.",
+        "falcon_signal": "HIGHEST PRIORITY: Pakistan Punjab NOTAM (Chinese/Turkish flights into Nur Khan) is the most direct Punjab border signal. When Nur Khan receives Chinese logistics aircraft, the two-front scenario is not theoretical — it is pre-staged 60km from Wagah.",
+        "sources": [
+          "https://nationalinterest.org/blog/silk-road-rivalries/indias-iran-war-trap",
+          "https://www.epc.eu/publication/why-pakistan-has-become-the-iran-wars-key-mediator-and-india-has-not/",
+          "https://thebostonreport.com/2026/11/30/pakistan-shehbaz-sharif-moscow-visit-putin",
+          "https://aninews.in/news/world/us/us-congressional-panel-flags-china-pakistan-military-ties-as-two-front-risk-for-india-urges-deeper-indian-ocean-maritime-cooperation20261121133836/",
+          "https://blogs.timesofisrael.com/karakoram-2026-chinas-military-partnership-with-pakistan-enters-a-new-phase/"
+        ]
       }
     ]
   },
   "monitoring_flags": {
     "this_week": [
+      "Pakistan Punjab NOTAM activity — any new Chinese/Turkish military flights into Nur Khan or Masroor",
       "Modi-Carney FTA announcement text — does it include agriculture? Does it mention Nijjar?",
       "Nijjar Federal Court intelligence secrecy hearing outcome",
+      "Gujarat gurdwara — is the saroop desecration case registered? Is the suspended officer facing charges?",
       "Punjab farmers — will the Dec 30 bandh proceed? Who joins SKM?",
       "Amritpal Singh NSA detention status — any extension or release signal?",
-      "Hague Indus ruling enforcement mechanism — will Pakistan take to UN Security Council?",
-      "SGPC Chief Commissioner appointment — has anyone been named post-Justice Saron denial?"
+      "Eisenkot government first arms-transfer decision affecting India (Spyder, Barak-8, Heron)",
+      "Russia-Pakistan Dec 1-3 joint statement — full text, any defence agreements signed?"
     ],
     "longer_term": [
       "India-Canada FTA ratification process — will Sikh organisations lobby Parliament against it?",
@@ -134,13 +171,15 @@
   "scci_signals_this_week": {
     "direction": "deteriorating",
     "factors": [
+      "Iran war bloc realignment = Punjab now a three-bloc military choke point with no Sikh voice in any of the blocs",
+      "Pakistan opens Russia channel = Russia's restraining influence on Pakistan reduced; Punjab border deterrence shifts",
+      "Gujarat gurdwara demolished = Sikh sacred property rights unprotected outside Punjab even under BJP",
+      "China-Pakistan Karakoram 2026 + Nur Khan flights = two-front scenario operationally pre-staged at Punjab corridor",
       "Canada-India FTA without Nijjar accountability = diaspora leverage declining",
       "Punjab farmer anger unresolved = Jat Sikh rural base alienated from all parties",
-      "AAP MLA defections (SAD, BJP) = 2027 political fragmentation accelerating",
-      "Amritpal still jailed = Panthic political energy bottled",
-      "Hague ruling rejected by India = no international legal relief on IWT"
+      "SGPC election 15 years overdue = weakest institutional capacity at moment of maximum external pressure"
     ],
-    "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement"
+    "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement; Khalsa Aid $500k award signals global humanitarian brand strength"
   },
   "archive": []
 }
