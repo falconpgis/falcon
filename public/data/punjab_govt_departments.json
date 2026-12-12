@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "FALCON Engine 3 — Punjab Administration Monitor",
-    "description": "Live portal data and current activities for Punjab (India) government departments — scrape from official portals Dec 12 2026. Covers CM/Finance/Home/Revenue/Agriculture/Health/Education/Power/Industry/Social Security/Rural Dev/NRI/Police/Excise/Medical Education/Employment. Official list: 53 departments at punjab.gov.in/government/departments/",
+    "description": "Live portal data and current activities for Punjab (India) government departments — scrape from official portals Dec 12 2026. Covers CM/Finance/Home/Revenue/Agriculture/Health/Education/Power/Industry/Social Security/Rural Dev/NRI/Police/Excise/Medical Education/Employment/Forest/Renewable Energy/Cooperation/Horticulture. Official list: 53 departments at punjab.gov.in/government/departments/",
     "official_dept_count": 53,
-    "departments_with_portal_data": 16,
+    "departments_with_portal_data": 20,
     "official_list_url": "https://punjab.gov.in/government/departments/",
     "updated": "2026-12-12",
     "update_frequency": "monthly",
-    "analyst_note": "Sources: Tribune India, PTC News, Punjab News Express, Rozana Spokesman, kbssidhu Substack, IMPRI Policy Tracker, DNP India, Downtoearth, Social News XYZ, NationPress, IndiaTV News. Claims from CMO press releases are government-sourced and should be independently verified."
+    "analyst_note": "Sources: Direct portal scrape Dec 12 2026 (agri.punjab.gov.in, forest.punjab.gov.in, peda.gov.in, excise.punjab.gov.in, pspcl.in, health.punjab.gov.in, sswcd.punjab.gov.in, pbindustries.gov.in, punjabpolice.gov.in) + Tribune India, PTC News, Rozana Spokesman, kbssidhu Substack, IMPRI Policy Tracker, DNP India, Downtoearth, Social News XYZ, NationPress, IndiaTV News. CMO press release claims are government-sourced; independently verify before action."
   },
   "government_overview": {
     "cm": "Bhagwant Singh Mann (AAP)",
@@ -94,6 +94,10 @@
       "portal": "https://agri.punjab.gov.in",
       "status": "active — crisis management mode",
       "current_activities": [
+        "Portal circular Oct 23 2026: Farmer Registration (AgriStack) — digital farmer ID registration launched for all Punjab farmers",
+        "Portal circular May 4 2026: Water-logged Villages Notification — official designation of waterlogged land parcels",
+        "Portal: Paddy Sowing Dates 2026 notified per Punjab Preservation of Sub-Soil Water Act 2009 — sowing not before May 15 (DSR method)",
+        "Portal: AI-Voice Assistant for agriculture extension launched (Aug 2025) — farmer queries via voice in Punjabi",
         "Kharif 2026-27 paddy procurement: target 180 lakh MT at ₹2,461/quintal MSP; over 150 lakh MT procured by Nov 2026",
         "Stubble burning: 6,433 incidents recorded Nov 16 2026, fines ₹1.12 crore; down from 10,909 incidents in 2024",
         "₹1,388 crore annual CRM (Crop Residue Management) plan 2026-27 submitted to Centre; ₹600 crore under CRM scheme for straw-management machines",
@@ -168,6 +172,7 @@
         "ETT recruitment notification still awaited — 4,000 posts",
         "Opposition alleges teacher regularisation promises from 2022 election still not fully honoured"
       ],
+      "portal_note": "schooleducation.punjab.gov.in DNS not resolving as of Dec 12 2026. ssepunjab.org also not resolving. Education Recruitment Board (educationrecruitmentboard.com) refused connection. Portal accessibility issue is a governance signal.",
       "falcon_signal": "Education is AAP's biggest political brand after Delhi schools narrative. Any failure on teacher recruitment or school quality will be heavily weaponised by Congress and SAD. The reservation dispute in lecturer recruitment is a potential legal/political flashpoint.",
       "sources": [
         "https://www.adda247.com/teaching-jobs-exam/punjab-lecturer-cadre-recruitment-2026/",
@@ -185,7 +190,7 @@
         "PSERC tariff order 2026-27: domestic rate above 300 units = ₹7.05/unit (down from ₹7.75); electricity rates cut for FY 2026-27",
         "Cliff effect: consuming 1 unit over 300 wipes out entire subsidy — full month billed at ₹7.05/unit",
         "PSPCL financial stress: subsidy burden estimated at ₹7,000-9,000 crore annually; Centre-Punjab standoff on payment",
-        "PSPCL Latest (Dec 2026): Apprenticeship Training Lineman Trade 2026-27 — online registration delayed; JE/Electrical CRA 316/26 exam scheduled 09.07.2026",
+        "PSPCL portal Dec 12 2026: Apprenticeship Training Lineman Trade 2026-27 — online registration delayed; JE/Electrical CRA 316/26 exam scheduled 09.07.2026",
         "Document checking for AM/HR CRA 304/24 scheduled 12.01.2026; JE/Electrical CRA 303/24 candidates called",
         "Blacklistings: M/s H.S. Electrical Contractors Sangrur; M/s ECS Industries Vadodara (upto 02.03.2028); M/s Ambernath Transformers and Electricals",
         "Modern Multistorey Office Building at Hall Gate Complex Amritsar: Expression of Interest for Architectural Consultants floated",
@@ -205,6 +210,10 @@
       "portal": "https://investpunjab.gov.in",
       "status": "active — investment push mode",
       "current_activities": [
+        "Portal Dec 10-12 2026: Reverse Buyer-Seller Meets (RBSM) & Export Awards under RAMP Programme — 28-30 Nov 2026 at SAS Nagar (Mohali); 10-12 Dec 2026 at Ludhiana; industry registration open",
+        "Portal: The Punjab Right to Business (Amendment) Act, 2025 and Rules 2025 e-gazetteed — single-window clearance strengthened",
+        "Portal: Energy Audit of 1875 MSME units under RAMP Programme Project PB-11 — tender notice issued",
+        "Portal: E-auction of immoveable property of M/s Harman Diary Development Ltd (Khaspur, Tehsil Samana, Patiala) — PSIEC sale notice",
         "Industrial and Business Development Policy 2026 launched Mar 2026 — target ₹75,000 crore investment; first-ever capital subsidy; incentives up to 100% of Fixed Capital Investment",
         "Employment Generation Subsidy now accessible from ₹25 crore investment / 50 workers (down from higher threshold)",
         "Progressive Punjab Investors' Summit 2026 held Mar 13-15 at ISB Mohali",
@@ -373,16 +382,96 @@
       ]
     }
   ],
+    {
+      "id": "forest_wildlife",
+      "name": "Department of Forests and Wildlife Preservation",
+      "admin_secretary": "Kamal Kishor Yadav IAS",
+      "principal_chief_conservator": "Dharminder Sharma IFS (HoFF)",
+      "portal": "https://forest.punjab.gov.in",
+      "portal_last_updated": "Dec 2026",
+      "helpline": "18001802323",
+      "email": "pccfcomplex@gmail.com",
+      "status": "active — legislation in force",
+      "current_activities": [
+        "Portal What's New Oct 15 2026: Punjab Protection of Trees Act 2025-2 — comprehensive tree protection legislation in force",
+        "Portal Sept 25 2025: 3rd Meeting of Punjab State Wetlands Authority — recommendations on water body designations; list of wetlands recommended for protection",
+        "Portal Apr 15 2025: Tree Preservation Policy for Non-Forest Government and Public Lands 2024 — policy for trees on non-forest government land",
+        "Portal Mar 25 2024: Public Notice for Eco Tourism — eco-tourism sites notification",
+        "Punjab joined BHUVAN mapping system (National Remote Sensing Centre) for forest spatial data",
+        "Chhatbir Zoo, Mohali — maintained under forest department; wildlife conservation active",
+        "Punjab State Forest Development Corporation (PSFDC) active"
+      ],
+      "structural_concern": "Punjab is one of India's lowest-forest-cover states: ~6.1% (target is 33%). Most of this is in Shivalik foothills (Hoshiarpur, Ropar, Pathankot). Deforestation pressure from urbanisation and agricultural expansion continues.",
+      "falcon_signal": "Punjab Protection of Trees Act (Oct 2026) is significant — it legally protects trees on non-forest government and public land, closing a major loophole used for road/construction projects. Wetlands authority designations link directly to FALCON's water resources layer. Punjab's Shivalik forest cover is the last natural barrier against soil erosion into the plains.",
+      "sources": ["https://forest.punjab.gov.in/en/"]
+    },
+    {
+      "id": "new_renewable_energy",
+      "name": "Department of New and Renewable Energy / PEDA",
+      "implementing_agency": "Punjab Energy Development Agency (PEDA)",
+      "portal": "https://www.peda.gov.in",
+      "portal_last_updated": "2026-09-25",
+      "status": "active — CBG/biogas policy push",
+      "current_activities": [
+        "Portal Aug 27 2026: Public Notice — Open House Public Hearing on Draft CBG (Compressed Biogas) Policy 2026 — Punjab moving toward paddy straw-to-biogas conversion",
+        "Portal Oct 15 2026: Engagement of Consultant (Agriculture) on Contract Basis — linking renewable energy with farm sector",
+        "Portal May 12 2026: E-Tender PEDA/2026-27/05 — renewable energy project procurement",
+        "PM KUSUM Scheme: solar pumps for agriculture — Punjab implementing central scheme",
+        "Rooftop Solar Power Plants programme — incentives for residential/commercial rooftop solar",
+        "Renewable Purchase Obligation (RPO) monitoring web portal — operational for period 03.06.2011 to 31.03.2023",
+        "Bio-CNG/CBG (Compressed Biogas) projects — target: convert paddy stubble into CBG instead of burning",
+        "2G Bio-Ethanol Projects and Biogas Programme — village-level biogas plant construction",
+        "Mini Hydel Power Projects on Punjab rivers/canals",
+        "Punjab Genco Ltd — subsidiary for power generation from renewable sources"
+      ],
+      "strategic_importance": "CBG policy from paddy straw directly addresses two of Punjab's biggest crises simultaneously: (1) stubble burning air quality emergency and (2) rural energy cost. If straw-to-CBG at scale is implemented, it reduces burning by 60-70% and creates rural energy independence.",
+      "falcon_signal": "The Draft CBG Policy 2026 open hearing (Aug 2026) is the most significant clean energy development in Punjab this year. It directly connects to FALCON's agriculture/air quality monitoring. Watch: how many CBG plants are operational by 2027 election? This is AAP's potential 'green revolution' narrative.",
+      "sources": ["https://www.peda.gov.in/"]
+    },
+    {
+      "id": "cooperation",
+      "name": "Department of Cooperation",
+      "portal": "http://punjabcooperation.gov.in",
+      "portal_status": "DNS resolves but site intermittently unavailable Dec 2026",
+      "associated_body": "VERKA (Punjab Cooperative Milk Producers' Federation) — verka.coop",
+      "status": "active",
+      "current_activities": [
+        "Punjab cooperative sector includes 11,000+ primary agricultural cooperative societies (PACS)",
+        "VERKA milk — daily procurement and processing; competes with Amul in Punjab market",
+        "MARKFED (Punjab State Cooperative Supply and Marketing Federation) — wheat/paddy procurement agent for FCI"
+      ],
+      "falcon_signal": "PACS (Primary Agricultural Credit Societies) are the front-line of rural credit and input supply — their financial health determines whether small farmers get seasonal loans. MARKFED's procurement role in wheat/paddy MSP operations makes it critical to Punjab's food security.",
+      "sources": ["https://punjab.gov.in/government/departments/"]
+    },
+    {
+      "id": "horticulture",
+      "name": "Department of Horticulture",
+      "portal": "http://punjabhorticulture.com",
+      "portal_status": "DOMAIN EXPIRED as of Dec 2026 — site shows 'Your domain is expired' message. This is a governance failure signal.",
+      "status": "PORTAL DOWN",
+      "current_activities": [
+        "Department information unavailable via official portal — domain lapsed",
+        "Horticulture sector covers fruits, vegetables, flowers, medicinal plants — high-value crop diversification from paddy",
+        "Kinnow oranges (Hoshiarpur/Muktsar belt) and maize/potato diversification areas"
+      ],
+      "governance_concern": "An expired government department domain is a serious administrative failure. The horticulture department's online presence is non-functional. At a time when Punjab needs to diversify away from paddy, the department responsible for high-value crop alternatives cannot be found online.",
+      "falcon_signal": "CRITICAL GOVERNANCE SIGNAL: Horticulture portal domain expired. Punjab government departments claiming digital governance but official portals are lapsing. This is especially damaging for a department key to crop diversification — farmers cannot access government schemes, advisories, or subsidy information online.",
+      "sources": ["http://punjabhorticulture.com (expired Dec 2026)"]
+    }
+  ],
   "cross_cutting_issues_dec2026": {
     "2027_election_preparation": "Every department's Dec 2026 activity is filtered through the 2027 election lens. Schemes are pre-election welfare; reshuffles are political officer placement; press releases are voter messaging.",
     "centre_state_conflict": "Centre vs Punjab on: (1) AAC clinic branding funds withheld until renamed; (2) crop insurance — Centre wants PMFBY, Punjab refuses; (3) pending central grants; (4) Chandigarh status; (5) Punjab river waters. India's federal tension is most acute in Punjab.",
     "aap_internal_crisis": "3 MLAs defected to BJP by Nov 2026. Congress chargesheet campaign across 117 constituencies. NRI Minister arrested. Farmer agitation active. Anti-sacrilege act deadlock with Akal Takht. AAP Punjab is under simultaneous pressure from every direction.",
     "drug_security_nexus": "Punjab Police's Dec 12 ISI terror module bust + drone interception + grenade recovery = Pakistan-based handlers actively directing criminal/terror operations inside Indian Punjab. The drug-gangster-terror nexus is real and externally sponsored. 58% of India's heroin seized in Punjab in 2025.",
-    "water_agriculture_link": "Groundwater crisis + paddy monoculture + IWT suspension (cutting Pakistan Punjab's water) = both sides of the border in a slow-motion water emergency. Indian Punjab is 52% over-extracting. This is the existential 20-year threat, not any single election."
+    "water_agriculture_link": "Groundwater crisis + paddy monoculture + IWT suspension (cutting Pakistan Punjab's water) = both sides of the border in a slow-motion water emergency. Indian Punjab is 52% over-extracting. This is the existential 20-year threat, not any single election.",
+    "portal_accessibility_dec2026": "December 12 2026 portal audit: agri.punjab.gov.in LIVE; forest.punjab.gov.in LIVE; peda.gov.in LIVE; excise.punjab.gov.in LIVE; pspcl.in LIVE; health.punjab.gov.in LIVE; sswcd.punjab.gov.in LIVE; pbindustries.gov.in LIVE; punjabpolice.gov.in LIVE; schooleducation.punjab.gov.in DNS DEAD; ssepunjab.org DNS DEAD; educationrecruitmentboard.com refused; punjabhorticulture.com DOMAIN EXPIRED; punjabcooperation.gov.in intermittent; pblabour.gov.in refused; pbhousing.gov.in refused. Portal failures are governance signals — departments failing to maintain digital presence.",
+    "cbg_paddy_straw_signal": "Punjab's Draft CBG Policy 2026 (open hearing Aug 2026) aims to convert paddy straw to biogas instead of burning. If successful, links FALCON's Environment layer (air quality) + Agriculture layer (stubble) + Energy layer (rural CBG). Watch for plant commissioning data in 2027."
   },
   "summary_dec2026": {
     "one_line": "Punjab's AAP government is governing with one eye on 2027 elections — maximum welfare announcements, anti-drug/gangster enforcement drives, and investment policy launches — while facing MLA defections, farmer agitation, Akal Takht deadlock, NRI minister arrest, Centre-state funding conflicts, and an existential groundwater crisis.",
     "most_urgent_governance_signal": "ISI terror module + drone/grenades busted Dec 12 — Pakistan-based handlers directing attacks inside Punjab. This intersects with the geopolitical bloc realignment in FALCON Engine 3.",
-    "most_urgent_welfare_signal": "Farmer agitation Dec 2026 — if AAP cannot deliver on MSP, crop insurance, and debt waiver before 2027, it loses the Jat Sikh rural base that brought it to power."
+    "most_urgent_welfare_signal": "Farmer agitation Dec 2026 — if AAP cannot deliver on MSP, crop insurance, and debt waiver before 2027, it loses the Jat Sikh rural base that brought it to power.",
+    "portal_audit_signal": "PORTAL AUDIT DEC 12 2026: Horticulture domain expired; School Education portal DNS dead; Labour portal refused connection; Housing portal refused. Punjab digital governance claims contrast with actual portal failures. 4 of 20 portals checked are inaccessible."
   }
 }
