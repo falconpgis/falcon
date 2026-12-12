@@ -162,11 +162,10 @@
       "School Education / SSA: https://www.ssapunjab.org/ — LIVE (Mission Samarth 4.0, PSTET-2, 832 ETT posts, 1007 SSA regularisation active Dec 2026)",
       "Labour: https://pblabour.gov.in/ — LIVE (Punjab OSHWC Rules 2026 Gazette Notified; new minimum wages May 2026; brick kiln piece rates revised; BOCW construction worker registration; Labour Welfare Board 57th meeting Apr 2026)",
       "NIC Punjab (IT backbone): https://pbsc.nic.in/ — LIVE (Punjab Sports Portal launched; Unified Sanction Management System launched; e-Sanad in School Education Board; DPDP Act implementation workshop; maintains IHRMS/IFMS/eOffice/e-Labour for all Punjab depts)",
-      "Education Recruitment Directorate: https://erd.punjab.gov.in/ — LIVE and extremely active Dec 2026 (Head Teacher station allocation Dec 11; Lecturer Cadre station allocation Dec 10; 4161 Master Cadre appointments Dec 2; 5994 ETT teacher appointment letters Nov 24; 2000 PTI Primary Cadre posts; 250 Art & Craft teachers; Special Educator 393+332 posts)"
+      "Education Recruitment Directorate: https://erd.punjab.gov.in/ — LIVE and extremely active Dec 2026 (Head Teacher station allocation Dec 11; Lecturer Cadre station allocation Dec 10; 4161 Master Cadre appointments Dec 2; 5994 ETT teacher appointment letters Nov 24; 2000 PTI Primary Cadre posts; 250 Art & Craft teachers; Special Educator 393+332 posts)",
+      "Housing/Urban Dev (PUDA): https://www.puda.gov.in/ — LIVE; covers 7 regional bodies (PUDA, GMADA Mohali, GLADA Ludhiana, BDA Bathinda, JDA Jalandhar, ADA Amritsar, PDA Patiala); property records, new schemes, master plans, colony approvals; no active citizen announcements Dec 2026"
     ],
-    "portals_unverified_alternate_urls_may_exist": [
-      "Housing: pbhousing.gov.in refused (may be at housing.punjab.gov.in or gidapunjab.gov.in)"
-    ],
+    "portals_unverified_alternate_urls_may_exist": [],
     "methodology_note": "All portals found via Google search by user — scraper used assumed domain names which failed. Correct approach: search '[dept name] punjab gov' or check punjab.gov.in/government/departments/ official list.",
     "note": "All 'down' portals need manual URL verification — scraper used assumed domain names. Cross-check via punjab.gov.in/government/departments/ official list before classifying as dead.",
     "key_policy_developments": [
