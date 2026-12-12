@@ -181,7 +181,12 @@
         "300-unit free electricity per month for all domestic consumers continues FY 2026-27",
         "PSERC tariff order 2026-27: domestic rate above 300 units = ₹7.05/unit (down from ₹7.75); electricity rates cut for FY 2026-27",
         "Cliff effect: consuming 1 unit over 300 wipes out entire subsidy — full month billed at ₹7.05/unit",
-        "PSPCL financial stress: subsidy burden estimated at ₹7,000-9,000 crore annually; Centre-Punjab standoff on payment"
+        "PSPCL financial stress: subsidy burden estimated at ₹7,000-9,000 crore annually; Centre-Punjab standoff on payment",
+        "PSPCL Latest (Dec 2026): Apprenticeship Training Lineman Trade 2026-27 — online registration delayed; JE/Electrical CRA 316/26 exam scheduled 09.07.2026",
+        "Document checking for AM/HR CRA 304/24 scheduled 12.01.2026; JE/Electrical CRA 303/24 candidates called",
+        "Blacklistings: M/s H.S. Electrical Contractors Sangrur; M/s ECS Industries Vadodara (upto 02.03.2028); M/s Ambernath Transformers and Electricals",
+        "Modern Multistorey Office Building at Hall Gate Complex Amritsar: Expression of Interest for Architectural Consultants floated",
+        "Biometric verification at joining for ALM post CRA 312/25 — public notice issued"
       ],
       "structural_issue": "Free electricity is Punjab's most expensive welfare promise. PSPCL is in perpetual financial stress. Agricultural tubewells are subsidised separately — the combination makes Punjab's power sector one of India's most fiscally strained utilities.",
       "falcon_signal": "If AAP reduces the free electricity scheme (even slightly) before 2027 election, it will be used as a U-turn charge. If it continues, PSPCL debt deepens. The cliff-effect at 300 units creates a perverse incentive — households consume exactly 300 units or dramatically below, distorting energy market.",
@@ -218,15 +223,18 @@
     {
       "id": "revenue",
       "name": "Revenue, Rehabilitation and Disaster Management Department",
-      "minister": "Bram Shankar Jimpa",
-      "portal": "https://jamabandi.punjab.gov.in / https://easyjamabandi.punjab.gov.in",
+      "minister": "Hardip Singh Mundian (Revenue); Bram Shankar Jimpa (Rehabilitation & Disaster Mgmt)",
+      "acs": "Jaspreet Talwar IAS",
+      "portal": "https://revenue.punjab.gov.in | https://jamabandi.punjab.gov.in | https://easyjamabandi.punjab.gov.in",
+      "portal_last_updated": "2026-12-08",
       "status": "active",
       "current_activities": [
-        "Land records 99% digitised — revenue villages covered under DILRMP",
-        "Main portal: jamabandi.punjab.gov.in — search by owner name, khewat, khatauni, khasra number",
-        "EasyJamabandi portal (easyjamabandi.punjab.gov.in) launched Jun 2025 — simplified citizen interface",
-        "467 revenue courts active; 1.70 lakh cases registered on the Revenue Courts portal",
-        "Mutation process digital — pherd (certified copy) delivery through portal"
+        "What's New (Dec 2026): 'Simplification of language in registration of property (Model Sale Deed Format)' — new standardised sale deed template issued",
+        "Public Notice: NT (Naib Tehsildar) Paper Feb 2026 Rechecking/Revaluation Result released 05 Sep 2026",
+        "Punjab Urban SVAMITVA Project: geospatial survey tender floated — drone mapping of urban habitation land parcels",
+        "Advisory on e-registration receipt locking/unlocking issued to registration offices statewide",
+        "Land records 99% digitised — 467 revenue courts active; 1.70 lakh cases registered on Revenue Courts portal",
+        "EasyJamabandi portal (easyjamabandi.punjab.gov.in) for simplified citizen land record search"
       ],
       "pending_issues": [
         "Shamlat deh (common village land) encroachment cases unresolved in many villages",
@@ -243,13 +251,19 @@
       "id": "social_security",
       "name": "Social Security and Women & Child Development Department",
       "minister": "Dr. Baljit Kaur",
+      "director": "Dr. Shena Aggarwal IAS",
+      "admin_secretary": "Gurkirat Kirpal Singh IAS",
       "portal": "https://sswcd.punjab.gov.in",
+      "portal_last_updated": "2026-12-11",
+      "helplines": {"women": "181, 1091", "child": "1098", "senior_citizen": "14567", "cara_desk": "1800-11-1311"},
       "status": "active — flagship scheme launched 2026",
       "current_activities": [
+        "Latest (Dec 2026): Recruitment for 01 Contractual State Coordinator (UDID) Punjab — advertised",
         "Mukh Mantri Mawan Dheeyan Satkar Yojana (Apr 2, 2026 gazette notification): ₹1,000/month for general women; ₹1,500/month for SC women — DBT to Aadhaar-linked account; estimated 97% of adult women eligible",
         "Widowed and Destitute Women Pension Scheme: 6.91 lakh beneficiaries; ₹305 crore released in 2026",
         "Old Age Pension, Divyang Pension — existing schemes continue",
-        "ICDS (Integrated Child Development Services) — anganwadi network"
+        "ICDS (Integrated Child Development Services) — anganwadi network",
+        "UDID (Unique Disability ID) programme — state coordinator being appointed for implementation"
       ],
       "falcon_signal": "The ₹1,000/month women's scheme is AAP's big pre-election welfare announcement for 2027 — mirroring the AAP Delhi model. With 97% of women eligible, this is a universal basic income in everything but name. Watch for: payment irregularities, Aadhaar-linkage exclusions of marginalised women, and whether funding is sustainable in Punjab's fiscal condition.",
       "sources": [
