@@ -152,18 +152,19 @@
     "date": "2026-12-12",
     "source": "FALCON dept-scraper — live portal visit of all 53 Punjab govt department websites",
     "critical_signal": {
-      "finding": "Punjab Horticulture Department domain (punjabhorticulture.com) EXPIRED — website dead as of Dec 12 2026",
-      "significance": "Horticulture is Punjab's #1 structural priority for crop diversification away from paddy-wheat monoculture. The department responsible cannot maintain its own website. This is a governance failure at the most critical juncture for Punjab's agricultural transition.",
-      "falcon_signal": "Dead horticulture portal = no crop diversification communications, no scheme updates to farmers, no procurement information. Cross-reference with MSP protests — farmers demanding non-wheat/paddy MSP have no government counterpart they can reach online."
+      "finding": "Several scraped domain names did not resolve — but departments may be using different/alternate URLs. punjabhorticulture.com (private domain) is expired, but actual horticulture portal is live at punjabagro.gov.in/horticulture/ (PAGREXCO under Punjab Agro Industries Corporation).",
+      "lesson": "Punjab government departments often use non-obvious domains — not always dept.punjab.gov.in. Scraper assumed standard naming; some portals need manual URL verification.",
+      "horticulture_actual": "https://punjabagro.gov.in/horticulture/ — LIVE. PAGREXCO active: 6 pack-houses across Punjab, tie-ups with BigBasket/Bijak/Wegrow, Kinnow export marketing under 'Five Rivers' brand.",
+      "falcon_signal": "Horticulture IS functioning — PAGREXCO is the operational arm. The domain confusion (private punjabhorticulture.com vs govt punjabagro.gov.in) is itself a governance signal: farmers googling the dept find a dead site first."
     },
-    "portals_down": [
-      "punjabhorticulture.com — DOMAIN EXPIRED (most critical)",
-      "schooleducation.punjab.gov.in — DNS not resolving",
-      "ssepunjab.org — DNS not resolving",
-      "educationrecruitmentboard.com — connection refused",
-      "pblabour.gov.in — refused",
-      "pbhousing.gov.in — refused"
+    "portals_unverified_alternate_urls_may_exist": [
+      "schooleducation.punjab.gov.in — DNS not resolving (may be at different subdomain or punjab.gov.in page)",
+      "ssepunjab.org — DNS not resolving (SSE = Samagra Shiksha — may be under NIC or edu.punjab.gov.in)",
+      "educationrecruitmentboard.com — connection refused (may be at pseb.ac.in or nic.in domain)",
+      "pblabour.gov.in — refused (may be at labour.punjab.gov.in or nic domain)",
+      "pbhousing.gov.in — refused (may be at housing.punjab.gov.in)"
     ],
+    "note": "All 'down' portals need manual URL verification — scraper used assumed domain names. Cross-check via punjab.gov.in/government/departments/ official list before classifying as dead.",
     "key_policy_developments": [
       {
         "dept": "PEDA (Renewable Energy)",
@@ -235,7 +236,7 @@
       "Canada-India FTA without Nijjar accountability = diaspora leverage declining",
       "Punjab farmer anger unresolved = Jat Sikh rural base alienated from all parties",
       "SGPC election 15 years overdue = weakest institutional capacity at moment of maximum external pressure",
-      "Punjab Horticulture dept domain expired = no crop diversification communications at moment farmers most need guidance on alternative crops"
+      "Punjab Horticulture search confusion: private punjabhorticulture.com domain expired; actual dept is at punjabagro.gov.in/horticulture — farmers googling 'Punjab Horticulture' hit a dead site first, a discoverability failure at the moment they most need guidance"
     ],
     "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement; Khalsa Aid $500k award signals global humanitarian brand strength. Punjab CBG Policy 2026 (paddy straw to biogas) is the most substantive environmental-economic initiative seen in years."
   },
