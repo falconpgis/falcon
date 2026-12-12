@@ -148,8 +148,65 @@
       }
     ]
   },
+  "portal_audit_dec2026": {
+    "date": "2026-12-12",
+    "source": "FALCON dept-scraper — live portal visit of all 53 Punjab govt department websites",
+    "critical_signal": {
+      "finding": "Punjab Horticulture Department domain (punjabhorticulture.com) EXPIRED — website dead as of Dec 12 2026",
+      "significance": "Horticulture is Punjab's #1 structural priority for crop diversification away from paddy-wheat monoculture. The department responsible cannot maintain its own website. This is a governance failure at the most critical juncture for Punjab's agricultural transition.",
+      "falcon_signal": "Dead horticulture portal = no crop diversification communications, no scheme updates to farmers, no procurement information. Cross-reference with MSP protests — farmers demanding non-wheat/paddy MSP have no government counterpart they can reach online."
+    },
+    "portals_down": [
+      "punjabhorticulture.com — DOMAIN EXPIRED (most critical)",
+      "schooleducation.punjab.gov.in — DNS not resolving",
+      "ssepunjab.org — DNS not resolving",
+      "educationrecruitmentboard.com — connection refused",
+      "pblabour.gov.in — refused",
+      "pbhousing.gov.in — refused"
+    ],
+    "key_policy_developments": [
+      {
+        "dept": "PEDA (Renewable Energy)",
+        "finding": "Draft CBG Policy 2026 — paddy straw to Compressed Biogas; public hearing Aug 2026",
+        "significance": "If implemented, converts Punjab's largest air-pollution source (paddy stubble burning) into an energy asset. Most significant clean energy + air quality development of the year.",
+        "falcon_signal": "Engine 2 signal: if CBG policy advances, stubble-burning fire detections (NASA FIRMS) should decline in Oct-Nov 2027 harvest season. FALCON can test this."
+      },
+      {
+        "dept": "Forest Department",
+        "finding": "Punjab Protection of Trees Act 2025 notified Oct 2026 — legal protection for trees on all government and public land",
+        "significance": "Expands tree protection beyond forest areas into roadsides, canals, public institutions. First significant forest governance action in years.",
+        "falcon_signal": "Engine 2: baseline for NDVI satellite comparison — does tree cover on public land increase post-Act?"
+      },
+      {
+        "dept": "Agriculture Department",
+        "finding": "AgriStack farmer registration launched Oct 2026 — digital farmer ID database being built",
+        "significance": "Foundation for direct benefit transfer, subsidy targeting, crop insurance digitalisation. Will reshape how Punjab farmers interface with state.",
+        "falcon_signal": "If AgriStack data becomes open, it would be a transformative FALCON layer — field-level farmer mapping for the first time."
+      },
+      {
+        "dept": "Industries",
+        "finding": "Punjab Right to Business (Amendment) Act 2025 in force; RAMP RBSM buyer-seller meets Ludhiana Dec 10-12 2026",
+        "significance": "Business ease reforms active; Ludhiana industrial belt showing activity.",
+        "falcon_signal": "Engine 4: watch MSME registration rates and IIP for Punjab post-Right to Business Act."
+      }
+    ],
+    "departments_with_live_data_verified": [
+      "Agriculture (agri.punjab.gov.in)",
+      "Forest (forest.punjab.gov.in)",
+      "PEDA (peda.gov.in)",
+      "Excise & Taxation (excise.punjab.gov.in)",
+      "PSPCL/Power (pspcl.in)",
+      "Industries (pbindustries.gov.in)",
+      "Revenue (revenue.punjab.gov.in)",
+      "Social Security & WCD (sswcd.punjab.gov.in)",
+      "Punjab Police (punjabpolice.gov.in)",
+      "Medical Education & Research"
+    ]
+  },
   "monitoring_flags": {
     "this_week": [
+      "Punjab Horticulture domain expired — will it be renewed? Contact info for DHPE for direct verification",
+      "CBG Policy 2026 (PEDA) — has the draft been finalised after Aug public hearing? Is it notified?",
       "Pakistan Punjab NOTAM activity — any new Chinese/Turkish military flights into Nur Khan or Masroor",
       "Modi-Carney FTA announcement text — does it include agriculture? Does it mention Nijjar?",
       "Nijjar Federal Court intelligence secrecy hearing outcome",
@@ -177,9 +234,10 @@
       "China-Pakistan Karakoram 2026 + Nur Khan flights = two-front scenario operationally pre-staged at Punjab corridor",
       "Canada-India FTA without Nijjar accountability = diaspora leverage declining",
       "Punjab farmer anger unresolved = Jat Sikh rural base alienated from all parties",
-      "SGPC election 15 years overdue = weakest institutional capacity at moment of maximum external pressure"
+      "SGPC election 15 years overdue = weakest institutional capacity at moment of maximum external pressure",
+      "Punjab Horticulture dept domain expired = no crop diversification communications at moment farmers most need guidance on alternative crops"
     ],
-    "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement; Khalsa Aid $500k award signals global humanitarian brand strength"
+    "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement; Khalsa Aid $500k award signals global humanitarian brand strength. Punjab CBG Policy 2026 (paddy straw to biogas) is the most substantive environmental-economic initiative seen in years."
   },
   "archive": []
 }
