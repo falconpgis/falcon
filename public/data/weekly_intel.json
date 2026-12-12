@@ -160,10 +160,11 @@
     "portals_verified_alternate_urls": [
       "Horticulture: https://punjabagro.gov.in/horticulture/ — LIVE (PAGREXCO, Punjab Agro Industries Corp)",
       "School Education / SSA: https://www.ssapunjab.org/ — LIVE (Mission Samarth 4.0, PSTET-2, 832 ETT posts, 1007 SSA regularisation active Dec 2026)",
-      "Labour: https://pblabour.gov.in/ — LIVE (Punjab OSHWC Rules 2026 Gazette Notified; new minimum wages May 2026; brick kiln piece rates revised; BOCW construction worker registration; Labour Welfare Board 57th meeting Apr 2026)"
+      "Labour: https://pblabour.gov.in/ — LIVE (Punjab OSHWC Rules 2026 Gazette Notified; new minimum wages May 2026; brick kiln piece rates revised; BOCW construction worker registration; Labour Welfare Board 57th meeting Apr 2026)",
+      "NIC Punjab (IT backbone): https://pbsc.nic.in/ — LIVE (Punjab Sports Portal launched; Unified Sanction Management System launched; e-Sanad in School Education Board; DPDP Act implementation workshop; maintains IHRMS/IFMS/eOffice/e-Labour for all Punjab depts)"
     ],
     "portals_unverified_alternate_urls_may_exist": [
-      "Education Recruitment Board: educationrecruitmentboard.com refused (may be at pseb.ac.in or nic.in domain)",
+      "Education Recruitment Board: educationrecruitmentboard.com refused (may be at pseb.ac.in or separate NIC domain)",
       "Housing: pbhousing.gov.in refused (may be at housing.punjab.gov.in)"
     ],
     "note": "All 'down' portals need manual URL verification — scraper used assumed domain names. Cross-check via punjab.gov.in/government/departments/ official list before classifying as dead.",
