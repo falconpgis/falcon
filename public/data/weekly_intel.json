@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "source": "FALCON Weekly Intelligence — Geopolitical Signals Affecting Sikhs",
+    "description": "Rolling weekly digest of global news directly or indirectly affecting Sikhs and Punjab. Updated each week. Analyst-curated from CBC, Al Jazeera, Tribune India, Outlook India, Dawn, kbssidhu, Globe and Mail, Eurasia Review and other sources.",
+    "week_ending": "2026-12-12",
+    "analyst_note": "Events rated by direct Sikh impact: HIGH = immediate; MEDIUM = structural; LOW = background signal"
+  },
+  "current_week": {
+    "week_ending": "2026-12-12",
+    "headline": "Modi in Canada — Sikh protests live; Hague rejects India's Indus Treaty suspension; Punjab farmers blockade CM rally; Amritpal to contest 2027 from Dhuri",
+    "stories": [
+      {
+        "id": "modi_canada_dec2026",
+        "title": "Modi's Canada Visit — Free Trade Deal vs Nijjar Accountability",
+        "date": "2026-12-11",
+        "impact": "HIGH",
+        "actor": "India + Canada",
+        "summary": "PM Modi arrived in Canada Dec 11 for a 2-day visit. India-Canada Free Trade Agreement taking 'final shape' per Modi's Toronto rally. 60+ civil society groups including Sikh organisations wrote to PM Carney calling engagement without Nijjar accountability 'appeasement'. BC Sikh activists travelled to Toronto to protest. Carney declined to attend Modi's Friday rally — World Sikh Organisation welcomed the decision. Large protests outside events.",
+        "nijjar_dimension": "Four Indian nationals charged with murder still awaiting BC Supreme Court trial. Federal Court fight ongoing over whether intelligence evidence can be withheld. Sikh groups say any evidence withholding is denial of justice.",
+        "trade_dimension": "Canada diversifying trade away from US under Carney. India-Canada FTA would be significant for Punjab agricultural exports (wheat, rice) if it includes agricultural provisions.",
+        "sikh_impact": "Direct — the Nijjar trial and Indian state interference in Sikh diaspora life is the core issue. The FTA normalises the relationship without justice delivered. Sikh diaspora is the swing constituency Canada-India relations cannot ignore.",
+        "falcon_signal": "Diplomatic normalisation without Nijjar accountability = signal that diaspora leverage is declining. Watch for trade deal language on agriculture and human rights clauses.",
+        "sources": [
+          "https://www.cbc.ca/news/canada/british-columbia/modi-canada-visit-reaction-9.7453675",
+          "https://www.malaymail.com/news/world/2026/12/11/modi-visits-canada-as-sikh-groups-accuse-carney-of-appeasement-over-nijjar-killing/246832",
+          "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora",
+          "https://wtop.com/world/2026/12/indias-modi-visits-canada-with-a-free-trade-deal-in-sight-2-years-after-diplomatic-expulsions"
+        ]
+      },
+      {
+        "id": "hague_indus_ruling_aug2026",
+        "title": "Hague Court Rules Indus Waters Treaty Cannot Be Suspended — India Rejects",
+        "date": "2026-08-31",
+        "impact": "HIGH",
+        "actor": "India + Pakistan + PCA The Hague",
+        "summary": "Permanent Court of Arbitration (PCA) ruled Aug 31 2026 that the 1960 Indus Waters Treaty 'remains fully in force.' The court said the word 'abeyance' does not appear in the treaty and has no standing in treaty law. India's unilateral suspension was rejected on every ground. Interim measures restrict India's Ratle hydropower project construction on the Chenab River. India rejected the ruling, saying the PCA has no jurisdiction. India did not participate in proceedings.",
+        "pakistan_nuclear_threat": "Dec 11 2026: Pakistan Defence Minister Khawaja Asif warned of potential 'nuclear holocaust' over the water dispute. PM Modi dismissed nuclear threats as empty bluffs. India's MEA says 'absolutely no change' — treaty stays in abeyance pending Pakistani action on cross-border terrorism.",
+        "india_legal_position": "India contests PCA jurisdiction entirely. MEA: Pakistan's actions constitute a fundamental breach justifying abeyance. India is building Kishenganga and Ratle projects regardless.",
+        "sikh_impact": "MEDIUM-HIGH — Chenab River flows through Indian Punjab before entering Pakistan. Indian Punjab farmers' water security is affected by any hydropower projects on the Chenab. Long-term: if the dispute escalates to renewed military posturing, Punjab border districts bear the first impact.",
+        "falcon_signal": "India-Pakistan water standoff now has an international legal dimension India cannot fully control. If Pakistan gets third-party support (China, SCO) to enforce the ruling, pressure on the Punjab border increases.",
+        "sources": [
+          "https://www.aljazeera.com/news/2026/8/31/india-rejects-hague-court-order-to-restore-indus-waters-pact-with-pakistan",
+          "https://www.aljazeera.com/news/2026/9/1/pakistan-wins-indus-waters-battle-at-the-hague-but-india-threat-remains",
+          "https://www.eurasiareview.com/11122026-the-indus-waters-treaty-and-the-future-of-south-asian-stability-oped/",
+          "https://www.newsbytesapp.com/news/world/pakistans-khawaja-asif-warns-nuclear-holocaust-over-indus-waters-treaty/tldr"
+        ]
+      },
+      {
+        "id": "punjab_farmer_protests_dec2026",
+        "title": "Punjab Farmers Blockade CM Mann Rally, SKM Protests at CM Residence",
+        "date": "2026-12-12",
+        "impact": "MEDIUM",
+        "actor": "Punjab farmers + SKM + AAP government",
+        "summary": "Dec 12: SKM protested outside CM Bhagwant Mann's residence in Sangrur demanding guaranteed MSP procurement for crops beyond wheat and paddy, one-time loan settlement scheme, and agro-based industries for crop diversification. Dec 10: Farmers broke through barricades at a Mann rally in Tarn Taran; demands included MSP on all crops, loan waiver, flood compensation, action on drugs and unemployment. Farm leaders warned of 'serious consequences.'",
+        "aap_response": "AAP won 44 of 52 wards in Dec 5 municipal polls (Patiala, Baghapurana, Dharamkot) — Mann claims political mandate. But farm anger is structurally unresolved.",
+        "msp_context": "India's MSP system guarantees procurement prices for wheat and paddy but not for basmati, maize, moong, mustard, potatoes. Punjab farmers want legal guarantee covering all crops. This demand has been unmet since the 2020-21 farm laws protest. The India-Canada trade deal (if it excludes agricultural provisions) will make no difference.",
+        "sikh_impact": "HIGH — Punjab's Sikh peasant class (Jat Sikhs form the core of SAD, AAP rural base, and farm protest leadership) is the demographic most directly affected. Farm debt → migration → demographic hollowing of rural Punjab = existential civilisational threat.",
+        "falcon_signal": "Punjab bandh and farmer blockades = Engine 4 distress signal. Cross-reference with Doaba Distress Index and ACLED farm-related incidents.",
+        "sources": [
+          "https://chinimandi.com/punjab-skm-protests-outside-cm-manns-residence-seeks-higher-cane-price",
+          "https://tribuneindia.com/news/amritsar/angry-farmers-march-towards-cms-rally-venue-say-govt-blind-to-their-demands",
+          "https://www.global-agriculture.com/india-region/punjab-farmers-plan-five-day-protest-over-msp-power-and-fertilizer/"
+        ]
+      },
+      {
+        "id": "amritpal_2027_election_plans",
+        "title": "Amritpal Singh Plans to Contest 2027 Punjab Polls from Dhuri — vs Bhagwant Mann",
+        "date": "2026-11-27",
+        "impact": "MEDIUM",
+        "actor": "Waris Punjab De + Amritpal Singh",
+        "summary": "Akali Dal (Waris Punjab De) projects jailed MP Amritpal Singh as CM face for 2027 Punjab Assembly election. Plans to field him from two constituencies: Dhuri (Malwa — where CM Bhagwant Mann has his seat) and Khem Karan (Majha). Party's parliamentary board to finalise seats. First list of 20 candidates being prepared. Father running ground activities while Amritpal remains jailed in Dibrugarh (Assam) under NSA in connection with 2023 Ajnala police station attack case.",
+        "electoral_context": "Amritpal won Khadoor Sahib in 2024 LS election with 4,04,430 votes, defeating Congress by 1,97,120 votes — a large margin. But assembly election dynamics are different from Lok Sabha. His vote may not transfer across Punjab seats.",
+        "aap_mla_defections": "Two AAP MLAs defected in early December: Gurdit Singh Sekhon to SAD (Dec 1), Jagroop Singh Gill to BJP (Dec 3) — signals further AAP erosion ahead of 2027.",
+        "sikh_impact": "MEDIUM-HIGH — if Amritpal's candidacy consolidates Majha Panthic vote, it could fracture AAP's 2022 coalition. A Waris Punjab De vote-split could benefit SAD or Congress. The 2027 Punjab election is the most consequential for Sikh institutional interests in a decade.",
+        "falcon_signal": "Watch: will Amritpal be released from NSA detention before the 2027 election? If yes, Waris Punjab De becomes a significant force. If no, they run on the martyrdom narrative — which also mobilises.",
+        "sources": [
+          "https://www.outlookindia.com/elections/waris-punjab-de-the-rise-of-amritpal-singhs-political-outfit-and-its-stakes-in-punjabs-2027-assembly-elections",
+          "https://www.outlookindia.com/elections/punjab-heads-to-the-polls-the-key-political-developments-shaping-the-2027-contest",
+          "https://www.truescoopnews.com/know-your-vote/where-is-amritpal-now-jailed-mps-2027-poll-plans-put-waris-punjab-de-in-political-spotlight"
+        ]
+      },
+      {
+        "id": "nijjar_trial_intelligence_secrecy",
+        "title": "Nijjar Murder Trial — Federal Court Fight Over Intelligence Secrecy",
+        "date": "2026-04",
+        "impact": "HIGH",
+        "actor": "Canada + India + Sikh diaspora",
+        "summary": "Four Indian nationals charged with Hardeep Singh Nijjar's murder (June 2023) are awaiting trial in BC Supreme Court, expected to start as early as summer 2027. A parallel Federal Court proceeding is determining whether sensitive intelligence evidence can be withheld from the trial — Canada's Attorney General argues disclosure would harm national security and international relations. Sikh organisations say any withholding of evidence is denial of justice.",
+        "canada_csis": "Canada's CSIS assessment (May 2026) stated India uses 'surveillance and other coercive tactics' against critics on Canadian soil — the same framework under which Nijjar was killed.",
+        "diplomatic_framing": "Modi's Canada visit (Dec 11-12) is being read by Sikh groups as Canada prioritising trade over accountability. India continues to deny all allegations.",
+        "sikh_impact": "HIGH — Nijjar's killing was the first documented assassination of a Sikh leader on Western soil since the Air India bombing (1985). Its judicial outcome sets the precedent for state accountability for violence against Sikhs in the diaspora.",
+        "falcon_signal": "Federal Court intelligence secrecy decision = key inflection. If intelligence is withheld, the trial may produce acquittals even with evidence of Indian state involvement — a massive blow to diaspora safety.",
+        "sources": [
+          "https://www.theglobeandmail.com/canada/article-legal-experts-to-advise-court-on-sensitive-intelligence-tied-to-nijjar/",
+          "https://www.scmp.com/week-asia/politics/article/3353121/canada-labels-sikh-extremism-threat-while-accusing-india-meddling"
+        ]
+      },
+      {
+        "id": "cpec_pakistan_afghanistan_dec2026",
+        "title": "CPEC Under Pressure — Baloch Attacks Continue, Pakistan-Afghanistan Border Closed",
+        "date": "2026-10",
+        "impact": "LOW",
+        "actor": "China + Pakistan + Baloch Liberation Army + Afghanistan",
+        "summary": "CPEC security deteriorating on multiple fronts. Baloch Liberation Army (BLA) systematically targeting Chinese nationals and CPEC infrastructure. Pakistan-Afghanistan tensions and military clashes; Afghanistan closed Torkham border threatening CPEC. China exploring Wakhan Corridor alternative route to Afghanistan bypassing Pakistan. Pakistan has deployed 6,000 Punjab police SPUs specifically for CPEC corridor security. China spending resources on guarding CPEC, not just building it.",
+        "india_dimension": "If CPEC destabilises, Pakistan's economy weakens — which paradoxically may increase desperation moves against India's Punjab frontier. India is building Chabahar (Iran) + INSTC as counter-corridors. MEA rejected any CPEC reference in India-Pakistan or China-Pakistan diplomatic statements.",
+        "sikh_impact": "LOW-MEDIUM — CPEC infrastructure runs 20-50km from Indian Punjab border in some segments. Any Pakistani military redeployment from CPEC security duties to the Punjab border changes India's threat calculus. Punjab border farmer communities in Ferozepur, Fazilka, Amritsar districts are the first affected.",
+        "falcon_signal": "Monitor: ACLED incidents in Pakistani Punjab for signs of BLA operating north of Balochistan (new escalation pattern). CPEC disruption + IWT suspension = double pressure on Pakistan's Punjab economy.",
+        "sources": [
+          "https://asiatimes.com/2026/10/afghan-road-to-china-tests-pakistans-power-and-leverage/",
+          "https://eastasiaforum.org/2025/11/29/pakistan-afghanistan-conflict-tests-chinas-regional-influence/",
+          "https://www.isdp.eu/wp-content/uploads/2026/08/Stockholm-Paper-Noose1_Aug-23.pdf"
+        ]
+      }
+    ]
+  },
+  "monitoring_flags": {
+    "this_week": [
+      "Modi-Carney FTA announcement text — does it include agriculture? Does it mention Nijjar?",
+      "Nijjar Federal Court intelligence secrecy hearing outcome",
+      "Punjab farmers — will the Dec 30 bandh proceed? Who joins SKM?",
+      "Amritpal Singh NSA detention status — any extension or release signal?",
+      "Hague Indus ruling enforcement mechanism — will Pakistan take to UN Security Council?",
+      "SGPC Chief Commissioner appointment — has anyone been named post-Justice Saron denial?"
+    ],
+    "longer_term": [
+      "India-Canada FTA ratification process — will Sikh organisations lobby Parliament against it?",
+      "Nijjar trial start date confirmation (summer 2027?)",
+      "Punjab 2027 election date — EC announcement expected Q1 2027",
+      "Amritpal release from NSA — any HC hearing?",
+      "IWT arbitration: will India face third-party enforcement pressure (China, SCO)?",
+      "Waris Punjab De candidate list — full 117-seat strategy?"
+    ]
+  },
+  "scci_signals_this_week": {
+    "direction": "deteriorating",
+    "factors": [
+      "Canada-India FTA without Nijjar accountability = diaspora leverage declining",
+      "Punjab farmer anger unresolved = Jat Sikh rural base alienated from all parties",
+      "AAP MLA defections (SAD, BJP) = 2027 political fragmentation accelerating",
+      "Amritpal still jailed = Panthic political energy bottled",
+      "Hague ruling rejected by India = no international legal relief on IWT"
+    ],
+    "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement"
+  },
+  "archive": []
+}

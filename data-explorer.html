@@ -264,6 +264,7 @@ const SOURCES = [
   { id:'sgpc_inst',     group:'Intelligence',label:'SGPC Institutional',    file:'public/data/sgpc_institutional.json',           src:'FALCON Engine 5',  type:'custom-sgpc' },
   { id:'civ_analysis',  group:'Intelligence',label:'Civilisational Analysis',file:'public/data/punjab_civilisational_analysis.json',src:'FALCON Analyst', type:'custom-civ-analysis' },
   { id:'global_moves', group:'Intelligence',label:'Global Power Moves',      file:'public/data/global_moves_punjab.json',               src:'FALCON Engine 3', type:'custom-global-moves' },
+  { id:'weekly_intel', group:'Intelligence',label:'Weekly Intel Digest',     file:'public/data/weekly_intel.json',                      src:'FALCON Analyst',  type:'custom-weekly-intel' },
 ];
 
 const GROUP_COLORS = {
@@ -671,6 +672,27 @@ function parseSource(src, raw) {
       add('Monitoring Priority', '→', item);
     }
     return { rows, generated: raw.meta?.updated || '' };
+  }
+
+  if (type === 'custom-weekly-intel') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    const cw = raw.current_week || {};
+    add('Week', 'Week ending', cw.week_ending);
+    add('Week', 'Headline', cw.headline);
+    for (const story of (cw.stories || [])) {
+      const sec = `[${story.impact}] ${story.actor}`;
+      add(sec, story.date + ' — ' + story.title, story.summary);
+      if (story.sikh_impact) add(sec, 'Sikh impact', story.sikh_impact);
+      if (story.falcon_signal) add(sec, 'FALCON signal', story.falcon_signal);
+    }
+    const mf = raw.monitoring_flags || {};
+    for (const item of (mf.this_week || [])) add('Monitor This Week', '→', item);
+    const scci = raw.scci_signals_this_week || {};
+    if (scci.direction) add('SCCI Direction', 'Trend', scci.direction);
+    for (const f of (scci.factors || [])) add('SCCI Direction', '↓', f);
+    if (scci.one_positive) add('SCCI Direction', '↑ Positive', scci.one_positive);
+    return { rows, generated: raw.meta?.week_ending || '' };
   }
 
   return { rows: [], generated: '' };
