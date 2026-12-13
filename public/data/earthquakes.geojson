@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797088269000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-12&endtime=2026-12-12&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1797170061000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-13&endtime=2026-12-13&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -10,6 +10,49 @@
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "77 km NNW of Bela, Pakistan",
+        "time": 1797089375461,
+        "updated": 1797102068040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5vh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u5vh",
+        "ids": ",us7000u5vh,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 9.077,
+        "rms": 0.72,
+        "gap": 218,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 77 km NNW of Bela, Pakistan",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.055,
+          26.89,
+          36.842
+        ]
+      },
+      "id": "us7000u5vh"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -872,8 +915,8 @@
     }
   ],
   "bbox": [
-    66.1182,
-    28.1854,
+    66.055,
+    26.89,
     10,
     82.4206,
     37.5834,

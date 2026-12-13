@@ -6,78 +6,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.5196,
-          31.0256
+          76.7962,
+          29.6498
         ]
       },
       "properties": {
-        "icao24": "80196f",
-        "callsign": "IGO6467",
+        "icao24": "801615",
+        "callsign": "AXB1389",
         "country": "India",
-        "altitude_ft": 29500,
-        "speed_kts": 519,
-        "heading": 148,
-        "date": "2026-12-12T15:11:08.589043Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.6276,
-          31.5326
-        ]
-      },
-      "properties": {
-        "icao24": "760a21",
-        "callsign": "FJL586",
-        "country": "Pakistan",
-        "altitude_ft": 19450,
-        "speed_kts": 77,
-        "heading": 126,
-        "date": "2026-12-12T15:11:08.589043Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.9201,
-          32.0551
-        ]
-      },
-      "properties": {
-        "icao24": "80155a",
-        "callsign": "IGO49DY",
-        "country": "India",
-        "altitude_ft": 37025,
-        "speed_kts": 58,
-        "heading": 228,
-        "date": "2026-12-12T15:11:08.589043Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.6284,
-          31.5323
-        ]
-      },
-      "properties": {
-        "icao24": "78114b",
-        "callsign": "CSN6038",
-        "country": "China",
-        "altitude_ft": 7850,
-        "speed_kts": 77,
-        "heading": 119,
-        "date": "2026-12-12T15:11:08.589043Z",
+        "altitude_ft": 22650,
+        "speed_kts": 412,
+        "heading": 178,
+        "date": "2026-12-13T13:54:20.743412Z",
         "source": "OpenSky Network"
       }
     }
