@@ -6,18 +6,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.7962,
-          29.6498
+          76.7245,
+          30.4116
         ]
       },
       "properties": {
-        "icao24": "801615",
-        "callsign": "AXB1389",
+        "icao24": "801465",
+        "callsign": "IGO7152",
         "country": "India",
-        "altitude_ft": 22650,
-        "speed_kts": 412,
+        "altitude_ft": 9075,
+        "speed_kts": 202,
+        "heading": 177,
+        "date": "2026-12-14T14:53:03.981301Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.2458,
+          31.6874
+        ]
+      },
+      "properties": {
+        "icao24": "151d4a",
+        "callsign": "AZV4026",
+        "country": "Russian Federation",
+        "altitude_ft": 35650,
+        "speed_kts": 375,
+        "heading": 322,
+        "date": "2026-12-14T14:53:03.981301Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.4034,
+          31.5795
+        ]
+      },
+      "properties": {
+        "icao24": "7609ae",
+        "callsign": "ABQ407",
+        "country": "Pakistan",
+        "altitude_ft": 3000,
+        "speed_kts": 159,
+        "heading": 334,
+        "date": "2026-12-14T14:53:03.981301Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.1757,
+          31.7629
+        ]
+      },
+      "properties": {
+        "icao24": "78149d",
+        "callsign": "CSN8069",
+        "country": "China",
+        "altitude_ft": 31975,
+        "speed_kts": 417,
+        "heading": 322,
+        "date": "2026-12-14T14:53:03.981301Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5993,
+          30.1184
+        ]
+      },
+      "properties": {
+        "icao24": "75059c",
+        "callsign": "MAS493",
+        "country": "Malaysia",
+        "altitude_ft": 29325,
+        "speed_kts": 490,
         "heading": 178,
-        "date": "2026-12-13T13:54:20.743412Z",
+        "date": "2026-12-14T14:53:03.981301Z",
         "source": "OpenSky Network"
       }
     }
