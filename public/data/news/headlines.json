@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:38:13Z",
+  "generated": "2026-12-14T17:02:47Z",
   "date": "2026-12-14",
   "source": "GDELT 2.0 + RSS aggregation",
   "articles": [
@@ -221,6 +221,69 @@
     },
     {
       "topic": "rss",
+      "title": "India says sailors missing after attack on UAE boat near Oman",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Israel’s new prime minister announces October 7 investigation",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Several killed as five-storey building collapses in DR Congo",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Galliani elected president of crisis-hit Italian Football Federation",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "School meals in Sudan become scarce, sparking fears about children’s health",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
       "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
@@ -261,69 +324,6 @@
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
       "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "kashmir",
-      "title": "Hezbollah supporters block access to Lebanon’s central bank",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Players attack referee at a Uganda match over a decision dispute",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Israeli activist takes a stand against occupation by refusing army service",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
       "date": "Mon, 14 De",
       "tone": null
     },
@@ -454,11 +454,11 @@
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "The people who really write the rules on AI",
+      "topic": "china_military",
+      "title": "Trump pitches deal to refine US oil in China as G20 opens",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
       "date": "Mon, 14 De",
       "tone": null
     },
@@ -545,6 +545,51 @@
     },
     {
       "topic": "rss",
+      "title": "UK lawmakers urge review after Prince Harry denied state-funded security",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/world/europe/article/3378057/uk-lawmakers-urge-review-after-prince-harry-denied-state-funded-security",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "David Bowie to be posthumously honoured by UN on 80th birthday",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/world/europe/article/3378053/david-bowie-be-posthumously-honoured-un-80th-birthday",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Hong Kong officials defend threshold for offence of persistent child sexual abuse",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378050/hong-kong-officials-defend-threshold-offence-persistent-child-sexual-abuse",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "Ukraine civilians killed in last 6 months up 76 per cent on 2025: UN",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378048/ukraine-civilians-killed-last-6-months-76-cent-2025-un",
+      "date": "Mon, 14 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
       "title": "Hong Kong to add 21 direct high-speed rail mainland stops, including Qingdao, Jinan",
       "source": "SCMP China",
       "domain": "www.scmp.com",
@@ -562,8 +607,8 @@
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "G20 Miami summit opens as Xi Jinping and Donald Trump prepare to meet again",
+      "topic": "russia_ukraine",
+      "title": "Xi warns G20 leaders against ‘protectionism’ ahead of bilateral meeting with Donald Trump",
       "source": "SCMP China",
       "domain": "www.scmp.com",
       "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
@@ -603,51 +648,6 @@
       "source": "SCMP China",
       "domain": "www.scmp.com",
       "url": "https://www.scmp.com/opinion/world-opinion/article/3377868/remember-jacky-liang-and-honour-asian-american-experience",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs?",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378036/will-singapores-lawrence-wong-get-time-trump-g20-talk-tariffs",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Australia remembers Bondi attack, promises to curb antisemitism",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong lawmaker defends shorter scrutiny time over HK$168b funds for 51 projects",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/politics/article/3378032/hong-kong-lawmaker-defends-shorter-scrutiny-time-over-hk168b-funds-51-projects",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Do you have what it takes to be a PLA fighter pilot? This hi-tech system can tell you",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/military/article/3377971/do-you-have-what-it-takes-be-pla-fighter-pilot-hi-tech-system-can-tell-you",
-      "date": "Mon, 14 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "From defence to civilian research, more names vanish from China’s top academy list",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/science/article/3378020/defence-civilian-research-more-names-vanish-chinas-top-academys-list",
       "date": "Mon, 14 De",
       "tone": null
     },

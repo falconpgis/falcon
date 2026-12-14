@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:23:29.156839Z",
+  "generated_at": "2026-12-14T17:13:24.321384Z",
   "source": "World Bank Open Data API",
   "countries": {
     "India": {
@@ -74,10 +74,6 @@
           "year": "2025",
           "value": 5.42
         },
-        "Population": {
-          "year": "2025",
-          "value": 255219554.0
-        },
         "Agricultural land (% of land)": {
           "year": "2024",
           "value": 47.204
@@ -101,6 +97,10 @@
         "Military expenditure (% of GDP)": {
           "year": "2025",
           "value": 2.914
+        },
+        "Foreign aid received (% of GNI)": {
+          "year": "2023",
+          "value": 1.198
         }
       }
     },
@@ -383,6 +383,10 @@
         "Water stress level (%)": {
           "year": "2022",
           "value": 14.355
+        },
+        "PM2.5 air pollution (mcg/m3)": {
+          "year": "2023",
+          "value": 9.463
         },
         "Poverty headcount (%)": {
           "year": "2017",

@@ -1,16 +1,21 @@
 {
-  "generated":"2026-12-07T11:12:14.584288Z",
+  "generated":"2026-12-14T17:02:26.635145Z",
   "source":"Google Trends (pytrends)",
   "geo":"IN-PB",
   "note":"Relative interest 0-100 within Punjab, India; 7-day window",
   "keywords":{
+    "Punjab kisan":{
+      "avg_7d":0.6,
+      "peak_7d":100,
+      "last":0
+    },
     "Punjab suicide":{
-      "avg_7d":1.1,
+      "avg_7d":2.0,
       "peak_7d":100,
       "last":0
     },
     "Amritsar AQI":{
-      "avg_7d":1.1,
+      "avg_7d":0.6,
       "peak_7d":100,
       "last":0
     }
