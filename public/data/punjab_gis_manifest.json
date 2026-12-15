@@ -1,0 +1,33 @@
+{
+  "source": "Punjab GIS Portal \u2014 PRSC GeoServer",
+  "total_available_layers": 4975,
+  "fetched_utc": "2026-12-15T08:20:02.906479+00:00",
+  "layers_fetched": [
+    "GOP:pb_district",
+    "GOP:pb_village",
+    "GOP:pb_block",
+    "GOP:water_phgw_pb_canal",
+    "GOP:water_phgw_pb_drains",
+    "GOP:water_phgw_pb_dam_reservoir",
+    "GOP:water_phgw_pb_waterlevels",
+    "GOP:water_phgw_pb_wells",
+    "GOP:water_phgw_pb_watershed",
+    "GOP:dwss_arsenic",
+    "GOP:dwss_cadmium",
+    "GOP:dwss_chromium",
+    "GOP:dwss_lead",
+    "GOP:dwss_mercury",
+    "GOP:dwss_nitrate_category",
+    "GOP:dwss_fluoride_category",
+    "GOP:election_admn_pb_assembly_bound",
+    "GOP:election_admn_pb_parliamnt_bound",
+    "GOP:election_admn_pb_polling_statn",
+    "GOP:election_pb_vulnerable_polling_station",
+    "GOP:hlth_ooat_centres",
+    "GOP:hlth_pb_phc",
+    "GOP:industry_admn_pb_industry"
+  ],
+  "layers_failed": [],
+  "total_fetched": 23,
+  "total_failed": 0
+}
