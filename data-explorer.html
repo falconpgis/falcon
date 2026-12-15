@@ -299,6 +299,10 @@ const SOURCES = [
   { id:'gis_deaddiction', group:'Punjab GIS',  label:'Opioid De-Addiction Centres (Drug Map)',file:'public/data/punjab_gis_deaddiction.geojson',       src:'PRSC/Health', type:'geojson' },
   { id:'gis_phc',         group:'Punjab GIS',  label:'Primary Health Centres (PHCs)',         file:'public/data/punjab_gis_phc.geojson',               src:'PRSC/Health', type:'geojson' },
   { id:'gis_industry',    group:'Punjab GIS',  label:'Industrial Units Punjab (pollution)',   file:'public/data/punjab_gis_industry.geojson',          src:'PRSC/Industry', type:'geojson' },
+
+  // Derived analysis layers — computed from PRSC data
+  { id:'gw_depletion',   group:'Analysis',    label:'Groundwater Depletion Rate (m/yr) ★★★', file:'public/data/punjab_groundwater_depletion.geojson',  src:'FALCON Engine 2', type:'custom-gw-depletion' },
+  { id:'cancer_belt',    group:'Analysis',    label:'Cancer Belt Composite Score (7 metals) ★★★', file:'public/data/punjab_cancer_belt.geojson',       src:'FALCON Engine 2', type:'custom-cancer-belt' },
 ];
 
 const GROUP_COLORS = {
@@ -901,6 +905,48 @@ function parseSource(src, raw) {
     const hi = raw.org_activity_map_dec2026?.highest_activity || [];
     for (const item of hi) add('Highest Activity Dec 2026', '→', item);
     return { rows, generated: raw.meta?.updated || '' };
+  }
+
+  if (type === 'custom-gw-depletion') {
+    const rows = [];
+    const meta = raw.falcon_meta || {};
+    const s = meta.summary || {};
+    rows.push({ section: 'Summary', key: 'Monitoring points computed', value: `${s.points_computed} of ${s.total_monitoring_points}` });
+    rows.push({ section: 'Summary', key: 'Avg depletion rate', value: `${s.avg_depletion_rate_m_yr} m/yr` });
+    rows.push({ section: 'Summary', key: 'Max depletion rate', value: `${s.max_depletion_rate_m_yr} m/yr` });
+    rows.push({ section: 'Severity', key: 'Critical (≥0.5 m/yr)', value: String(s.critical_gt_0_5) });
+    rows.push({ section: 'Severity', key: 'Severe (0.3–0.5 m/yr)', value: String(s.severe_0_3_to_0_5) });
+    rows.push({ section: 'Severity', key: 'Moderate (0.1–0.3 m/yr)', value: String(s.moderate_0_1_to_0_3) });
+    rows.push({ section: 'Severity', key: 'Stable / Recovering', value: String(s.stable_or_recovering) });
+    rows.push({ section: 'Method', key: 'Methodology', value: meta.methodology || '' });
+    rows.push({ section: 'Method', key: 'Period', value: '2003–2014 seasonal readings' });
+    const feats = (raw.features || []).slice().sort((a,b) => b.properties.depletion_rate_m_per_yr - a.properties.depletion_rate_m_per_yr);
+    for (const f of feats.slice(0, 20)) {
+      const p = f.properties;
+      rows.push({ section: 'Fastest Depleting Sites', key: `${p.village} / ${p.block}`, value: `${p.depletion_rate_m_per_yr} m/yr — ${p.severity}` });
+    }
+    return { rows, generated: meta.derived_by || '' };
+  }
+
+  if (type === 'custom-cancer-belt') {
+    const rows = [];
+    const meta = raw.falcon_meta || {};
+    const s = meta.summary || {};
+    const dist = s.risk_distribution || {};
+    rows.push({ section: 'Summary', key: 'Total village water sources', value: String(s.total_sources) });
+    rows.push({ section: 'Summary', key: 'Avg score (non-zero)', value: String(s.avg_score_nonzero) });
+    for (const [level, count] of Object.entries(dist)) {
+      rows.push({ section: 'Risk Distribution', key: level, value: String(count) });
+    }
+    rows.push({ section: 'Method', key: 'Contaminants', value: 'Arsenic, Cadmium, Chromium, Lead, Mercury, Nitrate, Fluoride' });
+    rows.push({ section: 'Method', key: 'Limits', value: 'WHO 10µg/L As, 3µg/L Cd, 10µg/L Pb, 1µg/L Hg; BIS 50µg/L Cr, 45mg/L NO3; WHO 1.5mg/L F' });
+    const feats = (raw.features || []).slice().sort((a,b) => b.properties.composite_score - a.properties.composite_score);
+    for (const f of feats.slice(0, 25)) {
+      const p = f.properties;
+      const ex = (p.exceedances || []).map(e => `${e.contaminant}(${e.ratio}x)`).join(', ');
+      rows.push({ section: 'Most Contaminated Sources', key: `${p.district} / ${p.block} / ${p.village}`, value: `Score ${p.composite_score} — ${p.risk_level} | ${ex}` });
+    }
+    return { rows, generated: meta.derived_by || '' };
   }
 
   return { rows: [], generated: '' };
