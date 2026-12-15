@@ -43,6 +43,18 @@ jobs:
         run: python scripts/fetch_punjab_gis.py
         continue-on-error: true
 
+      - name: Compute groundwater depletion analysis
+        run: python scripts/compute_groundwater_depletion.py
+        continue-on-error: true
+
+      - name: Compute cancer belt composite contamination score
+        run: python scripts/compute_cancer_belt.py
+        continue-on-error: true
+
+      - name: Fetch PUDA urban schemes and tenders (7 authorities)
+        run: python scripts/fetch_puda.py
+        continue-on-error: true
+
       - name: Fetch diaspora data (Gurdwaras OSM + Sikh MPs Wikidata)
         run: python scripts/fetch_gurdwaras.py
         continue-on-error: true
