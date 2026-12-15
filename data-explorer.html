@@ -271,6 +271,34 @@ const SOURCES = [
   { id:'punjab_urban',  group:'Administration',label:'Punjab Urban Development (PUDA 7 Authorities)',file:'public/data/punjab_urban_development.json', src:'puda.gov.in',        type:'custom-puda' },
   { id:'punjab_civ',   group:'Civilisation',  label:'Punjab Civilisational Analysis — Great Power Map',file:'public/data/punjab_civilisational_analysis.json', src:'FALCON Engine 5', type:'custom-civ-analysis' },
   { id:'sikh_blocs',  group:'Civilisation',  label:'Sikh Strategic Bloc Analysis — 20-50 Year',file:'public/data/sikh_strategic_bloc_analysis.json',    src:'FALCON Engine 5', type:'custom-bloc-strategy' },
+
+  // Punjab GIS Portal — PRSC GeoServer (4,975 layers available, priority set fetched weekly)
+  { id:'gis_districts',   group:'Punjab GIS',  label:'Punjab District Boundaries (23)',         file:'public/data/punjab_gis_districts.geojson',         src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_villages',    group:'Punjab GIS',  label:'Punjab Villages (all)',                   file:'public/data/punjab_gis_villages.geojson',          src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_blocks',      group:'Punjab GIS',  label:'Punjab Blocks (sub-district)',            file:'public/data/punjab_gis_blocks.geojson',            src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_canals',      group:'Punjab GIS',  label:'Punjab Canal Network (2718 canals)',      file:'public/data/punjab_gis_canals.geojson',            src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_drains',      group:'Punjab GIS',  label:'Punjab Drainage Network',                file:'public/data/punjab_gis_drains.geojson',            src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_reservoirs',  group:'Punjab GIS',  label:'Punjab Dams & Reservoirs (18)',           file:'public/data/punjab_gis_reservoirs.geojson',        src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_gw_levels',   group:'Punjab GIS',  label:'Punjab Groundwater Level Points',        file:'public/data/punjab_gis_groundwater_levels.geojson',src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_wells',       group:'Punjab GIS',  label:'Punjab Wells (extraction points)',        file:'public/data/punjab_gis_wells.geojson',             src:'PRSC GeoServer', type:'geojson' },
+  { id:'gis_watershed',   group:'Punjab GIS',  label:'Punjab Watershed Boundaries',            file:'public/data/punjab_gis_watershed.geojson',         src:'PRSC GeoServer', type:'geojson' },
+  // Cancer Belt — Water Contamination
+  { id:'gis_arsenic',     group:'Punjab GIS',  label:'Arsenic Contamination by Block ★',       file:'public/data/punjab_gis_arsenic.geojson',           src:'PRSC/DWSS', type:'geojson' },
+  { id:'gis_cadmium',     group:'Punjab GIS',  label:'Cadmium Contamination by Block',         file:'public/data/punjab_gis_cadmium.geojson',           src:'PRSC/DWSS', type:'geojson' },
+  { id:'gis_chromium',    group:'Punjab GIS',  label:'Chromium Contamination by Block',        file:'public/data/punjab_gis_chromium.geojson',          src:'PRSC/DWSS', type:'geojson' },
+  { id:'gis_lead',        group:'Punjab GIS',  label:'Lead Contamination by Block',            file:'public/data/punjab_gis_lead.geojson',              src:'PRSC/DWSS', type:'geojson' },
+  { id:'gis_mercury',     group:'Punjab GIS',  label:'Mercury Contamination by Block',         file:'public/data/punjab_gis_mercury.geojson',           src:'PRSC/DWSS', type:'geojson' },
+  { id:'gis_nitrate',     group:'Punjab GIS',  label:'Nitrate Levels by Block (pesticide)',    file:'public/data/punjab_gis_nitrate.geojson',           src:'PRSC/DWSS', type:'geojson' },
+  { id:'gis_fluoride',    group:'Punjab GIS',  label:'Fluoride Levels by Block',               file:'public/data/punjab_gis_fluoride.geojson',          src:'PRSC/DWSS', type:'geojson' },
+  // Election
+  { id:'gis_assembly',    group:'Punjab GIS',  label:'Assembly Constituencies (117)',          file:'public/data/punjab_gis_assembly.geojson',          src:'PRSC/ECI', type:'geojson' },
+  { id:'gis_parliament',  group:'Punjab GIS',  label:'Parliamentary Constituencies (13)',      file:'public/data/punjab_gis_parliament.geojson',        src:'PRSC/ECI', type:'geojson' },
+  { id:'gis_polling',     group:'Punjab GIS',  label:'All Punjab Polling Stations',           file:'public/data/punjab_gis_polling_stations.geojson',  src:'PRSC/ECI', type:'geojson' },
+  { id:'gis_vulnerable',  group:'Punjab GIS',  label:'Vulnerable/Sensitive Polling Booths ★', file:'public/data/punjab_gis_vulnerable_booths.geojson', src:'PRSC/ECI', type:'geojson' },
+  // Health & Industry
+  { id:'gis_deaddiction', group:'Punjab GIS',  label:'Opioid De-Addiction Centres (Drug Map)',file:'public/data/punjab_gis_deaddiction.geojson',       src:'PRSC/Health', type:'geojson' },
+  { id:'gis_phc',         group:'Punjab GIS',  label:'Primary Health Centres (PHCs)',         file:'public/data/punjab_gis_phc.geojson',               src:'PRSC/Health', type:'geojson' },
+  { id:'gis_industry',    group:'Punjab GIS',  label:'Industrial Units Punjab (pollution)',   file:'public/data/punjab_gis_industry.geojson',          src:'PRSC/Industry', type:'geojson' },
 ];
 
 const GROUP_COLORS = {

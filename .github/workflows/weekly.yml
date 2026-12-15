@@ -39,6 +39,10 @@ jobs:
         run: python scripts/fetch_comtrade.py
         continue-on-error: true
 
+      - name: Fetch Punjab GIS layers (PRSC GeoServer — districts, canals, dams)
+        run: python scripts/fetch_punjab_gis.py
+        continue-on-error: true
+
       - name: Fetch diaspora data (Gurdwaras OSM + Sikh MPs Wikidata)
         run: python scripts/fetch_gurdwaras.py
         continue-on-error: true
