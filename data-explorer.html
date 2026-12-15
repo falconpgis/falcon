@@ -270,6 +270,7 @@ const SOURCES = [
   { id:'punjab_opendata',group:'Administration',label:'Punjab Open Data Catalogue',file:'public/data/punjab_open_data_catalogue.json',           src:'punjab.data.gov.in', type:'custom-punjab-opendata' },
   { id:'punjab_urban',  group:'Administration',label:'Punjab Urban Development (PUDA 7 Authorities)',file:'public/data/punjab_urban_development.json', src:'puda.gov.in',        type:'custom-puda' },
   { id:'punjab_civ',   group:'Civilisation',  label:'Punjab Civilisational Analysis — Great Power Map',file:'public/data/punjab_civilisational_analysis.json', src:'FALCON Engine 5', type:'custom-civ-analysis' },
+  { id:'sikh_blocs',  group:'Civilisation',  label:'Sikh Strategic Bloc Analysis — 20-50 Year',file:'public/data/sikh_strategic_bloc_analysis.json',    src:'FALCON Engine 5', type:'custom-bloc-strategy' },
 ];
 
 const GROUP_COLORS = {
@@ -814,6 +815,46 @@ function parseSource(src, raw) {
     if (h.the_period) add('Historical Precedent', '83-year period', h.the_period);
     if (h.falcon_purpose) add('Historical Precedent', 'FALCON purpose', h.falcon_purpose);
     for (const f of (raw.falcon_monitoring_priorities || [])) add('Monitoring Priorities', 'Watch', f);
+    return { rows, generated: m.date || '' };
+  }
+
+  if (type === 'custom-bloc-strategy') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    const m = raw.meta || {};
+    add('Analysis', 'Title', m.title || '');
+    add('Analysis', 'Date', m.date || '');
+    add('Analysis', 'Engine', m.falcon_engine || '');
+    const cp = raw.core_principle || {};
+    if (cp.statement) add('Core Principle', 'Statement', cp.statement);
+    if (cp.correct_question) add('Core Principle', 'Correct question', cp.correct_question);
+    for (const b of (raw.bloc_assessment || [])) {
+      add(`Bloc: ${b.bloc}`, 'Strategic role', b.strategic_role || '');
+      add(`Bloc: ${b.bloc}`, 'Sikh population', b.sikh_population || '');
+      for (const o of (b.what_it_offers || [])) add(`Bloc: ${b.bloc}`, 'Offers', o);
+      for (const c of (b.what_it_costs || [])) add(`Bloc: ${b.bloc}`, 'Costs', c);
+      add(`Bloc: ${b.bloc}`, 'Trajectory 20-50yr', b.trajectory_20_50_years || '');
+      if (b.critical_discipline) add(`Bloc: ${b.bloc}`, 'Critical discipline', b.critical_discipline);
+      if (b.winnable_demands) for (const d of b.winnable_demands) add(`Bloc: ${b.bloc}`, 'Winnable demand', d);
+      if (b.the_one_achievable_goal) add(`Bloc: ${b.bloc}`, 'Achievable goal', b.the_one_achievable_goal.name + ' — ' + b.the_one_achievable_goal.model);
+    }
+    const dim = raw.bloc_dimension_analysis || {};
+    for (const [dimName, blocs] of Object.entries(dim)) {
+      for (const [blocName, data] of Object.entries(blocs)) {
+        if (data.critical_insight) add(`${dimName}: ${blocName}`, 'Critical insight', data.critical_insight);
+        if (data.strategy) add(`${dimName}: ${blocName}`, 'Strategy', data.strategy);
+      }
+    }
+    const sh = raw.strategic_hierarchy || {};
+    for (const p of (sh.priorities || [])) add('Strategic Hierarchy', `Rank ${p.rank}: ${p.engagement}`, `${p.purpose} | Mode: ${p.mode}`);
+    if (p => p.components) {
+      const internal = (sh.priorities || []).find(p => p.rank === 0);
+      if (internal) for (const c of (internal.components || [])) add('Internal Foundation', 'Component', c);
+    }
+    const hm = raw.historical_model || {};
+    if (hm.observation) add('Historical Model', 'Ranjit Singh pattern', hm.observation);
+    if (hm.the_metric) add('Historical Model', 'Metric for success in 50 years', hm.the_metric);
+    for (const f of (raw.falcon_action_priorities || [])) add('FALCON Action Priorities', 'Action', f);
     return { rows, generated: m.date || '' };
   }
 
