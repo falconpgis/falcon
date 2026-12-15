@@ -2,12 +2,12 @@
   "meta": {
     "source": "FALCON Weekly Intelligence — Geopolitical Signals Affecting Sikhs",
     "description": "Rolling weekly digest of global news directly or indirectly affecting Sikhs and Punjab. Updated each week. Analyst-curated from CBC, Al Jazeera, Tribune India, Outlook India, Dawn, kbssidhu, Globe and Mail, Eurasia Review and other sources.",
-    "week_ending": "2026-12-12",
+    "week_ending": "2026-12-15",
     "analyst_note": "Events rated by direct Sikh impact: HIGH = immediate; MEDIUM = structural; LOW = background signal"
   },
   "current_week": {
-    "week_ending": "2026-12-12",
-    "headline": "Modi in Canada — Sikh protests live; Gujarat gurdwara demolished; Iran war forces India into US-Israel bloc; Pakistan opens Russia channel; Punjab is now a three-bloc choke point",
+    "week_ending": "2026-12-15",
+    "headline": "Modi in Canada — Sikh protests live; Gujarat gurdwara demolished; Pakistan holds 4th International Punjabi Conference + announces Punjabi TV channel; Iran war forces India into US-Israel bloc; Punjab is now a three-bloc choke point",
     "stories": [
       {
         "id": "modi_canada_dec2026",
@@ -129,6 +129,27 @@
         ]
       },
       {
+        "id": "pakistan_punjabi_language_conference_nov2026",
+        "title": "4th International Punjabi Conference — Lahore; Pakistan Announces Dedicated Punjabi TV Channel",
+        "date": "2026-11-27",
+        "impact": "MEDIUM",
+        "actor": "Pakistani Punjab government + Punjabi Parchar Organisation + PILAC + Federal govt (Attaullah Tarar)",
+        "summary": "The 4th International Punjabi Conference (IPC 2026) was held Nov 27–29 at PILAC (Punjab Institute of Language, Art and Culture), Lahore. Organised by Punjabi Parchar Organisation and Punjabi Lehar. Over 100 speakers, 50+ international delegates from 9 countries — writers, academics, artists, Punjabi singers. Federal Information Minister Attaullah Tarar attended and pledged ministry and PTV support. Conference passed resolutions demanding Punjabi as a compulsory school subject in Pakistan Punjab, national language status for regional languages, and easier visas for Indian/diaspora participants. Following the conference, the federal government announced a dedicated Punjabi-language TV channel named 'Sanj' — Pakistan's first.",
+        "language_context": "Punjabi is the mother tongue of approximately 60% of Pakistan's population but has no official status — Urdu (spoken by ~8% as mother tongue) is the sole national language. Punjab's provincial government does not mandate Punjabi in schools. The IPC series (started 2023) is the main civil society pressure mechanism for Punjabi language rights in Pakistan.",
+        "script_dimension": "The IPC uses Shahmukhi (Nastaliq) script. Indian Punjab uses Gurmukhi. The two scripts are growing further apart — no cross-border script harmonisation is on any agenda. This deepens the civilisational split of a single people across two nuclear states.",
+        "india_contrast": "Punjab (India) has no equivalent state-level conference. AAP government has not promoted Punjabi language education in private schools, where English dominates. India's Central govt treats Punjabi as a Scheduled language but does not fund cross-border cultural events.",
+        "kartarpur_dimension": "Earlier IPC editions explicitly praised the Kartarpur Sahib Corridor. NAPA (North American Punjabi Association) is separately calling on Canada to push for corridor reopening. The corridor is the only institutional bridge between the two Punjabs — if it closes, the last living cultural link breaks.",
+        "sikh_impact": "MEDIUM-HIGH — the IPC and 'Sanj' TV channel show Pakistan Punjab asserting its Punjabi identity against Urdu-dominant federal culture. This is the same civilisational tension Sikhs face on the Indian side. Neither state treats Punjab as a cultural homeland — both treat it as an administrative unit. The Sikh diaspora in UK/Canada is largely absent from this IPC platform, which is dominated by Muslim Punjabi cultural figures. Sikh engagement with Pakistan's Punjabi cultural movement is a gap.",
+        "falcon_signal": "Engine 5 (Civilisational Intelligence): Track IPC resolutions vs. actual Pakistan Punjab school curriculum changes. Watch whether 'Sanj' channel launches and what content it airs — if it covers shared Punjab history (pre-1947), it creates a rare cultural bridge. Monitor Sikh diaspora response to IPC — are Canadian/UK Sikhs invited to 5th edition?",
+        "sources": [
+          "https://internationalpunjabiconference.com/",
+          "https://asiasamachar.com/2026/11/30/punjabs-nobel-legacy-reflections-from-the-4th-international-punjabi-conference-lahore/",
+          "https://propakistani.pk/2026/11/30/pakistan-to-get-a-dedicated-punjabi-tv-channel/",
+          "https://minutemirror.com.pk/punjabi-conference-demands-compulsory-language-education-in-punjab-schools-668546/",
+          "https://www.app.com.pk/?p=1316551"
+        ]
+      },
+      {
         "id": "iran_war_bloc_realignment_dec2026",
         "title": "Iran War Forces India into US-Israel Bloc — Punjab Becomes Three-Bloc Choke Point",
         "date": "2026-12-01",
@@ -212,6 +233,9 @@
       "Punjab Horticulture domain expired — will it be renewed? Contact info for DHPE for direct verification",
       "CBG Policy 2026 (PEDA) — has the draft been finalised after Aug public hearing? Is it notified?",
       "Pakistan Punjab NOTAM activity — any new Chinese/Turkish military flights into Nur Khan or Masroor",
+      "'Sanj' Punjabi TV channel — has it launched? What content — pre-1947 shared history or post-partition Muslim-only framing?",
+      "IPC 2026 resolutions — did Pakistan Punjab government act on compulsory Punjabi in schools demand?",
+      "5th International Punjabi Conference — will Sikh diaspora organisations be invited as delegates?",
       "Modi-Carney FTA announcement text — does it include agriculture? Does it mention Nijjar?",
       "Nijjar Federal Court intelligence secrecy hearing outcome",
       "Gujarat gurdwara — is the saroop desecration case registered? Is the suspended officer facing charges?",
@@ -241,7 +265,11 @@
       "SGPC election 15 years overdue = weakest institutional capacity at moment of maximum external pressure",
       "Punjab Horticulture search confusion: private punjabhorticulture.com domain expired; actual dept is at punjabagro.gov.in/horticulture — farmers googling 'Punjab Horticulture' hit a dead site first, a discoverability failure at the moment they most need guidance"
     ],
-    "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement; Khalsa Aid $500k award signals global humanitarian brand strength. Punjab CBG Policy 2026 (paddy straw to biogas) is the most substantive environmental-economic initiative seen in years."
+      "Pakistan's 4th IPC shows Punjabi identity asserting itself against Urdu hegemony — civilisational parallel to what Sikhs face on the Indian side; neither state treats Punjab as a cultural homeland",
+      "Shahmukhi–Gurmukhi script divergence deepening — no cross-border harmonisation on any agenda; the two Punjabs are drifting apart in written language despite sharing spoken tongue",
+      "Sikh diaspora absent from IPC platform — a civilisational engagement gap; the conference that speaks for 'Punjab' globally does not include Sikh voices"
+    ],
+    "one_positive": "Sikh civil society in Canada demonstrably organised and globally visible — 60+ organisations mobilised within 48 hours of Modi visit announcement; Khalsa Aid $500k award signals global humanitarian brand strength. Punjab CBG Policy 2026 (paddy straw to biogas) is the most substantive environmental-economic initiative seen in years. Pakistan's 'Sanj' Punjabi TV channel announcement and IPC 2026 show Punjabi cultural identity gaining ground in Pakistan — a potential long-term civilisational reconnection signal."
   },
   "archive": []
 }
