@@ -1,178 +1,191 @@
 {
   "meta": {
-    "source": "FALCON Engine 3 & 5 — Geopolitical & Civilisational Intelligence",
-    "description": "Structured capture of deep civilisational and geopolitical analysis for Punjab region — Dec 2026 session",
-    "analyst": "FALCON",
-    "date": "2026-12-02",
-    "update_frequency": "as_analysis_develops"
+    "title": "Why No Great Power Wants a Stable, Prosperous, United Punjab",
+    "subtitle": "The Architecture of Deliberate Weakness — and the 83-Year Question",
+    "type": "civilisational_analysis",
+    "falcon_engine": "Engine 5 — Civilisational Intelligence",
+    "date": "2026-12-15",
+    "analyst_note": "This analysis maps the structural reasons all four great powers converge on Punjab's suppression — and why Punjab's dignity has historically required no external patron"
   },
-  "geopolitical_context_dec2026": {
-    "global_bloc_signals": {
-      "china_russia_pakistan_north_korea": {
-        "events": [
-          "Pakistan PM meeting Putin in Moscow",
-          "North Korea-China diplomatic meetings",
-          "Counter to US-Russia-China triangulation attempts"
-        ],
-        "implications_for_punjab": "Punjab as contested frontier — both blocs have strategic interest in its stability or instability. External interference in 2027 Punjab elections is an active concern, not theoretical."
-      }
+  "core_paradox": {
+    "statement": "A prosperous unified Punjab would still serve every great power — yet no great power supports it",
+    "if_punjab_were_stable": {
+      "India": "Wealthy, stable northwest anchor — no insurgency, no farm crisis, no brain drain, full border security cooperation",
+      "Pakistan": "Most productive province at full capacity — cotton, wheat, remittances, industrial output",
+      "China": "Stable CPEC corridor with no Baloch-style insurgency bleeding northward from a frustrated Punjab",
+      "USA": "Democratic, economically strong buffer that naturally resists Chinese expansion"
     },
-    "sad_bjp_alliance_dec2026": {
-      "event": "Harsimrat Kaur Badal re-entered NDA/BJP alliance",
-      "concessions_extracted": "none",
-      "issues_unresolved": ["1984 justice", "Chandigarh Punjab capital", "SYL canal", "Bandi Singhs"],
-      "assessment": "Alliance signals Badal family business model dependency on Centre goodwill over Sikh constituency interests. Most credibility-damaging move since 2015 sacrilege cover-up."
+    "why_it_still_does_not_happen": "Great powers do not optimise for your welfare. They optimise for control leverage. A stable, prosperous, self-confident Punjab is harder to control than a distressed one."
+  },
+  "power_analysis": [
+    {
+      "actor": "India",
+      "interest": "Punjab useful, not Punjab powerful",
+      "mechanism": "Structural dependence — SGPC elections suspended 15 years, Chandigarh withheld, river waters diverted, farm income suppressed through MSP limitations. Punjab must ask Delhi for everything it needs.",
+      "historical_design": "1966 reorganisation split Punjab three times — 1947 Partition, 1966 Punjab/Haryana/Himachal trifurcation, Chandigarh made Union Territory. Each cut reduced Punjab's geographic and demographic weight deliberately.",
+      "ideological_dimension": "RSS-Hindutva project requires Punjab to remain Hindu India's northwestern border post, not a Sikh civilisational anchor. A prosperous, self-confident Sikh Punjab challenges the narrative that Sikhs are a subset of Hinduism — an existential ideological threat to Hindutva's consolidation project independent of any economic calculation.",
+      "formula": "Keep Punjab militarily loyal, economically extractable (food bowl), and institutionally weak. Never let it become a civilisational pole of its own."
+    },
+    {
+      "actor": "Pakistan",
+      "interest": "Pakistani Punjab dominant within Pakistan, not culturally confident in Punjabi identity",
+      "mechanism": "Pakistani establishment — military + Punjabi elite — runs Pakistan through Punjab's dominance over Sindh, Balochistan, KPK, Seraiki south. A culturally confident Pakistani Punjab that says 'we are Punjabi first' is an existential challenge to Pakistan's Islamic national identity founding claim.",
+      "language_policy": "Punjabi language in schools demanded for 30 years, never implemented. IPC cultural events permitted, political demands deflected. This is not negligence — it is policy.",
+      "internal_contradiction": "A prosperous Pakistani Punjab that develops its Seraiki south equally shifts power within Punjab itself — from Lahore-Rawalpindi toward Multan-Bahawalpur. The establishment will not allow this.",
+      "formula": "Permit cultural Punjabiness (music, food, poetry) but suppress political Punjabiness (language rights, provincial identity, pre-Islamic roots). Keep Punjabi identity safely folkloric."
+    },
+    {
+      "actor": "China",
+      "interest": "Obedient Pakistan as CPEC host, not empowered Punjab as corridor negotiator",
+      "mechanism": "CPEC contracts structured to benefit Chinese firms, repaid with Pakistani sovereign debt. A strong, prosperous Pakistani Punjab that could negotiate independently would question this structure. A weak, dependent Pakistan signs whatever Beijing places before it.",
+      "corridor_threat": "A unified, prosperous Punjab across both sides of the border — 150+ million people astride CPEC's entire land corridor — would have leverage over CPEC that neither India nor Pakistan individually has. China does not want a civilisational actor controlling the transit space it uses.",
+      "formula": "Punjab corridor must remain a transit space China controls, not a civilisational actor that extracts value from transit."
+    },
+    {
+      "actor": "USA",
+      "interest": "Distress as dual-direction leverage",
+      "mechanism_against_india": "Nijjar case, Khalistan diaspora, human rights reports on Punjab — tools to pressure Delhi when India is uncooperative. A self-confident Sikh diaspora with real grievances is a pressure valve Washington can open or close.",
+      "mechanism_against_pakistan": "Seraiki/Baloch movements, South Punjab province demands — Washington can amplify or suppress depending on Pakistan's Afghanistan/Iran/China cooperation.",
+      "what_stability_removes": "A stable, prosperous Punjab where farmers are secure and Sikhs have institutional dignity removes both pressure tools simultaneously. Distressed people are manipulable. Prosperous, dignified people are not.",
+      "formula": "Maintain Punjab distress as optionality — not because Washington hates Punjab, but because a Punjab without grievances has no leverage value."
+    },
+    {
+      "actor": "Russia",
+      "interest": "South Asia as bilateral chess between India and Pakistan — Punjab as an independent actor complicates the game",
+      "mechanism": "Russia's new Pakistan channel (Sharif-Putin Dec 2026) is about breaking US containment. Russia uses Pakistan to limit US influence, India to limit China's dominance. Punjab as a civilisational actor with its own voice complicates that bilateral structure.",
+      "formula": "No specific anti-Punjab agenda, but no interest in Punjab gaining independent weight either."
     }
-  },
-  "punjab_2027_election_assessment": {
-    "date_assessed": "2026-12-02",
-    "party_trajectories": [
+  ],
+  "why_punjab_specifically": {
+    "title": "Why Punjab Is Uniquely Threatening to External Control",
+    "reasons": [
       {
-        "party": "AAP",
-        "trajectory": "major_losses",
-        "reason": "Governance failures, Delhi anti-Sikh perception, B-team framing on Sikh issues"
+        "point": "Punjab sits on every corridor",
+        "detail": "Every trade route, every pipeline, every military axis between Central Asia, the Middle East, China, and the Indian Ocean passes through or near Punjab. A prosperous Punjab that extracts value from geography — transit fees, services, agriculture — becomes wealthy independently of any patron state's approval. That is dangerous to everyone who currently uses the corridor for free."
       },
       {
-        "party": "Congress",
-        "trajectory": "moderate_gains",
-        "reason": "Default anti-incumbency but no vision"
+        "point": "The Sikh civilisational model is inherently anti-hegemonic",
+        "detail": "Guru Nanak's first teaching was rejection of hierarchy — no Brahmin, no Mullah, no king stands between the human and the divine. A civilisation built on that foundation — Langar as universal feeding, Sangat as radical equality, Seva as obligation not charity — does not naturally produce populations that accept patron-client relationships with great powers. This is why the British found Punjab the hardest to fully colonise even after 1849, and why the 1984 operation required the full machinery of the Indian state."
       },
       {
-        "party": "SAD",
-        "trajectory": "modest_gains",
-        "reason": "SAD-BJP alliance base consolidation, rural Malwa"
-      },
-      {
-        "party": "BJP",
-        "trajectory": "marginal_gains_urban",
-        "reason": "National tailwind but ceiling in Sikh-majority seats"
-      },
-      {
-        "party": "Waris Punjab De",
-        "trajectory": "wild_card",
-        "reason": "Amritpal Singh factor — if released/active could consolidate Majha"
-      }
-    ],
-    "majority_assessment": "No single party has clear majority trajectory as of Dec 2026"
-  },
-  "external_interference_strategy": {
-    "us_bloc": {
-      "goal": "Punjab stable but not assertively Sikh",
-      "strategy": [
-        "Support AAP or Congress as secular democratic alternatives",
-        "Frame SAD as Pakistan-adjacent via Khalistan framing",
-        "Use diaspora financial channels (Canada, UK) to fund civil society",
-        "Target civil institutions, media, legal advocacy"
-      ]
-    },
-    "china_russia_pakistan_bloc": {
-      "goal": "Punjab as pressure valve on India's western flank",
-      "strategy": [
-        "Destabilise border districts (ACLED events spike)",
-        "Amplify Khalistan narrative to create India-UK/Canada friction",
-        "Support any party that weakens central Indian control of Punjab",
-        "Exploit SYL/water/agriculture discontent"
-      ]
-    },
-    "convergence_point": "Both blocs converge on one outcome: Punjab weak, divided, dependent. A strong institutionally grounded Punjab serves neither bloc's interests."
-  },
-  "aap_bjp_bteam_assessment": {
-    "date": "2026-12-02",
-    "evidence": [
-      "Delhi SGMC — AAP-BJP de facto coexistence",
-      "Bhagwant Mann government filed no new 1984 cases at state level",
-      "Sacrilege SIT under AAP has stalled",
-      "AAP avoided confrontation with Centre on Chandigarh/SYL/Bandi Singhs",
-      "Arvind Kejriwal's silence on Operation Blue Star anniversary"
-    ],
-    "verdict": "Whether by design or structural weakness, AAP in Punjab has functionally served Delhi's interests on every Sikh issue."
-  },
-  "sad_stability_assessment": {
-    "question": "Can strong SAD stabilise Punjab?",
-    "answer": "No — structural reasons",
-    "structural_barriers": [
-      "Badal family business model requires Punjab's weakness — mandi rent-seeking, transport contracts, SGPC patronage, drug network protection all depend on institutional weakness",
-      "15 years of SAD-BJP governance (1997-2002, 2007-2017) produced drug crisis, farm suicides, sand mining mafia, sacrilege cover-up, institutionalised corruption",
-      "SAD cannot resolve 1984 — trail leads to allies SAD needs",
-      "SAD cannot resolve sacrilege — 2015 cover-up happened under SAD's own governance",
-      "SAD cannot resolve drug crisis — network has political protection through SAD structure",
-      "A strong SAD winning 2027 prevents the internal reckoning SAD needs"
-    ],
-    "paradox": "Best thing for SAD institutionally is another decisive defeat forcing genuine internal reform — new leadership, new ideology, reconnection with original Akali purpose"
-  },
-  "punjab_stability_requirements": {
-    "what_stability_requires": [
-      "Institutions that function regardless of which party wins",
-      "Economic foundation not hostage to Delhi's price policy (MSP, procurement)",
-      "Security apparatus not protecting criminal networks",
-      "Religious institutions (SGPC) serving Panth not patrons",
-      "Youth with futures in Punjab — employment not migration"
-    ],
-    "note": "Punjab electorate is one of India's most sophisticated — betrayed by every party in every combination. The voting booth is the one institution not fully captured."
-  },
-  "punjab_hindu_character_analysis": {
-    "date": "2026-12-02",
-    "core_thesis": "Punjab Hindu civilisational confidence was broken in stages over 800 years by: invasion corridor survival psychology, Mughal collaborator class formation, Durrani-era unacknowledged debt to Khalsa, British martial races categorisation, Arya Samaj/RSS/Congress institutional capture, Ganga bloc political instrumentalisation.",
-    "key_mechanism": "Jealousy — not simple envy but the specific jealousy of someone who was protected and knows it, and cannot process that knowledge except by diminishing the protector (the Khalsa).",
-    "durrani_revelation": "Ahmad Shah Durrani invaded Punjab 8 times (1748-1767). The Sikh Misls exclusively fought the Durrani invasions. Punjab Hindus were protected by Khalsa blood without having participated in creating that protection. This unacknowledged debt became the structural foundation of Hindu-Sikh political tension.",
-    "1961_census_self_harm": "Punjab Hindus declared Hindi as mother tongue in 1961 census to deny Sikhs a Punjabi-majority state. Result: Punjab reorganised 1966 anyway, they became a minority in the new Punjab. They lied about their own language and lost anyway.",
-    "ganga_bloc_mechanism": "UP-Bihar controls Delhi. Delhi controls national parties. National parties need a local Punjab Hindu face. Punjab Hindus provide legitimacy; Ganga bloc extracts value. Punjab loses water rights/capital/resources. Punjab Hindus suffer alongside Sikhs — but keep voting BJP because the alternative is framed as pro-Sikh parties.",
-    "costs": {
-      "1947": "Lost Lahore and Western Punjab — trusted Delhi, Delhi delivered partition serving Bengal and UP interests not Punjab",
-      "1984": "Economic destruction — investment fled Punjab, professional class migrated, Punjab went from most prosperous to stagnant. Punjab Hindus bore these losses equally with Sikhs.",
-      "structural": "All external forces — US bloc, China-Russia-Pakistan bloc, Ganga bloc — benefit from Punjab Hindus staying in the jealousy-fear-dependence loop"
-    }
-  },
-  "nanakpanthi_civilisational_framework": {
-    "date": "2026-12-02",
-    "proposal": "Restore the Nanakpanthi civilisational umbrella — which already exists, is in Guru Granth Sahib, was practised across this zone for 500 years — and let it do what it did before colonial institutions, Arya Samaj, RSS, and Badal machine politics deliberately broke it.",
-    "geographic_zone": ["Punjab", "Haryana", "Himachal", "Kashmir", "Delhi", "West UP"],
-    "not_required": ["Mass conversion Hindu to Sikh", "New sub-group within Rehat Maryada", "Renouncing Hindu identity"],
-    "required": ["Ik Onkar as foundational principle", "Guru Granth Sahib as living Guru of the civilisation", "Punjabi as civilisational language", "Shared interest in Punjab's river-soil-sky"],
-    "historical_proof": "Maharaja Ranjit Singh's court 1799-1839 — Hindu Dogra generals, Muslim soldiers, European trainers, all within Sikh civilisational framework without becoming Khalsa. Stable, prosperous, defended Punjab for 40 years.",
-    "legal_prerequisite": "Section 2(9)'s 'I have no other religion' declaration must be reformed or a parallel framework created. CWP 11978/2017 is the immediate legal front.",
-    "haryana_key_insight": "Haryana Jat and Punjab Jat Sikh are genetically and culturally continuous. The 1966 reorganisation created an administrative boundary, not a civilisational one. SYL dispute: Haryana and Punjab should fight Delhi together for river rights — instead they fight each other while Delhi extracts from both."
-  },
-  "sahajdhari_legal_status": {
-    "date_assessed": "2026-12-02",
-    "current_status": "disenfranchised",
-    "voters_affected": 7000000,
-    "legal_path": "CWP 11978/2017 pending Punjab Haryana HC — challenging Sikh Gurdwaras Amendment Act 2016",
-    "political_window": "SAD-BJP split (2024) removes the alliance that engineered the 2016 Act — most favourable environment since 2003",
-    "sgpc_election_delay": "14 years — longest in SGPC history. Active governance crisis.",
-    "sindhi_saroop_crisis": "2023 Indore — Nihang groups forced 50+ Sindhi temples to return Guru Granth Sahib saroops. Udasi seer called globally for Sindhi Hindus to return all saroops. Direct civilisational fracture between SGPC hardline definition and Nanakpanthi practice."
-  },
-  "falcon_data_recommendations": {
-    "immediate": [
-      {
-        "action": "Add RSS feeds to fetch_news.py",
-        "feeds": [
-          "https://sikhnet.com/tags/tags-1017",
-          "https://kbssidhu.substack.com/feed",
-          "https://www.tribuneindia.com/rss/punjab"
-        ],
-        "effort": "30 minutes",
-        "value": "Automatic surfacing of Sahajdhari court dates and SGPC crisis signals"
-      }
-    ],
-    "medium_term": [
-      {
-        "action": "Nanakpanthi Communities GeoJSON layer",
-        "file": "public/data/nanakpanthi_communities.geojson",
-        "engine": "Engine 1",
-        "note": "Created in this session — requires ongoing refinement"
-      },
-      {
-        "action": "SGPC Institutional Health Monitor",
-        "file": "public/data/sgpc_institutional.json",
-        "engine": "Engine 5",
-        "note": "Created in this session — requires monthly manual updates until automated fetch is built"
-      },
-      {
-        "action": "Sikh Civilisational Cohesion Index (SCCI)",
-        "engine": "Engine 4",
-        "note": "Composite index extending Doaba Distress Index methodology"
+        "point": "Sikh Punjabis span all three blocs simultaneously",
+        "detail": "Sikhs in Canada/UK/USA = Western bloc citizens with Indian origin. Sikhs in Punjab India = Indian state subjects. Sikh sacred geography in Pakistan (Nankana Sahib, Panja Sahib, Kartarpur) = Pakistani territory. Sikh diaspora in Malaysia, UAE, East Africa = non-aligned corridor. No other community straddles all three blocs this way. A unified, confident Sikh Punjab could conduct its own diplomacy across all these nodes. That is structurally threatening to states that depend on monopoly of diplomatic representation."
       }
     ]
-  }
+  },
+  "fragmentation_signals_dec2026": {
+    "both_punjabs_unite": {
+      "status": "Near zero — actively suppressed by all four blocs",
+      "active_movement": "Poora Punjab Lehar (Ajay Pal Singh Brar, Misl Satluj, Feb 2026) — cross-border trade, Kartarpur expansion, shared environmental agenda",
+      "why_no_patron": "All three blocs converge on keeping the 1947 border hard. The IPC in Lahore is the strongest cultural bridge that exists — and even that excludes Sikhs and excludes cross-border political coordination deliberately."
+    },
+    "jat_land": {
+      "status": "Rising electoral identity, no territorial statehood movement",
+      "active_signal": "Union Minister Sanjeev Balyan at International Jat Parliament Meerut — Western UP as separate state. Mayawati revived demand before 2027 UP polls. Electoral mobilisation, not serious legislative push.",
+      "geopolitical_relevance": "Jat Sikhs are the demographic most directly in the two-front war fire zone. China-Pakistan Karakoram 2026 + Nur Khan flights (60km from Lahore) = kinetic pressure lands first on Jat Sikh farming communities in Ferozepur, Fazilka, Tarn Taran, Amritsar. No great power is a patron of Jat interests."
+    },
+    "pakistan_punjab_split": {
+      "status": "MOST ACTIVE LIVE SIGNAL — parliamentary activity in 2026",
+      "seraiki_south_punjab": "PPP lawmaker Mumtaz Chang threatened separate Seraiki province in Punjab Assembly May 2026 — session erupted into chaos. PPP senator demanded South Punjab province in Senate June 2026. Seraiki Party (Langah group) demanded new districts June 2026.",
+      "bahawalpur": "Historic princely state merged 1955/1970. Persistent low-level movement. Establishment tolerance because ethnically neutral — not language-based.",
+      "great_power_map": "China most threatened (CPEC governance risk). USA has quiet interest as leverage against Pakistan. India reads as strategic opportunity (divided Pakistani Punjab = reduced border military coordination).",
+      "falcon_priority": "Engine 3 — track Seraiki province legislative activity. If it advances, changes military calculus on Punjab border faster than any other internal development."
+    },
+    "india_punjab_fractures": {
+      "status": "Electoral not territorial — three active fault lines",
+      "malwa_dominance": "Malwa has 69/117 seats — dominates Punjab elections. Majha and Doaba feel marginalised. 'Malwa Factor' analysis active in 2026 pre-election coverage.",
+      "chandigarh": "CM Mann Jan 2026 — Punjab will 'go all out' to get Chandigarh as capital. Haryana shares it. Union Territory status keeps Punjab institutionally incomplete.",
+      "greater_punjab": "Historical demand to merge Punjabi-speaking areas of Haryana, Himachal, Rajasthan, Chandigarh into Punjab. Background — no active 2026 movement."
+    }
+  },
+  "great_power_outcome_matrix": {
+    "note": "What each power gains or loses from each Punjab scenario",
+    "scenarios": [
+      {
+        "scenario": "Both Punjabs unite",
+        "USA": "Loses — removes Khalistan pressure tool against India",
+        "China": "Loses — destabilises Pakistan, threatens CPEC",
+        "Russia": "Neutral-negative — complicates bilateral chess",
+        "India": "Loses — territorial/civilisational concession",
+        "Pakistan": "Loses — national identity threat"
+      },
+      {
+        "scenario": "Jatland separate state (India)",
+        "USA": "Neutral",
+        "China": "Neutral",
+        "Russia": "Neutral",
+        "India": "Loses — internal fracture",
+        "Pakistan": "Neutral"
+      },
+      {
+        "scenario": "Pakistan Punjab splits (Seraiki province)",
+        "USA": "Gains — weakens Pak military-Punjab nexus",
+        "China": "Loses — CPEC governance risk",
+        "Russia": "Neutral",
+        "India": "Gains — strategic advantage on border",
+        "Pakistan": "Loses — existential for state structure"
+      },
+      {
+        "scenario": "Indian Punjab weakens further (no capital, no MSP, out-migration)",
+        "USA": "Neutral — but retains Khalistan leverage",
+        "China": "Gains — weakens India's northwest anchor",
+        "Russia": "Neutral",
+        "India": "Loses — strategic vulnerability, food security risk",
+        "Pakistan": "Gains — removes pressure on Punjab border"
+      },
+      {
+        "scenario": "Prosperous dignified unified Punjab (both sides)",
+        "USA": "Loses leverage on both India and Pakistan",
+        "China": "Loses CPEC corridor control",
+        "Russia": "Neutral — slightly loses bilateral chess simplicity",
+        "India": "Could gain long-term — but loses short-term control",
+        "Pakistan": "Could gain long-term — but loses short-term military dominance"
+      }
+    ]
+  },
+  "prosperity_with_dignity_requirements": {
+    "title": "What Prosperous, Dignified Punjab Would Actually Require",
+    "note": "None of these requires separatism. All achievable within existing state structures. All directly reduce someone's leverage over Punjab. That is precisely why none is implemented.",
+    "requirements": [
+      {
+        "domain": "Water sovereignty",
+        "action": "Indus Waters Treaty enforcement, SYL resolution, aquifer protection — both Indian and Pakistani Punjab"
+      },
+      {
+        "domain": "Economic independence",
+        "action": "MSP security on all crops, agro-processing industry in Punjab itself not just raw grain export, CBG/renewable energy transition"
+      },
+      {
+        "domain": "Institutional self-governance",
+        "action": "SGPC elections restored (overdue 15 years), genuine federalism, Chandigarh as Punjab capital"
+      },
+      {
+        "domain": "Cultural sovereignty",
+        "action": "Punjabi language in schools both sides of border, Shahmukhi-Gurmukhi bridge institution, pre-1947 shared heritage recognised officially"
+      },
+      {
+        "domain": "Security voice",
+        "action": "Sikh/Punjabi representation in every nuclear-armed state's security calculus — not just as soldiers but as decision-makers"
+      }
+    ]
+  },
+  "historical_precedent": {
+    "title": "The 83-Year Question",
+    "observation": "Punjab is not weak because it lacks capability. It is not distressed because of bad luck. It is weak and distressed because that is the equilibrium all external actors prefer. They have different reasons but arrive at the same outcome.",
+    "the_question": "Who would sponsor Punjab's dignity?",
+    "historical_answer": "Punjab itself. The Sikh Empire (1799–1849) was built without any external patron — against the Afghans, against the Mughal remnants, against the British until the last. It fell not to external force alone but to internal betrayal — the Dogra faction, the collaborator class.",
+    "the_period": "From Banda Singh Bahadur's execution (1716) to Ranjit Singh's consolidation (1799) = 83 years of building internal coherence against a hostile external environment with no external patron.",
+    "falcon_purpose": "The external environment will never become favourable. The question is whether Punjab can build internal coherence despite the external environment — the same way it did between 1716 and 1799. That is the 83-year question FALCON is ultimately trying to answer with data."
+  },
+  "falcon_monitoring_priorities": [
+    "Seraiki province legislative activity — most live fragmentation signal in 2026",
+    "Sikh diaspora engagement with IPC — are Canadian/UK Sikhs invited to 5th edition?",
+    "Jat Sikh farm protest leadership — does it evolve from MSP demand to broader political platform?",
+    "SGPC election announcement — 15-year delay is the single biggest Sikh institutional weakness signal",
+    "Chandigarh capital resolution — any HC or SC movement",
+    "Cross-border Punjabi cultural events — IPC, Kartarpur pilgrim numbers, Punjabi literary festivals as unity proxy metrics",
+    "Pakistan's 'Sanj' Punjabi TV channel — does it air pre-1947 shared history or post-partition Muslim-only framing?",
+    "India AgriStack + MSP — if digital farmer IDs enable direct benefit transfer, does it reduce farm distress?",
+    "Nur Khan airbase NOTAM — Chinese/Turkish logistics flights as two-front pre-staging signal"
+  ]
 }

@@ -269,6 +269,7 @@ const SOURCES = [
   { id:'punjab_govt',    group:'Administration',label:'Punjab Govt Departments',  file:'public/data/punjab_govt_departments.json',            src:'FALCON Engine 3', type:'custom-punjab-govt' },
   { id:'punjab_opendata',group:'Administration',label:'Punjab Open Data Catalogue',file:'public/data/punjab_open_data_catalogue.json',           src:'punjab.data.gov.in', type:'custom-punjab-opendata' },
   { id:'punjab_urban',  group:'Administration',label:'Punjab Urban Development (PUDA 7 Authorities)',file:'public/data/punjab_urban_development.json', src:'puda.gov.in',        type:'custom-puda' },
+  { id:'punjab_civ',   group:'Civilisation',  label:'Punjab Civilisational Analysis — Great Power Map',file:'public/data/punjab_civilisational_analysis.json', src:'FALCON Engine 5', type:'custom-civ-analysis' },
 ];
 
 const GROUP_COLORS = {
@@ -779,6 +780,41 @@ function parseSource(src, raw) {
     if (fi.engine) add('FALCON Integration', 'Engine', fi.engine);
     for (const l of (fi.data_layers || [])) add('FALCON Integration', 'Data layer', l);
     return { rows, generated: m.crawled || '' };
+  }
+
+  if (type === 'custom-civ-analysis') {
+    const rows = [];
+    const add = (section, key, value) => rows.push({ section, key, value: String(value ?? '—') });
+    const m = raw.meta || {};
+    add('Analysis', 'Title', m.title || '');
+    add('Analysis', 'Subtitle', m.subtitle || '');
+    add('Analysis', 'Date', m.date || '');
+    add('Analysis', 'Engine', m.falcon_engine || '');
+    const cp = raw.core_paradox || {};
+    if (cp.statement) add('Core Paradox', 'Statement', cp.statement);
+    for (const [actor, benefit] of Object.entries(cp.if_punjab_were_stable || {})) add('If Punjab Were Stable', actor, benefit);
+    if (cp.why_it_still_does_not_happen) add('Core Paradox', 'Why it does not happen', cp.why_it_still_does_not_happen);
+    for (const p of (raw.power_analysis || [])) {
+      add(`Power: ${p.actor}`, 'Interest', p.interest);
+      add(`Power: ${p.actor}`, 'Mechanism', p.mechanism || '');
+      add(`Power: ${p.actor}`, 'Formula', p.formula || '');
+    }
+    const wu = raw.why_punjab_specifically || {};
+    for (const r of (wu.reasons || [])) add('Why Punjab Specifically', r.point, r.detail);
+    const fs = raw.fragmentation_signals_dec2026 || {};
+    if (fs.both_punjabs_unite) { add('Signal: Both Punjabs Unite', 'Status', fs.both_punjabs_unite.status); add('Signal: Both Punjabs Unite', 'Active movement', fs.both_punjabs_unite.active_movement); }
+    if (fs.jat_land) { add('Signal: Jat Land', 'Status', fs.jat_land.status); add('Signal: Jat Land', 'Active signal', fs.jat_land.active_signal); add('Signal: Jat Land', 'Geopolitical relevance', fs.jat_land.geopolitical_relevance); }
+    if (fs.pakistan_punjab_split) { add('Signal: Pakistan Punjab Split', 'Status', fs.pakistan_punjab_split.status); add('Signal: Pakistan Punjab Split', 'Seraiki/South Punjab', fs.pakistan_punjab_split.seraiki_south_punjab); add('Signal: Pakistan Punjab Split', 'Great power map', fs.pakistan_punjab_split.great_power_map); }
+    for (const s of ((raw.great_power_outcome_matrix || {}).scenarios || [])) add('Outcome Matrix', s.scenario, `IN:${s.India} | PK:${s.Pakistan} | US:${s.USA} | CN:${s.China}`);
+    for (const r of ((raw.prosperity_with_dignity_requirements || {}).requirements || [])) add('Prosperity Requirements', r.domain, r.action);
+    const h = raw.historical_precedent || {};
+    if (h.observation) add('Historical Precedent', 'Observation', h.observation);
+    if (h.the_question) add('Historical Precedent', 'The question', h.the_question);
+    if (h.historical_answer) add('Historical Precedent', 'Answer', h.historical_answer);
+    if (h.the_period) add('Historical Precedent', '83-year period', h.the_period);
+    if (h.falcon_purpose) add('Historical Precedent', 'FALCON purpose', h.falcon_purpose);
+    for (const f of (raw.falcon_monitoring_priorities || [])) add('Monitoring Priorities', 'Watch', f);
+    return { rows, generated: m.date || '' };
   }
 
   if (type === 'custom-sikh-orgs') {
