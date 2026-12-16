@@ -6,18 +6,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.6379,
-          29.8174
+          74.2832,
+          31.6789
         ]
       },
       "properties": {
-        "icao24": "461f57",
-        "callsign": "FIN132",
-        "country": "Finland",
-        "altitude_ft": 36000,
-        "speed_kts": 369,
-        "heading": 306,
-        "date": "2026-12-15T19:58:32.733364Z",
+        "icao24": "8962d0",
+        "callsign": "ABY552",
+        "country": "United Arab Emirates",
+        "altitude_ft": 16825,
+        "speed_kts": 357,
+        "heading": 17,
+        "date": "2026-12-16T12:05:41.426889Z",
         "source": "OpenSky Network"
       }
     },
@@ -26,38 +26,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.9587,
-          29.6128
+          74.3963,
+          31.5233
         ]
       },
       "properties": {
-        "icao24": "899094",
-        "callsign": "EVA062",
-        "country": "Taiwan",
-        "altitude_ft": 36975,
-        "speed_kts": 615,
-        "heading": 126,
-        "date": "2026-12-15T19:58:32.733364Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          75.8717,
-          30.9866
-        ]
-      },
-      "properties": {
-        "icao24": "4cad1e",
-        "callsign": "KZR8111",
-        "country": "Ireland",
-        "altitude_ft": 33000,
-        "speed_kts": 558,
-        "heading": 111,
-        "date": "2026-12-15T19:58:32.733364Z",
+        "icao24": "151d76",
+        "callsign": "AZV4028",
+        "country": "Russian Federation",
+        "altitude_ft": 34000,
+        "speed_kts": 372,
+        "heading": 321,
+        "date": "2026-12-16T12:05:41.426889Z",
         "source": "OpenSky Network"
       }
     }
