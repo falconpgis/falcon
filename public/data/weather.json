@@ -1,99 +1,99 @@
 {
-  "fetched_utc": "2026-12-18T05:56:31.259418Z",
+  "fetched_utc": "2026-12-19T05:45:21.901431Z",
   "station": {
     "lat": 30.9,
     "lon": 75.8,
     "name": "Ludhiana (Punjab centroid)"
   },
   "current": {
-    "time": "2026-12-18T11:15",
+    "time": "2026-12-19T11:15",
     "interval": 900,
-    "temperature": 12.9,
-    "windspeed": 6.3,
-    "winddirection": 297,
+    "temperature": 15.5,
+    "windspeed": 4.3,
+    "winddirection": 287,
     "is_day": 1,
     "weathercode": 2
   },
   "forecast": [
     {
-      "date": "2026-12-18",
-      "rain_mm": 0.0,
-      "rain_prob": 0,
-      "temp_max": 16.1,
-      "temp_min": 6.4,
-      "wind_kmh": 9.9
-    },
-    {
       "date": "2026-12-19",
       "rain_mm": 0.0,
       "rain_prob": 0,
-      "temp_max": 17.7,
-      "temp_min": 8.4,
-      "wind_kmh": 9.0
+      "temp_max": 18.0,
+      "temp_min": 8.7,
+      "wind_kmh": 8.8
     },
     {
       "date": "2026-12-20",
       "rain_mm": 0.0,
       "rain_prob": 0,
-      "temp_max": 19.1,
-      "temp_min": 8.6,
-      "wind_kmh": 9.9
+      "temp_max": 18.9,
+      "temp_min": 8.7,
+      "wind_kmh": 10.1
     },
     {
       "date": "2026-12-21",
       "rain_mm": 0.0,
       "rain_prob": 0,
-      "temp_max": 21.6,
+      "temp_max": 21.3,
       "temp_min": 9.5,
-      "wind_kmh": 7.4
+      "wind_kmh": 4.7
     },
     {
       "date": "2026-12-22",
       "rain_mm": 0.0,
       "rain_prob": 0,
-      "temp_max": 20.0,
-      "temp_min": 9.8,
-      "wind_kmh": 7.3
+      "temp_max": 20.2,
+      "temp_min": 9.7,
+      "wind_kmh": 6.1
     },
     {
       "date": "2026-12-23",
       "rain_mm": 0.0,
-      "rain_prob": 2,
-      "temp_max": 19.3,
-      "temp_min": 10.1,
-      "wind_kmh": 3.1
+      "rain_prob": 8,
+      "temp_max": 19.4,
+      "temp_min": 10.6,
+      "wind_kmh": 3.3
     },
     {
       "date": "2026-12-24",
       "rain_mm": 0.0,
-      "rain_prob": 33,
-      "temp_max": 19.1,
-      "temp_min": 10.1,
-      "wind_kmh": 8.9
+      "rain_prob": 16,
+      "temp_max": 19.4,
+      "temp_min": 10.3,
+      "wind_kmh": 6.3
     },
     {
       "date": "2026-12-25",
-      "rain_mm": 9.0,
-      "rain_prob": 80,
-      "temp_max": 19.8,
-      "temp_min": 12.9,
-      "wind_kmh": 13.2
+      "rain_mm": 0.0,
+      "rain_prob": 49,
+      "temp_max": 21.8,
+      "temp_min": 10.0,
+      "wind_kmh": 8.1
     },
     {
       "date": "2026-12-26",
-      "rain_mm": 38.4,
-      "rain_prob": 79,
-      "temp_max": 17.5,
-      "temp_min": 11.1,
-      "wind_kmh": 7.3
+      "rain_mm": 0.0,
+      "rain_prob": 64,
+      "temp_max": 23.7,
+      "temp_min": 14.5,
+      "wind_kmh": 15.6
     },
     {
       "date": "2026-12-27",
-      "rain_mm": 0.0,
-      "rain_prob": 44,
-      "temp_max": 16.1,
-      "temp_min": 7.4,
-      "wind_kmh": 10.9
+      "rain_mm": 12.6,
+      "rain_prob": 66,
+      "temp_max": 19.5,
+      "temp_min": 14.3,
+      "wind_kmh": 10.6
+    },
+    {
+      "date": "2026-12-28",
+      "rain_mm": 11.4,
+      "rain_prob": 27,
+      "temp_max": 18.4,
+      "temp_min": 7.1,
+      "wind_kmh": 13.4
     }
   ],
   "signals": {
