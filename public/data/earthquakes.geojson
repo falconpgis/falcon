@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797745300000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-20&endtime=2026-12-20&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1797833688000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-21&endtime=2026-12-21&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -229,9 +229,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.3,
-        "place": "7 km WNW of Dh\u0101rchula, India",
-        "time": 1796889876879,
-        "updated": 1796895899040,
+        "place": "9 km NNE of Dh\u0101rchula, India",
+        "time": 1796889875669,
+        "updated": 1797751560040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhff",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uhff&format=geojson",
@@ -247,13 +247,13 @@
         "ids": ",us6000uhff,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 31,
-        "dmin": 7.179,
-        "rms": 0.71,
-        "gap": 173,
+        "nst": 32,
+        "dmin": 7.219,
+        "rms": 0.65,
+        "gap": 172,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.3 - 7 km WNW of Dh\u0101rchula, India",
+        "title": "M 4.3 - 9 km NNE of Dh\u0101rchula, India",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -261,9 +261,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          80.4532,
-          29.8794,
-          19.657
+          80.5444,
+          29.9276,
+          10
         ]
       },
       "id": "us6000uhff"
