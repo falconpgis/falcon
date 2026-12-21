@@ -1,8 +1,9 @@
 {
   "source": "Punjab GIS Portal \u2014 PRSC GeoServer",
   "total_available_layers": 4975,
-  "fetched_utc": "2026-12-15T08:20:02.906479+00:00",
-  "layers_fetched": [
+  "fetched_utc": "2026-12-21T09:33:56.994543+00:00",
+  "layers_fetched": [],
+  "layers_failed": [
     "GOP:pb_district",
     "GOP:pb_village",
     "GOP:pb_block",
@@ -27,7 +28,6 @@
     "GOP:hlth_pb_phc",
     "GOP:industry_admn_pb_industry"
   ],
-  "layers_failed": [],
-  "total_fetched": 23,
-  "total_failed": 0
+  "total_fetched": 0,
+  "total_failed": 23
 }
