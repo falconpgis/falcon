@@ -1,15 +1,58 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797833688000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-21&endtime=2026-12-21&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1797923346000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-22&endtime=2026-12-22&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
-    "api": "2.9.0",
+    "api": "2.8.4",
     "limit": 500,
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "65 km S of Jurm, Afghanistan",
+        "time": 1797834925096,
+        "updated": 1797871142040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7k0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u7k0",
+        "ids": ",us7000u7k0,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 2.422,
+        "rms": 0.76,
+        "gap": 110,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 65 km S of Jurm, Afghanistan",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.8368,
+          36.2748,
+          103.507
+        ]
+      },
+      "id": "us7000u7k0"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -358,9 +401,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.4,
-        "place": "51 km SSE of Jurm, Afghanistan",
-        "time": 1796062567254,
-        "updated": 1796063586040,
+        "place": "49 km SW of Ashk\u0101sham, Afghanistan",
+        "time": 1796062567020,
+        "updated": 1797898533040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uekg",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uekg&format=geojson",
@@ -376,13 +419,13 @@
         "ids": ",us6000uekg,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 45,
-        "dmin": 2.228,
-        "rms": 0.9,
-        "gap": 48,
+        "nst": 54,
+        "dmin": 2.197,
+        "rms": 0.78,
+        "gap": 42,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 51 km SSE of Jurm, Afghanistan",
+        "title": "M 4.4 - 49 km SW of Ashk\u0101sham, Afghanistan",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -390,9 +433,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          71.002,
-          36.4207,
-          138.65
+          71.0856,
+          36.4171,
+          134.444
         ]
       },
       "id": "us6000uekg"
@@ -487,9 +530,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.2,
-        "place": "13 km E of Zangguy, China",
-        "time": 1795889947378,
-        "updated": 1795907150040,
+        "place": "8 km ESE of Zangguy, China",
+        "time": 1795889947354,
+        "updated": 1797892794040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue5j",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue5j&format=geojson",
@@ -505,13 +548,13 @@
         "ids": ",us6000ue5j,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 38,
-        "dmin": 4.863,
-        "rms": 0.76,
+        "nst": 44,
+        "dmin": 4.848,
+        "rms": 1.04,
         "gap": 101,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.2 - 13 km E of Zangguy, China",
+        "title": "M 4.2 - 8 km ESE of Zangguy, China",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -519,8 +562,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          78.9142,
-          37.2798,
+          78.8611,
+          37.2658,
           10
         ]
       },
@@ -568,49 +611,6 @@
         ]
       },
       "id": "us6000ud3q"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "35 km SSE of Jurm, Afghanistan",
-        "time": 1795255831170,
-        "updated": 1796370232040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uckx",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uckx&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "6000uckx",
-        "ids": ",us6000uckx,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 2.512,
-        "rms": 0.58,
-        "gap": 121,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 35 km SSE of Jurm, Afghanistan",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          70.9365,
-          36.5577,
-          154.93
-        ]
-      },
-      "id": "us6000uckx"
     }
   ],
   "bbox": [

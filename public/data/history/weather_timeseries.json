@@ -322,5 +322,14 @@
     "drought_signal": "NORMAL",
     "rain_7d_mm": 57.0,
     "anomaly_pct": 225.7
+  },
+  {
+    "snapshot_date": "2026-12-22",
+    "rain_mm": 0.0,
+    "temp_max": 20.2,
+    "temp_min": 11.7,
+    "drought_signal": "FLOOD_RISK",
+    "rain_7d_mm": 113.2,
+    "anomaly_pct": 546.9
   }
 ]
