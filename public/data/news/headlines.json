@@ -1,114 +1,114 @@
 {
-  "generated": "2026-12-23T06:20:59Z",
-  "date": "2026-12-23",
+  "generated": "2026-12-24T06:30:13Z",
+  "date": "2026-12-24",
   "source": "GDELT 2.0 + RSS aggregation",
   "articles": [
     {
-      "topic": "china_military",
-      "title": "CAT Result 2026 LIVE: Direct Link To Download Scorecard, IIM Selection Rules Explained",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/cat-result-2026-live-updates-direct-link-to-download-scorecard-iim-selection-rules-explained-12497744#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
-      "tone": null
-    },
-    {
       "topic": "rss",
-      "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha Question Hour Runs Smoothly For First Time In Winter Session",
+      "title": "Sunny Leone Gets Rs 10 Crore Extortion Threat From Lawrence Bishnoi Gang",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/parliament-winter-session-live-gst-bills-corporate-laws-bill-lok-sabha-rajya-sabha-lok-sabha-to-take-up-3-gst-amendment-bills-delhi-laws-bill-today-12502115#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "9 Workers Suffocate To Death After Generator Smoke Fills Odisha House",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/9-workers-suffocate-to-death-after-generator-smoke-fills-odisha-house-12502585#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Rs 1 To Rs 15: Raghav Chadha Flags 'Hidden Fees' By Food Delivery Apps",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/rs-1-to-rs-15-raghav-chadha-flags-hidden-fees-by-food-delivery-apps-12499850#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Punjabi Singer-Actor Gippy Grewal's Home Being Searched By Probe Agency ED",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/punjabi-singer-actor-gippy-grewals-home-being-searched-by-probe-agency-ed-12502446#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Australian National Wanted In Rs 239-Crore Bank Fraud Case Extradited From Philippines",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/australian-national-rishi-levi-wanted-in-rs-239-crore-bank-fraud-case-extradited-from-philippines-12502468#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/sunny-leone-gets-rs-10-crore-extortion-threat-from-lawrence-bishnoi-gang-12507071#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "Caste, Jobs Focus, Priyanka Gandhi In Lead: Inside Congress' UP Masterplan",
+      "title": "In Meet With Priyanka Gandhi, Akhilesh Yadav's Complaint Against Rahul Gandhi",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/up-election-2027-caste-jobs-focus-priyanka-gandhi-in-lead-inside-congress-up-masterplan-12502448#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/in-meet-with-priyanka-gandhi-akhilesh-yadavs-complaint-against-rahul-gandhi-traitor-attacks-on-allies-12506904#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Centre Approves Scheme To Add 5,000 Postgraduate Medical Seats, Check Details",
+      "title": "\"Don't Try To Be My Mother-In-Law\": Rekha Gupta Jabs AAP Over Saree Criticism",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/centre-approves-phase-3-of-scheme-to-add-5-000-postgraduate-medical-seats-12502373#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/delhi-assembly-rekha-gupta-jabs-aap-over-saree-criticism-dont-try-to-be-my-mother-in-law-12507083#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "afghanistan_collapse",
+      "title": "BJP MP Says \"Erase\" Mughal, British Era Buildings, Gets Equated To \"Taliban\"",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/bjp-mp-nishikant-dubey-says-erase-mughal-british-era-buildings-gets-equated-to-taliban-karti-chidambaram-12507048#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Congress' UP Wishlist Of 90 Has Seats Where Samajwadi Party Also Named Candidates",
+      "title": "Anupam Kher Faces 'Gaddar' Protest Over Rahul Gandhi Comment",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/congress-sp-seat-sharing-talks-congress-up-list-of-90-has-seats-where-samajwadi-party-also-named-candidates-12502169#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/anupam-kher-faces-gaddar-protest-over-rahul-gandhi-comment-12507066#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Christmas In Schools: Rights Commission Sets Aside Parental Consent Order",
+      "title": "\"Thank You For Buying\": Trump To Air India On Boeing Aircraft Deployment",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/nhrc-sets-aside-order-on-parental-consent-for-children-celebrating-christmas-in-schools-12502095#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
+      "url": "<![CDATA[https://www.ndtv.com/world-news/thank-you-for-buying-trump-to-air-india-on-boeing-aircraft-deployment-12506799#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Meghalaya Gets New Assembly 26 Years After It Lost Last One In Fire",
+      "title": "Congress Seeks Data On Foreign Nationals Identified During SIR In Telangana",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/meghalaya-gets-new-assembly-26-years-after-it-lost-last-one-in-fire-12502058#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/congress-seeks-data-on-foreign-nationals-identified-during-sir-in-telangana-12506940#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "\"Goons Won Again\": Kunal Kamra Cancels Mumbai Shows After Shiv Sena Threats",
+      "title": "Odisha Invites Applications For Scholarship At Top 200 QS-Ranked Universities, Check Details",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/goons-won-again-comedian-kunal-kamra-cancels-mumbai-shows-after-shiv-sena-threats-eknath-shinde-12501958#publisher=newsstand]]>",
-      "date": "<![CDATA[W",
+      "url": "<![CDATA[https://www.ndtv.com/education/study-abroad-odisha-invites-applications-for-scholarship-at-top-200-qs-ranked-universities-check-details-12506921#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "In Rajasthan's Marble Belt, A Village Plants 111 Trees For Every Girl Born",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/in-rajasthan-piplantri-marble-belt-village-plants-111-trees-for-every-girl-born-12498812#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "'We Were Flung 15 Feet Away': 2 Survivors Recount Bengal Mine Blast Horror",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/asansol-chinakuri-3-coal-mine-explosion-we-were-flung-15-feet-away-2-survivors-recount-bengal-mine-blast-horror-12506720#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate 3 GST Amendment Bills",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/parliament-winter-session-live-updates-2026-lok-sabha-rajya-sabha-banking-reforms-bill-gst-bills-nirmala-sitharaman-rahul-gandhi-adjourn-early-on-chri-12506803#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "No Holiday, But Parliament To Adjourn Early Today On Christmas Eve",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/no-holiday-but-parliament-to-adjourn-early-today-on-christmas-eve-12503659#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
@@ -220,110 +220,119 @@
       "tone": null
     },
     {
+      "topic": "russia_ukraine",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Trump signs $1.4 trillion farm bill into law",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Can West Africa stay economically united after the Sahel split?",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "US and China extend trade truce by 6 months",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
       "topic": "kashmir",
-      "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "US says all Somali refugees must leave by February 15 or face deportation",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "UK man filmed threatening to ‘go to mosque and kill’",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Clint Eastwood dead at 96",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Plane’s dicey landing in Las Vegas",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Anti-Eisenkot government protests in Israel",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "date": "Wed, 23 De",
       "tone": null
     },
@@ -365,16 +374,25 @@
     },
     {
       "topic": "rss",
-      "title": "Storm Diane batters Spain with 20-metre waves",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "date": "Mon, 21 De",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "date": "Wed, 23 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "title": "Six people arrested in Panama over deaths of two American women",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+      "date": "Wed, 23 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
       "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
@@ -383,236 +401,236 @@
     },
     {
       "topic": "rss",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-      "date": "Tue, 22 De",
-      "tone": null
-    },
-    {
-      "topic": "russia_ukraine",
-      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-      "date": "Tue, 22 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-      "date": "Tue, 22 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "date": "Mon, 21 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
       "date": "Wed, 23 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-      "date": "Tue, 22 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-      "date": "Tue, 22 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "The stock market winners and losers of 2026",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
       "date": "Wed, 23 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Clint Eastwood, actor and director, 1930-2026",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "ukraine_wheat",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
       "date": "Wed, 23 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "2026 was a year of extremes",
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-      "date": "Tue, 22 De",
+      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "date": "Thu, 24 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+      "title": "The SpaceX moonshot | FT Film",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
-      "date": "Wed, 23 De",
+      "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+      "date": "Thu, 24 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Rheinmetall boss loses €4mn betting on his own company",
+      "title": "Tokyo’s dying nightlife",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
-      "date": "Wed, 23 De",
+      "url": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
+      "date": "Thu, 24 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+      "title": "Global trade: a nativity story",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Trump family crypto ventures hard hit in digital assets slump",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
       "date": "Wed, 23 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
+      "title": "US eyes $45bn windfall from EU ban on Russian LNG",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Search and rescue mission launched at Lion Rock area for missing 76-year-old man",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/article/3379084/search-and-rescue-mission-launched-lion-rock-area-missing-76-year-old-man",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Indonesia chases manufacturing rival Vietnam with new EU trade deal",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/economics/article/3379074/indonesia-chases-manufacturing-rival-vietnam-new-eu-trade-deal",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "FDA’s new clinical trial rules will not blunt China’s biotech edge, analysts say",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/markets/article/3379066/fdas-new-clinical-trial-rules-will-not-blunt-chinas-biotech-edge-analysts-say",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong health authorities urge public to get flu vaccines amid increase in child cases",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379079/hong-kong-health-authorities-urge-public-get-flu-vaccines-amid-increase-child-cases",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "China’s modernising army makes running repairs on damaged drone with 3D printers",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/military/article/3379068/chinas-modernising-army-makes-running-repairs-damaged-drone-3d-printers",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-      "date": "Wed, 23 De",
+      "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+      "date": "Thu, 24 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "Killers of Russian siblings and Thai family sentenced to death in Pattaya",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379069/killers-russian-siblings-and-thai-family-sentenced-death-pattaya",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Peng Liyuan’s fashion soft power, cultural diplomacy: Chinese first lady’s year in spotlight",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong club hit by merger row halts new perpetual memberships, fixes resale fee",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379057/hong-kong-club-hit-merger-row-halts-new-perpetual-memberships-fixes-resale-fee",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "5am meetings, 20-hour days? Indonesia debates new VP’s work schedule",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/people/article/3379028/5am-meetings-20-hour-days-indonesia-debates-new-vps-work-schedule",
-      "date": "Wed, 23 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Celebrating Christmas in Hong Kong? Where to catch festive lights, shop and dine",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379049/celebrating-christmas-hong-kong-where-catch-festive-lights-shop-and-dine",
+      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
       "date": "Wed, 23 De",
       "tone": null
     },
     {
       "topic": "china_military",
-      "title": "Humans were greening deserts in northwest China 3,000 years ago, study finds",
+      "title": "US and China agree 6-month extension to trade truce",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Is this the end for Nvidia in China?",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "‘Christmas is the best time in Hong Kong’: visitors revel in city’s festive vibes",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/science/article/3379052/humans-were-greening-deserts-northwest-china-3000-years-ago-study-finds",
-      "date": "Wed, 23 De",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "No sambal, no life? Indonesia’s eateries face the heat of soaring chilli prices",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/economics/article/3379187/no-sambal-no-life-indonesias-eateries-face-heat-soaring-chilli-prices",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Hong Kong Jockey Club takes in 2 horses on ‘exceptional basis’ after riding school closes",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379222/hong-kong-jockey-club-takes-2-horses-exceptional-basis-after-riding-school-closes",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Chilly weekend after Christmas expected in Hong Kong",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379220/chilly-weekend-after-christmas-expected-hong-kong",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Ocean Park reopens observation tower after no mechanical or operational issues found",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379216/ocean-park-reopens-observation-tower-after-no-mechanical-or-operational-issues-found",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Philippines doubles down on Sabah claim after 7 Filipinos jailed in Malaysia",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "CityU’s School of Continuing and Professional Education to close on January 1",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3379206/cityus-school-continuing-and-professional-education-close-january-1",
+      "date": "Thu, 24 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
+      "date": "Thu, 24 De",
       "tone": null
     },
     {
