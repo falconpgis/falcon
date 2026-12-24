@@ -2,13 +2,42 @@
   "meta": {
     "source": "FALCON Weekly Intelligence — Geopolitical Signals Affecting Sikhs",
     "description": "Rolling weekly digest of global news directly or indirectly affecting Sikhs and Punjab. Updated each week. Analyst-curated from CBC, Al Jazeera, Tribune India, Outlook India, Dawn, kbssidhu, Globe and Mail, Eurasia Review and other sources.",
-    "week_ending": "2026-12-15",
+    "week_ending": "2026-12-24",
     "analyst_note": "Events rated by direct Sikh impact: HIGH = immediate; MEDIUM = structural; LOW = background signal"
   },
   "current_week": {
-    "week_ending": "2026-12-15",
-    "headline": "Modi in Canada — Sikh protests live; Gujarat gurdwara demolished; Pakistan holds 4th International Punjabi Conference + announces Punjabi TV channel; Iran war forces India into US-Israel bloc; Punjab is now a three-bloc choke point",
+    "week_ending": "2026-12-24",
+    "headline": "Kasur border shooting strains India-Pakistan ties; India-EU FTA signed; Modi in Canada — Sikh protests live; Gujarat gurdwara demolished; Pakistan holds 4th International Punjabi Conference + announces Punjabi TV channel; Iran war forces India into US-Israel bloc; Punjab is now a three-bloc choke point",
     "stories": [
+      {
+        "id": "kasur_border_shooting_dec2026",
+        "title": "Kasur Border Shooting — India and Pakistan Summon Each Other's Diplomats",
+        "date": "2026-12-17",
+        "impact": "HIGH",
+        "actor": "India (BSF) + Pakistan",
+        "summary": "A man was shot dead on Dec 17 on the international border near Kasur, opposite the Mamdot area of Ferozepur district. Pakistan says he was an unarmed farmer, Aslam of Nagar Amanpura village, who never crossed the border, and calls the BSF firing unprovoked. India says he was an infiltrator who opened fire and troops fired back in self-defence. Both countries summoned each other's diplomats on Dec 20. Neither account is independently verified.",
+        "sikh_impact": "HIGH — the incident is on the Punjab frontier. Escalation would affect border villages in Ferozepur, Fazilka, Tarn Taran and Amritsar first.",
+        "falcon_signal": "Engine 3: track further BSF firing incidents, drone activity and any restrictions on farming beyond the border fence.",
+        "sources": [
+          "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+          "https://aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
+          "https://www.dawn.com/news/2052704/pakistan-summons-indian-envoy-over-kasur-killing"
+        ]
+      },
+      {
+        "id": "india_eu_fta_signed_dec2026",
+        "title": "India-EU Free Trade Agreement Signed in Brussels",
+        "date": "2026-12-16",
+        "impact": "MEDIUM",
+        "actor": "India + European Union",
+        "summary": "India and the EU signed the free trade agreement in Brussels on Dec 16; the EU Council had authorised signature on Dec 9. The Council puts the trade covered at about EUR 180 billion a year. India fully or partially liberalises 96.6% of current EU import value; EU coverage of Indian imports rises to almost 99%. Not yet in force: European Parliament consent, Council conclusion and Indian ratification are still needed, with entry into force expected in 2027.",
+        "sikh_impact": "MEDIUM — possible gain for Ludhiana knitwear and textiles; possible pressure on auto-component makers and food processing. Wheat and rice are largely outside tariff cuts. These Punjab effects are analyst judgement, not an impact study.",
+        "falcon_signal": "Engine 4: watch Ludhiana export and MSME data once the agreement is in force.",
+        "sources": [
+          "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+          "https://businessupturn.com/trade-policy/india/india-eu-trade-2026-year-review-cbam-steel-quota-sanctions/"
+        ]
+      },
       {
         "id": "modi_canada_dec2026",
         "title": "Modi's Canada Visit — Free Trade Deal vs Nijjar Accountability",
@@ -268,8 +297,7 @@
       "Canada-India FTA without Nijjar accountability = diaspora leverage declining",
       "Punjab farmer anger unresolved = Jat Sikh rural base alienated from all parties",
       "SGPC election 15 years overdue = weakest institutional capacity at moment of maximum external pressure",
-      "Punjab Horticulture search confusion: private punjabhorticulture.com domain expired; actual dept is at punjabagro.gov.in/horticulture — farmers googling 'Punjab Horticulture' hit a dead site first, a discoverability failure at the moment they most need guidance"
-    ],
+      "Punjab Horticulture search confusion: private punjabhorticulture.com domain expired; actual dept is at punjabagro.gov.in/horticulture — farmers googling 'Punjab Horticulture' hit a dead site first, a discoverability failure at the moment they most need guidance",
       "Pakistan's 4th IPC shows Punjabi identity asserting itself against Urdu hegemony — civilisational parallel to what Sikhs face on the Indian side; neither state treats Punjab as a cultural homeland",
       "Shahmukhi–Gurmukhi script divergence deepening — no cross-border harmonisation on any agenda; the two Punjabs are drifting apart in written language despite sharing spoken tongue",
       "Sikh diaspora absent from IPC platform — a civilisational engagement gap; the conference that speaks for 'Punjab' globally does not include Sikh voices"
