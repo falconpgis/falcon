@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798094763000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-24&endtime=2026-12-24&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1798181601000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-25&endtime=2026-12-25&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -10,6 +10,49 @@
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "17 km NNE of Dharamsala, India",
+        "time": 1798129433844,
+        "updated": 1798176048320,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8c3&format=geojson",
+        "felt": 43,
+        "cdi": 4.3,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 403,
+        "net": "us",
+        "code": "7000u8c3",
+        "ids": ",us7000u8c3,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 75,
+        "dmin": 2.918,
+        "rms": 1.03,
+        "gap": 44,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 17 km NNE of Dharamsala, India",
+        "near_punjab": true,
+        "alert_level": "moderate",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.39,
+          32.3667,
+          10
+        ]
+      },
+      "id": "us7000u8c3"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -229,9 +272,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.7,
-        "place": "296 km S of Aqqan, China",
-        "time": 1796925672412,
-        "updated": 1796927083040,
+        "place": "298 km S of Aqqan, China",
+        "time": 1796925672277,
+        "updated": 1798127403040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uhj2&format=geojson",
@@ -247,13 +290,13 @@
         "ids": ",us6000uhj2,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 89,
-        "dmin": 7.625,
-        "rms": 0.62,
+        "nst": 94,
+        "dmin": 7.663,
+        "rms": 0.79,
         "gap": 47,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.7 - 296 km S of Aqqan, China",
+        "title": "M 4.7 - 298 km S of Aqqan, China",
         "near_punjab": false,
         "alert_level": "minor",
         "source": "USGS"
@@ -261,8 +304,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          82.4206,
-          33.8244,
+          82.4657,
+          33.8036,
           10
         ]
       },
@@ -611,56 +654,13 @@
         ]
       },
       "id": "us6000ue5j"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "36 km SSW of Surab, Pakistan",
-        "time": 1795486585387,
-        "updated": 1796797308040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud3q",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ud3q&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "6000ud3q",
-        "ids": ",us6000ud3q,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 8.208,
-        "rms": 0.96,
-        "gap": 205,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 36 km SSW of Surab, Pakistan",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          66.1182,
-          28.1854,
-          10
-        ]
-      },
-      "id": "us6000ud3q"
     }
   ],
   "bbox": [
     66.055,
     26.89,
     10,
-    82.4206,
+    82.4657,
     37.5834,
     210.61
   ]

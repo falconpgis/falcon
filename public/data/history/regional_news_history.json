@@ -663,5 +663,21 @@
       "India": 80,
       "Global": 25
     }
+  },
+  {
+    "date": "2026-12-25",
+    "total": 697,
+    "relevant": 78,
+    "country_counts": {
+      "Russia": 200,
+      "China": 70,
+      "Iran": 90,
+      "Pakistan": 172,
+      "Afghanistan": 20,
+      "Kyrgyzstan": 20,
+      "UK": 20,
+      "India": 80,
+      "Global": 25
+    }
   }
 ]
