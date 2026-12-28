@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:33:58.384439Z",
+  "generated_at": "2026-12-28T10:31:08.169095Z",
   "source": "World Bank Open Data API",
   "countries": {
     "India": {
@@ -363,10 +363,6 @@
         "GDP (current USD)": {
           "year": "2025",
           "value": 4008819486936.78
-        },
-        "GDP per capita (USD)": {
-          "year": "2025",
-          "value": 57679.196
         },
         "Inflation rate (%)": {
           "year": "2025",

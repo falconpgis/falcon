@@ -1,0 +1,202 @@
+{
+  "source": "PUDA portal — puda.gov.in/puda-Gateway/api/",
+  "fetched_utc": "2026-12-28T10:29:49.751025+00:00",
+  "authorities": [
+    {
+      "org_id": 2,
+      "code": "PUDA",
+      "name": "Punjab Urban Planning & Development Authority",
+      "city": "Mohali",
+      "endpoints": {
+        "NewSchemes": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Tenders": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Notices": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "MasterPlanList": {
+          "count": 0,
+          "items": [],
+          "error": true
+        }
+      }
+    },
+    {
+      "org_id": 3,
+      "code": "GMADA",
+      "name": "Greater Mohali Area Development Authority",
+      "city": "Mohali",
+      "endpoints": {
+        "NewSchemes": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Tenders": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Notices": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "MasterPlanList": {
+          "count": 0,
+          "items": [],
+          "error": true
+        }
+      }
+    },
+    {
+      "org_id": 1,
+      "code": "GLADA",
+      "name": "Greater Ludhiana Area Development Authority",
+      "city": "Ludhiana",
+      "endpoints": {
+        "NewSchemes": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Tenders": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Notices": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "MasterPlanList": {
+          "count": 0,
+          "items": [],
+          "error": true
+        }
+      }
+    },
+    {
+      "org_id": 4,
+      "code": "BDA",
+      "name": "Bathinda Development Authority",
+      "city": "Bathinda",
+      "endpoints": {
+        "NewSchemes": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Tenders": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Notices": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "MasterPlanList": {
+          "count": 0,
+          "items": [],
+          "error": true
+        }
+      }
+    },
+    {
+      "org_id": 5,
+      "code": "JDA",
+      "name": "Jalandhar Development Authority",
+      "city": "Jalandhar",
+      "endpoints": {
+        "NewSchemes": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Tenders": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Notices": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "MasterPlanList": {
+          "count": 0,
+          "items": [],
+          "error": true
+        }
+      }
+    },
+    {
+      "org_id": 6,
+      "code": "ADA",
+      "name": "Amritsar Development Authority",
+      "city": "Amritsar",
+      "endpoints": {
+        "NewSchemes": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Tenders": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Notices": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "MasterPlanList": {
+          "count": 0,
+          "items": [],
+          "error": true
+        }
+      }
+    },
+    {
+      "org_id": 7,
+      "code": "PDA",
+      "name": "Patiala Development Authority",
+      "city": "Patiala",
+      "endpoints": {
+        "NewSchemes": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Tenders": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "Notices": {
+          "count": 0,
+          "items": [],
+          "error": true
+        },
+        "MasterPlanList": {
+          "count": 0,
+          "items": [],
+          "error": true
+        }
+      }
+    }
+  ]
+}
