@@ -1,114 +1,114 @@
 {
-  "generated": "2026-12-28T09:31:56Z",
-  "date": "2026-12-28",
+  "generated": "2026-12-29T07:29:54Z",
+  "date": "2026-12-29",
   "source": "GDELT 2.0 + RSS aggregation",
   "articles": [
     {
       "topic": "rss",
-      "title": "Indian-American Astronaut Anil Menon Installs Spare Space Station Pump",
+      "title": "Parliament Winter Session 2026 LIVE: \"House Runs By Rules\": Lok Sabha Speaker On Opposition's Mic-Off Allegations",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/world-news/indian-american-astronaut-anil-menon-installs-spare-space-station-pump-12519919#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Opinion: Bangladesh's $2.3 Billion China Gamble, And Why It's So Confused About Its 'Enemies'",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/opinion/bangladeshs-2-3-billion-china-gamble-and-why-its-so-confused-about-its-enemies-12525028#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Stalled Talks, Congress No To Samajwadi On Candidate Names, And A Plan B Jibe",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/up-election-congress-sp-seat-sharing-talks-stalled-congress-no-to-samajwadi-on-candidate-names-and-a-plan-b-jibe-12524933#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Secret Vault Under Toilet: 2,400 Liquor Bottles Worth Rs 10 Lakh Seized In Gujarat",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/secret-vault-under-toilet-2-400-liquor-bottles-worth-rs-10-lakh-seized-in-gujarat-12524969#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Video Shows Ticket Checker Slapping Woman On Moving Train, Railways Responds",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/video-shows-ticket-checker-slapping-woman-on-moving-train-railways-responds-12524892#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "High Court Panel Rejects Government's \"No Illegal Mining In Meghalaya\" Claim",
+      "source": "NDTV India",
+      "domain": "www.ndtv.com",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/high-court-panel-rejects-governments-no-illegal-mining-in-meghalaya-claim-12524934#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "kashmir",
-      "title": "Videos Show Scale Of Kashmir Snow Crisis As Sonamarg Roads, Cars Disappear",
+      "title": "Kashmir Reels Under Severe Cold Wave, Roads Turn Into Sheets Of Ice",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/sonamarg-snowfall-videos-show-scale-of-kashmir-snow-crisis-as-sonamarg-roads-cars-disappear-12520776#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/jammu-kashmir-reels-under-severe-cold-wave-roads-turn-into-sheets-of-ice-sonamarg-heavy-snowfall-12524837#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "IIIT Pune Announces Research Fellowships And Internship: Check Eligibility, Salary And Application Deadline",
+      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/iiit-pune-announces-research-fellowships-and-internship-check-eligibility-salary-and-application-deadline-12520879#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
+      "url": "<![CDATA[https://www.ndtv.com/education/army-cadet-college-january-2027-exam-admit-card-released-check-details-12524813#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Army Personnel Carry Pregnant Woman On Shoulder Through Deep Snow In J&K",
+      "title": "\"No Diesel, No Power\": Stranded Tourist Posts SOS Call From Sonamarg",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/army-personnel-carry-pregnant-woman-on-shoulder-through-deep-snow-in-j-k-12520647#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/no-diesel-no-power-stranded-tourist-posts-sos-call-from-sonamarg-12524799#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Delhi Simplifies Private School Recognition Process, Retains Safety Norms",
+      "title": "UGC NET 2026: Objection Portal Closes Today, Know How Final Answer Key Is Prepared",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/delhi-simplifies-private-school-recognition-process-retains-safety-norms-12520490#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
+      "url": "<![CDATA[https://www.ndtv.com/education/ugc-net-2026-objection-portal-closes-today-know-how-final-answer-key-is-prepared-12524798#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Haryana TET 2026 Draft Answer Key Out; Submit Objections By December 30",
+      "title": "Delhi AQI Improves After Rain, But Was It Natural Or Cloud Seeding?",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/haryana-tet-2026-draft-answer-key-out-submit-objections-by-december-30-12520441#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/delhi-rain-pollution-cloud-seeding-or-rain-delhi-government-weather-department-differ-on-cause-12524634#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Bahujan Samaj Party Releases 5th List For UP Assembly Elections",
+      "title": "Yogi Adityanath's \"India Does Not Need Kabristan\" Remark Sparks Row",
       "source": "NDTV India",
       "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/bahujan-samaj-party-releases-5th-list-for-up-assembly-elections-12519921#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Watch: Lion Family Takes A Stroll On Gujarat Road, Brings Traffic To A Standstill",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/watch-lion-family-takes-a-stroll-on-gujarat-road-brings-traffic-to-a-standstill-12520138#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "National Testing Agency Releases SWAYAM July 2026 Exam City Slip: Check January Exam Dates",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/nta-releases-swayam-july-2026-exam-city-slip-check-january-exam-dates-12520167#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "UGC NET December 2026 Answer Key Challenge Window Closes Tomorrow, Here's How To Raise Objection",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/education/ugc-net-december-2026-answer-key-challenge-window-closes-tomorrow-heres-how-to-raise-objection-12520172#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate Tribal Rights Today Amid Government-Opposition Face-Off",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Chhattisgarh's Hidden Waterfall Draws Tourists As Naxal Shadow Recedes",
-      "source": "NDTV India",
-      "domain": "www.ndtv.com",
-      "url": "<![CDATA[https://www.ndtv.com/india-news/chhattisgarhs-hidden-waterfall-draws-tourists-as-naxal-shadow-recedes-12520095#publisher=newsstand]]>",
-      "date": "<![CDATA[M",
+      "url": "<![CDATA[https://www.ndtv.com/india-news/uttar-pradesh-chief-minister-yogi-adityanaths-india-does-not-need-kabristan-remark-sparks-row-12524752#publisher=newsstand]]>",
+      "date": "<![CDATA[T",
       "tone": null
     },
     {
@@ -220,110 +220,119 @@
       "tone": null
     },
     {
+      "topic": "rss",
+      "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
       "topic": "china_military",
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Smoke rises and explosions heard above Cuba after US strikes",
+      "title": "Thousands march in Havana to condemn US military strikes",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "russia_ukraine",
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "source": "Al Jazeera World",
+      "domain": "www.aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Why Netanyahu needs chaos",
+      "title": "At least two dead, several missing in western Germany building collapse",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+      "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "US strikes Cuba live: Trump announces Havana port attacks",
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Trump says US launched strike against Cuba",
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
       "source": "Al Jazeera World",
       "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "date": "Mon, 28 De",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Israeli air strike interrupts live report in eastern Lebanon",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Glimmer of hope for Manchester United amid fan protests",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "2026 was the year of protest; 2027 can be the year of solutions",
-      "source": "Al Jazeera World",
-      "domain": "www.aljazeera.com",
-      "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
       "date": "Mon, 28 De",
       "tone": null
     },
@@ -364,57 +373,57 @@
       "tone": null
     },
     {
-      "topic": "kashmir",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "topic": "rss",
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "date": "Wed, 23 De",
+      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "source": "Guardian World",
+      "domain": "www.theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "date": "Sun, 27 De",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "date": "Mon, 28 De",
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "topic": "china_military",
+      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "date": "Sat, 26 De",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "date": "Mon, 28 De",
       "tone": null
     },
     {
-      "topic": "rss",
-      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "topic": "kashmir",
+      "title": "Extreme snowfall kills at least nine in Kashmir region",
       "source": "Guardian World",
       "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-      "date": "Sat, 26 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "date": "Sat, 26 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "date": "Sat, 26 De",
+      "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+      "date": "Mon, 28 De",
       "tone": null
     },
     {
@@ -427,201 +436,210 @@
       "tone": null
     },
     {
-      "topic": "china_military",
-      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-      "source": "Guardian World",
-      "domain": "www.theguardian.com",
-      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-      "date": "Fri, 25 De",
-      "tone": null
-    },
-    {
       "topic": "rss",
-      "title": "Trump says US has launched ‘precision strike’ on Cuba",
+      "title": "Trump set for showdown with Congress over Cuba strikes",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
-      "date": "Mon, 28 De",
+      "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "US attack targets Cuba’s drone and missile programme, Trump says",
+      "title": "US gives Cuba a ‘short’ window to negotiate after strikes",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+      "url": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
       "date": "Mon, 28 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "America the unexceptional",
+      "title": "How Trump’s Cuba campaign unfolded",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
       "date": "Mon, 28 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "The silent epidemic unleashed by heat",
+      "title": "Who really is in charge in Cuba?",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
-      "date": "Mon, 28 De",
+      "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
-      "topic": "china_military",
-      "title": "China puts brakes on infrastructure spending splurge",
+      "topic": "rss",
+      "title": "The Cuban drones that the US claimed were a threat",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
       "date": "Mon, 28 De",
       "tone": null
     },
     {
-      "topic": "china_military",
-      "title": "Trump will not sign China export controls bill but says it will become law",
+      "topic": "rss",
+      "title": "Trump’s Cuban fireworks are a gamble",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-      "date": "Sun, 27 De",
+      "url": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+      "date": "Mon, 28 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
-      "date": "Mon, 28 De",
+      "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+      "title": "European IPOs buck global trend to shrink in 2026",
       "source": "Financial Times",
       "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "kashmir",
-      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
-      "source": "Financial Times",
-      "domain": "www.ft.com",
-      "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Starbucks opens more Xinjiang stores as China’s coffee competition heats up",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/companies/article/3379479/starbucks-opens-more-xinjiang-stores-chinas-coffee-competition-heats",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "AI lifts Hong Kong exports 43% in November, though shifting trade policies pose risks",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379551/ai-lifts-hong-kong-exports-43-november-though-shifting-trade-policies-pose-risks",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong braces for 400,000 revellers at longest New Year’s Eve fireworks on record",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3379550/hong-kong-braces-400000-revellers-longest-new-years-eve-fireworks-record",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Can US$300 billion in Gulf oil and gas help mend Thai-Cambodia ties?",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379546/can-us300-billion-gulf-oil-and-gas-help-mend-thai-cambodia-ties",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Myanmar’s president to meet John Lee during 2-day Hong Kong visit",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/article/3379545/myanmars-president-meet-john-lee-during-2-day-hong-kong-visit",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "China’s rise as a tech power can make America stronger",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3379438/chinas-rise-tech-power-can-make-america-stronger",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "SCMP Plus’ year in review 2026: US-China relations",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "rss",
-      "title": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister",
-      "date": "Mon, 28 De",
-      "tone": null
-    },
-    {
-      "topic": "china_military",
-      "title": "Hong Kong anime event organiser says sorry after crude cosplay images go viral",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379529/hong-kong-anime-event-organiser-says-sorry-after-crude-cosplay-images-go-viral",
-      "date": "Mon, 28 De",
+      "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {
       "topic": "russia_ukraine",
-      "title": "BYD software update gives 3 million cars independent navigation on Chinese streets",
-      "source": "SCMP China",
-      "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+      "title": "Putin admits Russian missile strayed into Finnish airspace",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
       "date": "Mon, 28 De",
       "tone": null
     },
     {
       "topic": "rss",
-      "title": "US carries out strike against Cuba targeting drone and missile programme: Trump",
+      "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "The ‘Netanyahu Intifada’",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "url": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "South Korea says expanded naval mission near Hormuz ‘not back-door’ troop push",
       "source": "SCMP China",
       "domain": "www.scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
-      "date": "Mon, 28 De",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Tourist disputes bar bill in Thailand, Japan’s word for AI job fears: 7 Asia highlights",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/economics/article/3379625/tourist-disputes-bar-bill-thailand-japans-word-ai-job-fears-7-asia-highlights",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "What major bills did Hong Kong pass in 2026 and what are their effects?",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/politics/article/3379652/what-major-bills-did-hong-kong-pass-2026-and-what-are-their-effects",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "china_military",
+      "title": "Tianqi Lithium raises Albemarle supply cap as China battles battery industry overcapacity",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "How the Philippines’ Sabah claim costs its citizens legal help",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379651/how-philippines-sabah-claim-costs-its-citizens-legal-help",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Man arrested on suspected drug offences after 32-year-old collapses in flat",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379648/german-man-arrested-suspected-drug-offences-after-younger-man-collapses-flat",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Hongkonger arrested after worker buried alive in unauthorised slope work",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379646/hong-kong-police-hunt-man-after-worker-buried-alive-unauthorised-slope-work",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "1-year probation for man who hit special needs stepson, 8, with cane",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379645/1-year-probation-man-who-hit-special-needs-stepson-8-cane",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Did Cuba’s drones really pose a direct threat to the US? Observers are not so sure",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Brazen, deadly yet lucrative: inside Malaysia’s cable theft crisis",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379637/brazen-deadly-yet-lucrative-inside-malaysias-cable-theft-crisis",
+      "date": "Tue, 29 De",
+      "tone": null
+    },
+    {
+      "topic": "rss",
+      "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+      "source": "SCMP China",
+      "domain": "www.scmp.com",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+      "date": "Tue, 29 De",
       "tone": null
     },
     {

@@ -6,18 +6,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.3986,
-          31.5365
+          75.5076,
+          31.8055
         ]
       },
       "properties": {
-        "icao24": "8015ad",
-        "callsign": "IGO6687",
+        "icao24": "801626",
+        "callsign": "AXB1619",
         "country": "India",
-        "altitude_ft": 33575,
-        "speed_kts": 515,
-        "heading": 16,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "altitude_ft": 35975,
+        "speed_kts": 451,
+        "heading": 3,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     },
@@ -26,18 +26,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.2984,
-          30.8649
+          75.6272,
+          31.3932
         ]
       },
       "properties": {
-        "icao24": "8015e7",
-        "callsign": "IGO6448",
+        "icao24": "801680",
+        "callsign": "AXB1341",
         "country": "India",
-        "altitude_ft": 32000,
-        "speed_kts": 499,
-        "heading": 12,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "altitude_ft": 32925,
+        "speed_kts": 422,
+        "heading": 1,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     },
@@ -46,18 +46,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.9196,
-          32.0576
+          75.4089,
+          30.1885
         ]
       },
       "properties": {
-        "icao24": "8002f7",
-        "callsign": "VUAVB",
+        "icao24": "8015c2",
+        "callsign": "IGO2496",
         "country": "India",
-        "altitude_ft": 26975,
-        "speed_kts": 62,
-        "heading": 136,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "altitude_ft": 35975,
+        "speed_kts": 417,
+        "heading": 341,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     },
@@ -66,38 +66,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.145,
-          30.8124
+          74.8686,
+          29.5364
         ]
       },
       "properties": {
-        "icao24": "151db2",
-        "callsign": "AFL233",
-        "country": "Russian Federation",
-        "altitude_ft": 36000,
-        "speed_kts": 483,
-        "heading": 326,
-        "date": "2026-12-28T07:23:02.996005Z",
-        "source": "OpenSky Network"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.1607,
-          31.7954
-        ]
-      },
-      "properties": {
-        "icao24": "151db5",
-        "callsign": "AFL279",
-        "country": "Russian Federation",
+        "icao24": "800790",
+        "callsign": "VUAUC",
+        "country": "India",
         "altitude_ft": 34000,
-        "speed_kts": 482,
-        "heading": 322,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "speed_kts": 443,
+        "heading": 191,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     },
@@ -106,18 +86,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.9368,
-          29.5657
+          74.699,
+          31.2254
         ]
       },
       "properties": {
-        "icao24": "7000a5",
-        "callsign": "KMF4401",
-        "country": "Afghanistan",
-        "altitude_ft": 21850,
-        "speed_kts": 373,
-        "heading": 134,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "icao24": "4bb18a",
+        "callsign": "THY65",
+        "country": "Turkey",
+        "altitude_ft": 36000,
+        "speed_kts": 432,
+        "heading": 317,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     },
@@ -126,18 +106,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.2572,
-          30.2058
+          74.4002,
+          31.4615
         ]
       },
       "properties": {
-        "icao24": "75059c",
-        "callsign": "MAS492",
-        "country": "Malaysia",
-        "altitude_ft": 24925,
-        "speed_kts": 423,
-        "heading": 352,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "icao24": "760a17",
+        "callsign": "FJL500",
+        "country": "Pakistan",
+        "altitude_ft": 2625,
+        "speed_kts": 174,
+        "heading": 206,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     },
@@ -146,18 +126,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.4194,
-          30.0948
+          76.374,
+          30.818
         ]
       },
       "properties": {
-        "icao24": "4cad1f",
-        "callsign": "KZR907",
-        "country": "Ireland",
-        "altitude_ft": 32000,
-        "speed_kts": 393,
-        "heading": 162,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "icao24": "80159a",
+        "callsign": "IGO6871",
+        "country": "India",
+        "altitude_ft": 15850,
+        "speed_kts": 330,
+        "heading": 292,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     },
@@ -166,18 +146,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.732,
-          30.693
+          74.0184,
+          31.936
+        ]
+      },
+      "properties": {
+        "icao24": "507c9f",
+        "callsign": "MFX558",
+        "country": "Uzbekistan",
+        "altitude_ft": 30825,
+        "speed_kts": 385,
+        "heading": 323,
+        "date": "2026-12-29T07:46:24.510683Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2009,
+          30.9339
+        ]
+      },
+      "properties": {
+        "icao24": "800c9c",
+        "callsign": "VTARO",
+        "country": "India",
+        "altitude_ft": 25325,
+        "speed_kts": 384,
+        "heading": 196,
+        "date": "2026-12-29T07:46:24.510683Z",
+        "source": "OpenSky Network"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8276,
+          30.9616
         ]
       },
       "properties": {
         "icao24": "4cac16",
-        "callsign": "KZR8132",
+        "callsign": "KZR646",
         "country": "Ireland",
-        "altitude_ft": 34050,
-        "speed_kts": 428,
-        "heading": 296,
-        "date": "2026-12-28T07:23:02.996005Z",
+        "altitude_ft": 33975,
+        "speed_kts": 388,
+        "heading": 290,
+        "date": "2026-12-29T07:46:24.510683Z",
         "source": "OpenSky Network"
       }
     }

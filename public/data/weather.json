@@ -1,104 +1,104 @@
 {
-  "fetched_utc": "2026-12-28T07:22:01.504247Z",
+  "fetched_utc": "2026-12-29T07:45:22.740847Z",
   "station": {
     "lat": 30.9,
     "lon": 75.8,
     "name": "Ludhiana (Punjab centroid)"
   },
   "current": {
-    "time": "2026-12-28T12:45",
+    "time": "2026-12-29T13:15",
     "interval": 900,
-    "temperature": 16.2,
-    "windspeed": 8.7,
-    "winddirection": 328,
+    "temperature": 14.6,
+    "windspeed": 10.8,
+    "winddirection": 327,
     "is_day": 1,
-    "weathercode": 2
+    "weathercode": 0
   },
   "forecast": [
-    {
-      "date": "2026-12-28",
-      "rain_mm": 0.6,
-      "rain_prob": 76,
-      "temp_max": 16.5,
-      "temp_min": 8.2,
-      "wind_kmh": 10.2
-    },
     {
       "date": "2026-12-29",
       "rain_mm": 0.0,
       "rain_prob": 0,
-      "temp_max": 14.8,
-      "temp_min": 6.0,
-      "wind_kmh": 11.6
+      "temp_max": 14.7,
+      "temp_min": 6.9,
+      "wind_kmh": 11.1
     },
     {
       "date": "2026-12-30",
       "rain_mm": 0.0,
       "rain_prob": 0,
-      "temp_max": 14.2,
-      "temp_min": 4.6,
-      "wind_kmh": 12.1
+      "temp_max": 14.3,
+      "temp_min": 4.9,
+      "wind_kmh": 11.8
     },
     {
       "date": "2026-12-31",
       "rain_mm": 0.0,
-      "rain_prob": 2,
-      "temp_max": 14.9,
-      "temp_min": 6.2,
-      "wind_kmh": 10.9
+      "rain_prob": 0,
+      "temp_max": 15.2,
+      "temp_min": 5.9,
+      "wind_kmh": 11.3
     },
     {
       "date": "2027-01-01",
       "rain_mm": 0.0,
       "rain_prob": 0,
-      "temp_max": 16.2,
-      "temp_min": 5.5,
-      "wind_kmh": 9.0
+      "temp_max": 16.5,
+      "temp_min": 5.7,
+      "wind_kmh": 10.6
     },
     {
       "date": "2027-01-02",
       "rain_mm": 0.0,
       "rain_prob": 2,
       "temp_max": 16.7,
-      "temp_min": 6.7,
-      "wind_kmh": 9.9
+      "temp_min": 7.1,
+      "wind_kmh": 9.4
     },
     {
       "date": "2027-01-03",
       "rain_mm": 0.0,
-      "rain_prob": 8,
-      "temp_max": 19.8,
-      "temp_min": 10.1,
-      "wind_kmh": 8.6
+      "rain_prob": 25,
+      "temp_max": 21.4,
+      "temp_min": 8.7,
+      "wind_kmh": 6.7
     },
     {
       "date": "2027-01-04",
       "rain_mm": 0.0,
-      "rain_prob": 22,
-      "temp_max": 19.2,
-      "temp_min": 8.0,
-      "wind_kmh": 9.5
+      "rain_prob": 20,
+      "temp_max": 19.4,
+      "temp_min": 9.1,
+      "wind_kmh": 10.7
     },
     {
       "date": "2027-01-05",
       "rain_mm": 0.0,
-      "rain_prob": 16,
-      "temp_max": 17.1,
-      "temp_min": 7.3,
-      "wind_kmh": 8.6
+      "rain_prob": 7,
+      "temp_max": 17.5,
+      "temp_min": 7.8,
+      "wind_kmh": 6.6
     },
     {
       "date": "2027-01-06",
       "rain_mm": 0.0,
-      "rain_prob": 14,
-      "temp_max": 17.5,
-      "temp_min": 6.7,
-      "wind_kmh": 6.6
+      "rain_prob": 8,
+      "temp_max": 17.1,
+      "temp_min": 7.8,
+      "wind_kmh": 8.1
+    },
+    {
+      "date": "2027-01-07",
+      "rain_mm": 0.0,
+      "rain_prob": 35,
+      "temp_max": 19.3,
+      "temp_min": 8.5,
+      "wind_kmh": 7.2
     }
   ],
   "signals": {
-    "rain_7d_mm": 0.6,
-    "anomaly_pct": -96.6,
+    "rain_7d_mm": 0.0,
+    "anomaly_pct": -100.0,
     "drought_signal": "CRITICAL"
   }
 }
