@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798614738000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-30&endtime=2026-12-30&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1798701327000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-01&endtime=2026-12-31&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -10,6 +10,49 @@
     "offset": 1
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "37 km ESE of Khorugh, Tajikistan",
+        "time": 1798640230809,
+        "updated": 1798644114040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9da",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9da&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u9da",
+        "ids": ",us7000u9da,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 2.132,
+        "rms": 0.85,
+        "gap": 121,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 37 km ESE of Khorugh, Tajikistan",
+        "near_punjab": false,
+        "alert_level": "minor",
+        "source": "USGS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.94,
+          37.3451,
+          134.629
+        ]
+      },
+      "id": "us7000u9da"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -740,92 +783,6 @@
         ]
       },
       "id": "us6000uh84"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "49 km SW of Ashk\u0101sham, Afghanistan",
-        "time": 1796062567020,
-        "updated": 1797898533040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uekg",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uekg&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "6000uekg",
-        "ids": ",us6000uekg,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 54,
-        "dmin": 2.197,
-        "rms": 0.78,
-        "gap": 42,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 49 km SW of Ashk\u0101sham, Afghanistan",
-        "near_punjab": false,
-        "alert_level": "minor",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          71.0856,
-          36.4171,
-          134.444
-        ]
-      },
-      "id": "us6000uekg"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.1,
-        "place": "72 km NNW of Thang, India",
-        "time": 1796006910319,
-        "updated": 1797225015040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uee1&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 400,
-        "net": "us",
-        "code": "6000uee1",
-        "ids": ",us6000uee1,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 93,
-        "dmin": 3.277,
-        "rms": 0.91,
-        "gap": 44,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.1 - 72 km NNW of Thang, India",
-        "near_punjab": false,
-        "alert_level": "moderate",
-        "source": "USGS"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          76.5217,
-          35.5373,
-          41.175
-        ]
-      },
-      "id": "us6000uee1"
     }
   ],
   "bbox": [
