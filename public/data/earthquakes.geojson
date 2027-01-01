@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798701327000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-01&endtime=2026-12-31&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
+    "generated": 1798789149000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-02&endtime=2027-01-01&minlatitude=25.0&maxlatitude=38.0&minlongitude=60.0&maxlongitude=85.0&minmagnitude=3.0&orderby=time&limit=500",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -660,8 +660,8 @@
       "properties": {
         "mag": 4.2,
         "place": "70 km N of Khand\u016bd, Afghanistan",
-        "time": 1796727003058,
-        "updated": 1796739384040,
+        "time": 1796727003081,
+        "updated": 1798708134040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyp",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugyp&format=geojson",
@@ -678,9 +678,9 @@
         "sources": ",us,",
         "types": ",origin,phase-data,",
         "nst": 24,
-        "dmin": 0.733,
-        "rms": 0.86,
-        "gap": 136,
+        "dmin": 0.737,
+        "rms": 0.7,
+        "gap": 137,
         "magType": "mb",
         "type": "earthquake",
         "title": "M 4.2 - 70 km N of Khand\u016bd, Afghanistan",
@@ -691,9 +691,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          72.3755,
-          37.5834,
-          189.918
+          72.3572,
+          37.5813,
+          188.945
         ]
       },
       "id": "us6000ugyp"
@@ -790,7 +790,7 @@
     26.89,
     10,
     82.4657,
-    37.5834,
+    37.5813,
     223.919
   ]
 }

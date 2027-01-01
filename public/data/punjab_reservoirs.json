@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-31T07:15:52.862640Z",
+  "generated_at": "2027-01-01T07:39:30.336021Z",
   "features": [
     {
       "type": "Feature",
@@ -16,11 +16,11 @@
         "river": "Sutlej",
         "state": "Himachal Pradesh",
         "frl_mcm": 7501.4,
-        "storage_mcm": 5401.0,
-        "percent_full": 72,
+        "storage_mcm": 4875.9,
+        "percent_full": 65,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     },
     {
@@ -37,11 +37,11 @@
         "river": "Beas",
         "state": "Himachal Pradesh",
         "frl_mcm": 8570.0,
-        "storage_mcm": 6170.4,
-        "percent_full": 72,
+        "storage_mcm": 5570.5,
+        "percent_full": 65,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     },
     {
@@ -58,11 +58,11 @@
         "river": "Ravi",
         "state": "Jammu & Kashmir",
         "frl_mcm": 3280.0,
-        "storage_mcm": 2361.6,
-        "percent_full": 72,
+        "storage_mcm": 2132.0,
+        "percent_full": 65,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     },
     {
@@ -79,11 +79,11 @@
         "river": "Ravi",
         "state": "Punjab",
         "frl_mcm": 3280.0,
-        "storage_mcm": 2361.6,
-        "percent_full": 72,
+        "storage_mcm": 2132.0,
+        "percent_full": 65,
         "alert": "normal",
         "source": "seasonal-estimate",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     }
   ]
