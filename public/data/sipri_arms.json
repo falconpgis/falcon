@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:25:42.682569Z",
+  "generated_at": "2027-01-01T12:26:22.319509Z",
   "source": "SIPRI (via World Bank API) + SIPRI public records",
   "note": "Military expenditure in current USD. Arms transfers from SIPRI public annual reports.",
   "military_expenditure": {
@@ -31,10 +31,7 @@
         "year": "2025",
         "value": 335524155624.44
       },
-      "pct_gdp": {
-        "year": "2025",
-        "value": 1.72
-      }
+      "pct_gdp": null
     },
     "Russia": {
       "code": "RU",
